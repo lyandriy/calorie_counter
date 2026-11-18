@@ -1,0 +1,181 @@
+// Convierte los datos de BEDCA (CSV) al formato que lee la app.
+//
+// Uso, desde la raiz del proyecto:
+//   dart run tool/build_basic_foods.dart
+
+import 'dart:convert';
+import 'dart:io';
+
+const String inputPath = 'tool/data/bedca/bedca_foods.csv';
+const String outputPath = 'assets/data/basic_foods.json';
+const String skippedPath = 'tool/data/bedca/omitidos.txt';
+
+const String attribution =
+    'AESAN/BEDCA Base de Datos Española de Composición de Alimentos v1.0 (2010). '
+    'Valores por 100 g de porción comestible, tal como los publica la fuente; '
+    'cuando vienen en kJ, la app los convierte a kcal (1 kcal = 4,184 kJ) y '
+    'redondea las calorías al entero más cercano. '
+    'Uso personal y no comercial, según las condiciones de uso de AESAN/BEDCA. '
+    'Ni la AESAN ni BEDCA se responsabilizan de los datos ni de su uso posterior.';
+
+void main() {
+  final file = File(inputPath);
+  if (!file.existsSync()) {
+    stdout.writeln('No encuentro $inputPath. Ejecuta el script desde la raiz del proyecto.');
+    exit(1);
+  }
+
+  var text = file.readAsStringSync();
+  if (text.startsWith('\uFEFF')) text = text.substring(1); // quitar la marca BOM
+
+  final rows = parseCsv(text).where((r) => r.length > 1).toList();
+  final header = rows.first;
+  final column = {for (var i = 0; i < header.length; i++) header[i]: i};
+
+  final unknownUnits = <String, int>{};
+  final energyUnits = <String, int>{};
+
+  // El valor de una celda por el nombre de su columna.
+  String cell(List<String> row, String name) {
+    final i = column[name];
+    return (i == null || i >= row.length) ? '' : row[i].trim();
+  }
+
+  // Cantidad en gramos de un componente (null si falta o la unidad no se conoce).
+  double? grams(List<String> row, String code) {
+    final value = double.tryParse(cell(row, code));
+    if (value == null) return null;
+
+    final unit = cell(row, '${code}_unit').toLowerCase();
+    switch (unit) {
+      case 'g':
+        return value;
+      case 'mg':
+        return value / 1000;
+      case 'ug':
+      case 'µg':
+        return value / 1000000;
+      default:
+        final key = '$code:$unit';
+        unknownUnits[key] = (unknownUnits[key] ?? 0) + 1;
+        return null;
+    }
+  }
+
+  // Energia en kcal (convierte desde kJ si hace falta).
+  double? kcal(List<String> row) {
+    final value = double.tryParse(cell(row, 'ENERC'));
+    if (value == null) return null;
+
+    final unit = cell(row, 'ENERC_unit').toLowerCase();
+    energyUnits[unit] = (energyUnits[unit] ?? 0) + 1;
+    switch (unit) {
+      case 'kcal':
+        return value;
+      case 'kj':
+        return value / 4.184;
+      default:
+        return null;
+    }
+  }
+
+  final foods = <Map<String, dynamic>>[];
+  final skipped = <String>[];
+
+  for (final row in rows.skip(1)) {
+    final name = cell(row, 'f_ori_name');
+    if (name.isEmpty) continue;
+
+    final energy = kcal(row);
+    final protein = grams(row, 'PROT');
+    final carbs = grams(row, 'CHO');
+    final fat = grams(row, 'FAT');
+
+    // Si falta algun dato, no lo inventamos: omitimos el alimento.
+    if (energy == null || protein == null || carbs == null || fat == null) {
+      final missing = [
+        if (energy == null) 'energia',
+        if (protein == null) 'proteinas',
+        if (carbs == null) 'hidratos',
+        if (fat == null) 'grasas',
+      ];
+      skipped.add('$name  (falta: ${missing.join(', ')})');
+      continue;
+    }
+
+    foods.add({
+      'name': name,
+      'states': {
+        'Natural': {
+          'calories': energy.round(),
+          'protein': protein,
+          'carbs': carbs,
+          'fat': fat,
+        },
+      },
+      'units': [
+        {'label': 'g', 'gramsPerUnit': 1, 'defaultAmount': 100},
+      ],
+    });
+  }
+
+  final json = {
+    'source': 'AESAN/BEDCA',
+    'attribution': attribution,
+    'foods': foods,
+  };
+  File(outputPath)
+      .writeAsStringSync(const JsonEncoder.withIndent('  ').convert(json));
+  File(skippedPath).writeAsStringSync(skipped.join('\n'));
+
+  stdout.writeln('Filas leidas: ${rows.length - 1}');
+  stdout.writeln('Alimentos incluidos: ${foods.length}');
+  stdout.writeln('Omitidos por datos incompletos: ${skipped.length} (lista en $skippedPath)');
+  stdout.writeln('Unidades de energia encontradas: $energyUnits');
+  stdout.writeln('Unidades no reconocidas: $unknownUnits');
+  stdout.writeln('Archivo generado: $outputPath');
+}
+
+// Lector de CSV: entiende campos entre comillas, comillas dobles y saltos de linea.
+List<List<String>> parseCsv(String text) {
+  final rows = <List<String>>[];
+  var row = <String>[];
+  final field = StringBuffer();
+  var inQuotes = false;
+
+  for (var i = 0; i < text.length; i++) {
+    final c = text[i];
+
+    if (inQuotes) {
+      if (c == '"') {
+        if (i + 1 < text.length && text[i + 1] == '"') {
+          field.write('"'); // comilla doble = una comilla dentro del texto
+          i++;
+        } else {
+          inQuotes = false;
+        }
+      } else {
+        field.write(c);
+      }
+    } else if (c == '"') {
+      inQuotes = true;
+    } else if (c == ',') {
+      row.add(field.toString());
+      field.clear();
+    } else if (c == '\n') {
+      row.add(field.toString());
+      field.clear();
+      rows.add(row);
+      row = <String>[];
+    } else if (c != '\r') {
+      field.write(c);
+    }
+  }
+
+  // La ultima fila, si el archivo no termina en salto de linea.
+  if (field.isNotEmpty || row.isNotEmpty) {
+    row.add(field.toString());
+    rows.add(row);
+  }
+  return rows;
+}

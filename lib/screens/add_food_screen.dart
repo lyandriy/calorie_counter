@@ -1,0 +1,310 @@
+import 'package:flutter/material.dart';
+
+import '../models/diary_entry.dart';
+import '../models/food.dart';
+import '../models/meal.dart';
+import '../services/open_food_facts.dart';
+import '../stores/basic_foods.dart';
+import '../stores/diary.dart';
+import '../stores/foods_store.dart';
+import '../utils.dart';
+import '../widgets/barcode_dialog.dart';
+import '../widgets/quantity_sheet.dart';
+import 'food_edit_screen.dart';
+
+class AddFoodScreen extends StatefulWidget {
+  const AddFoodScreen({super.key, required this.meal});
+
+  final Meal meal;
+
+  @override
+  State<AddFoodScreen> createState() => _AddFoodScreenState();
+}
+
+class _AddFoodScreenState extends State<AddFoodScreen> {
+  // Cuántos alimentos básicos se muestran como máximo.
+  static const int _maxBasic = 50;
+
+  String query = '';
+
+  // Estado de la búsqueda en Open Food Facts.
+  List<Food>? online; // null = todavía no se ha buscado nada
+  String onlineQuery = '';
+  bool searching = false;
+  String? searchError;
+
+  Future<void> _searchOnline() async {
+    final text = query.trim();
+    if (searching || text.length < 3) return;
+
+    setState(() {
+      searching = true;
+      searchError = null;
+    });
+
+    try {
+      final foods = await OpenFoodFacts.search(text);
+      if (!mounted) return;
+      setState(() {
+        online = foods;
+        onlineQuery = text;
+      });
+    } on OffException catch (e) {
+      if (!mounted) return;
+      setState(() => searchError = e.message);
+    } finally {
+      if (mounted) setState(() => searching = false);
+    }
+  }
+
+  // Buscar por código de barras: primero en tu lista, luego en internet.
+  Future<void> _searchByBarcode() async {
+    final code = await showDialog<String>(
+      context: context,
+      builder: (context) => const BarcodeDialog(),
+    );
+    if (code == null || !mounted) return;
+
+    // 1) ¿Ya lo tienes guardado? Entonces no gastamos ninguna petición.
+    final key = barcodeKey(code);
+    final saved = foodsStore.foods.where(
+      (f) => f.barcode != null && barcodeKey(f.barcode!) == key,
+    );
+    if (saved.isNotEmpty) {
+      await _pick(saved.first);
+      return;
+    }
+
+    // 2) Si no, se lo preguntamos a Open Food Facts.
+    setState(() {
+      searching = true;
+      searchError = null;
+    });
+
+    Food? food;
+    try {
+      food = await OpenFoodFacts.byBarcode(code);
+    } on OffException catch (e) {
+      if (mounted) setState(() => searchError = e.message);
+    } finally {
+      if (mounted) setState(() => searching = false);
+    }
+
+    if (food != null && mounted) await _pick(food);
+  }
+
+  // Crear un alimento propio y, al guardarlo, añadirlo directamente.
+  Future<void> _createFood() async {
+    final created = await Navigator.push<Food>(
+      context,
+      MaterialPageRoute(
+        builder: (context) => FoodEditScreen(initialName: query.trim()),
+      ),
+    );
+    if (created != null && mounted) await _pick(created);
+  }
+
+  // Elegir un alimento (de cualquier lista): panel de cantidad.
+  Future<void> _pick(Food picked) async {
+    // Si ya tienes una versión guardada (por ejemplo, corregida por ti), manda esa.
+    final food = foodsStore.byKey(picked.key) ?? picked;
+
+    final selection = await showModalBottomSheet<Selection>(
+      context: context,
+      isScrollControlled: true,
+      showDragHandle: true,
+      builder: (context) => QuantitySheet(food: food),
+    );
+
+    if (selection != null && mounted) {
+      diary.add(
+        DiaryEntry(
+          food: food,
+          state: selection.state,
+          unit: selection.unit,
+          amount: selection.amount,
+          mealId: widget.meal.id,
+          date: diary.selectedDate,
+        ),
+      );
+
+      // Los productos de internet (tienen código de barras) se guardan.
+      final newlySaved = food.barcode != null && foodsStore.saveIfNew(food);
+      final extra = newlySaved ? ' · guardado en Mis alimentos' : '';
+
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            '${food.name}: ${formatAmount(selection.amount)} '
+            '${selection.unit.label} en ${widget.meal.name}$extra',
+          ),
+        ),
+      );
+    }
+  }
+
+  Widget _sectionTitle(String text) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 4),
+      child: Text(
+        text,
+        style: Theme.of(context).textTheme.titleSmall?.copyWith(
+              color: Theme.of(context).colorScheme.primary,
+            ),
+      ),
+    );
+  }
+
+  Widget _note(String text) {
+    return Padding(
+      padding: const EdgeInsets.all(16),
+      child: Text(text, style: Theme.of(context).textTheme.bodySmall),
+    );
+  }
+
+  Widget _foodTile(Food food, {bool showSaved = false}) {
+    final isSaved = foodsStore.foods.any((f) => f.key == food.key);
+
+    return ListTile(
+      title: Text(food.name),
+      subtitle: Text(food.summary),
+      trailing: Icon(showSaved && isSaved ? Icons.bookmark : Icons.chevron_right),
+      onTap: () => _pick(food),
+    );
+  }
+
+  List<Widget> _onlineSection(List<Food> results) {
+    final textTheme = Theme.of(context).textTheme;
+
+    return [
+      const Divider(),
+      Padding(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
+        child: Text(
+          'Open Food Facts · «$onlineQuery»',
+          style: textTheme.titleSmall,
+        ),
+      ),
+      if (results.isEmpty)
+        const Padding(
+          padding: EdgeInsets.all(16),
+          child: Text('No se han encontrado productos con calorías.'),
+        )
+      else
+        for (final food in results) _foodTile(food, showSaved: true),
+      _note(
+        'Datos de Open Food Facts (licencia ODbL), aportados por '
+        'voluntarios: pueden contener errores.',
+      ),
+    ];
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final results = online; // copia local para poder comprobar null
+    final errorText = searchError;
+    final canSearchOnline = query.trim().length >= 3;
+
+    // Lo escrito, sin mayúsculas ni acentos, para comparar.
+    final q = normalizeText(query.trim());
+    bool matches(Food f) =>
+        normalizeText(f.name).contains(q) ||
+        normalizeText(f.brand ?? '').contains(q);
+
+    return Scaffold(
+      appBar: AppBar(title: Text('Añadir a ${widget.meal.name}')),
+      body: Column(
+        children: [
+          Padding(
+            padding: const EdgeInsets.all(16),
+            child: SearchBar(
+              hintText: 'Buscar alimento',
+              leading: const Icon(Icons.search),
+              onChanged: (value) => setState(() => query = value),
+              onSubmitted: (_) => _searchOnline(),
+            ),
+          ),
+          Expanded(
+            child: ListenableBuilder(
+              listenable: foodsStore,
+              builder: (context, _) {
+                final mine = foodsStore.foods.where(matches).toList();
+                // La lista básica solo se muestra al escribir, y recortada.
+                final basicMatches =
+                    q.isEmpty ? <Food>[] : basicFoods.foods.where(matches).toList();
+                final basic = basicMatches.take(_maxBasic).toList();
+
+                return ListView(
+                  children: [
+                    ListTile(
+                      leading: const Icon(Icons.pin_outlined),
+                      title: const Text('Buscar por código de barras'),
+                      subtitle: const Text('Escribe los números del envase'),
+                      enabled: !searching,
+                      onTap: _searchByBarcode,
+                    ),
+                    ListTile(
+                      leading: const Icon(Icons.add_circle_outline),
+                      title: Text(
+                        query.trim().isEmpty
+                            ? 'Crear alimento propio'
+                            : 'Crear «${query.trim()}»',
+                      ),
+                      subtitle: const Text('Con tus propios valores'),
+                      onTap: _createFood,
+                    ),
+                    if (canSearchOnline)
+                      ListTile(
+                        leading: const Icon(Icons.travel_explore),
+                        title: Text(
+                          'Buscar «${query.trim()}» en Open Food Facts',
+                        ),
+                        subtitle: const Text('Productos de supermercado'),
+                        enabled: !searching,
+                        onTap: _searchOnline,
+                      ),
+                    if (mine.isNotEmpty) ...[
+                      _sectionTitle('Mis alimentos'),
+                      for (final food in mine) _foodTile(food),
+                    ],
+                    if (q.isEmpty)
+                      _note(
+                        'Escribe para buscar entre ${basicFoods.foods.length} '
+                        'alimentos básicos (${basicFoods.sourceName}).',
+                      )
+                    else if (basic.isNotEmpty) ...[
+                      _sectionTitle('Alimentos básicos'),
+                      for (final food in basic) _foodTile(food),
+                      if (basicMatches.length > _maxBasic)
+                        _note(
+                          'Mostrando $_maxBasic de ${basicMatches.length}. '
+                          'Escribe más para afinar.',
+                        ),
+                    ],
+                    if (q.isNotEmpty && mine.isEmpty && basic.isEmpty)
+                      _note('Ningún alimento de tu lista coincide.'),
+                    if (searching)
+                      const Padding(
+                        padding: EdgeInsets.all(24),
+                        child: Center(child: CircularProgressIndicator()),
+                      ),
+                    if (errorText != null)
+                      Padding(
+                        padding: const EdgeInsets.all(16),
+                        child: Text(
+                          errorText,
+                          style: TextStyle(color: colors.error),
+                        ),
+                      ),
+                    if (results != null) ..._onlineSection(results),
+                  ],
+                );
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
