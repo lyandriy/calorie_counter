@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import '../models/meal.dart';
 import '../stores/diary.dart';
 import '../stores/meals_store.dart';
+import '../stores/plan_store.dart';
 
 // Crear o editar una comida.
 class MealEditScreen extends StatefulWidget {
@@ -21,6 +22,7 @@ class _MealEditScreenState extends State<MealEditScreen> {
   late final TextEditingController protein;
   late final TextEditingController carbs;
   late final TextEditingController fat;
+  late final TextEditingController fiber;
   late String iconKey;
 
   @override
@@ -32,6 +34,7 @@ class _MealEditScreenState extends State<MealEditScreen> {
     protein = TextEditingController(text: '${m?.goalProtein ?? 35}');
     carbs = TextEditingController(text: '${m?.goalCarbs ?? 55}');
     fat = TextEditingController(text: '${m?.goalFat ?? 16}');
+    fiber = TextEditingController(text: '${m?.goalFiber ?? 7}');
     iconKey = m?.iconKey ?? 'restaurant';
   }
 
@@ -42,6 +45,7 @@ class _MealEditScreenState extends State<MealEditScreen> {
     protein.dispose();
     carbs.dispose();
     fat.dispose();
+    fiber.dispose();
     super.dispose();
   }
 
@@ -52,7 +56,8 @@ class _MealEditScreenState extends State<MealEditScreen> {
       _value(calories) > 0 &&
       _value(protein) > 0 &&
       _value(carbs) > 0 &&
-      _value(fat) > 0;
+      _value(fat) > 0 &&
+      _value(fiber) > 0;
 
   Widget _field(String label, String suffix, TextEditingController controller) {
     return Padding(
@@ -82,6 +87,7 @@ class _MealEditScreenState extends State<MealEditScreen> {
       goalProtein: _value(protein),
       goalCarbs: _value(carbs),
       goalFat: _value(fat),
+      goalFiber: _value(fiber),
     );
 
     if (old == null) {
@@ -117,6 +123,7 @@ class _MealEditScreenState extends State<MealEditScreen> {
 
     if (confirmed == true) {
       diary.removeEntriesOfMeal(meal.id);
+      planStore.removeEntriesOfMeal(meal.id);
       mealsStore.remove(meal.id);
       if (mounted) Navigator.pop(context);
     }
@@ -169,8 +176,10 @@ class _MealEditScreenState extends State<MealEditScreen> {
           _field('Proteínas', 'g', protein),
           _field('Hidratos', 'g', carbs),
           _field('Grasas', 'g', fat),
+          _field('Fibra', 'g', fiber),
           Text(
-            'Tus macros suman $macroKcal kcal ($diffText respecto al objetivo de esta comida).',
+            'Tus macros suman $macroKcal kcal ($diffText respecto al objetivo de esta comida). '
+            'La fibra no se cuenta en las calorías.',
             style: textTheme.bodySmall,
           ),
           const SizedBox(height: 24),

@@ -7,10 +7,10 @@ import '../utils.dart';
 import 'labeled_dropdown.dart';
 
 class QuantitySheet extends StatefulWidget {
-  const QuantitySheet({super.key, required this.food, this.entry});
+  const QuantitySheet({super.key, required this.food, this.initial});
 
   final Food food;
-  final DiaryEntry? entry;
+  final Selection? initial; // si viene, estamos EDITANDO esa selección
 
   @override
   State<QuantitySheet> createState() => _QuantitySheetState();
@@ -25,10 +25,10 @@ class _QuantitySheetState extends State<QuantitySheet> {
   @override
   void initState() {
     super.initState();
-    final entry = widget.entry;
-    state = entry?.state ?? widget.food.defaultState;
-    unit = entry?.unit ?? widget.food.units.first;
-    amount = entry?.amount ?? unit.defaultAmount;
+    final initial = widget.initial;
+    state = initial?.state ?? widget.food.defaultState;
+    unit = initial?.unit ?? widget.food.units.first;
+    amount = initial?.amount ?? unit.defaultAmount;
     controller = TextEditingController(text: formatAmount(amount));
   }
 
@@ -131,9 +131,19 @@ class _QuantitySheetState extends State<QuantitySheet> {
             Text(
               'P ${preview.protein.toStringAsFixed(1)} g  ·  '
               'H ${preview.carbs.toStringAsFixed(1)} g  ·  '
-              'G ${preview.fat.toStringAsFixed(1)} g',
+              'G ${preview.fat.toStringAsFixed(1)} g  ·  '
+              'F ${preview.fiber.toStringAsFixed(1)} g',
               style: textTheme.bodyMedium,
             ),
+            if (preview.carbs > 0)
+              Text(
+                preview.sugars == null
+                    ? 'Azúcares: sin datos'
+                    : 'De los hidratos: azúcares '
+                        '${preview.sugars!.toStringAsFixed(1)} g · complejos '
+                        '${(preview.carbs - preview.sugars!).clamp(0, preview.carbs).toStringAsFixed(1)} g',
+                style: textTheme.bodySmall,
+              ),
             if (unit.gramsPerUnit != 1)
               Text(
                 '≈ ${preview.grams.round()} g',
@@ -149,7 +159,7 @@ class _QuantitySheetState extends State<QuantitySheet> {
                           (state: state, unit: unit, amount: amount),
                         )
                     : null,
-                  child: Text(widget.entry == null ? 'Añadir' : 'Guardar cambios'),
+                child: Text(widget.initial == null ? 'Añadir' : 'Guardar cambios'),
               ),
             ),
           ],

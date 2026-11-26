@@ -5,31 +5,30 @@ import 'screens/root_screen.dart';
 import 'stores/diary.dart';
 import 'stores/goals_store.dart';
 import 'stores/meals_store.dart';
-import 'models/food.dart';
-import 'utils.dart';
 import 'stores/foods_store.dart';
 import 'stores/basic_foods.dart';
 import 'stores/body_store.dart';
 import 'stores/water_store.dart';
 import 'stores/profile_store.dart';
+import 'stores/recipes_store.dart';
+import 'stores/pantry_store.dart';
+import 'stores/plan_store.dart';
+import 'stores/supplements_store.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await diary.load();
   await goalsStore.load();
   await mealsStore.load();
-  await diary.load();
-  await goalsStore.load();
-  await mealsStore.load();
   await foodsStore.load();
-  await foodsStore.load();
-  await basicFoods.load();
   await basicFoods.load();
   await bodyStore.load();
-  await waterStore.load();
   await waterStore.load();
   await profileStore.load();
-  await bodyStore.load();
+  await recipesStore.load();
+  await pantryStore.load();
+  await planStore.load();
+  await supplementsStore.load();
   runApp(const CalorieApp());
 }
 

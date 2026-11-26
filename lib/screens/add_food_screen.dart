@@ -10,7 +10,10 @@ import '../stores/foods_store.dart';
 import '../utils.dart';
 import '../widgets/barcode_dialog.dart';
 import '../widgets/quantity_sheet.dart';
+import '../models/recipe.dart';
+import '../stores/recipes_store.dart';
 import 'food_edit_screen.dart';
+import 'recipe_edit_screen.dart';
 
 class AddFoodScreen extends StatefulWidget {
   const AddFoodScreen({super.key, required this.meal});
@@ -102,6 +105,17 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
       ),
     );
     if (created != null && mounted) await _pick(created);
+  }
+
+  // Crear una receta y, al guardarla, añadirla directamente a esta comida.
+  Future<void> _createRecipe() async {
+    final created = await Navigator.push<Recipe>(
+      context,
+      MaterialPageRoute(
+        builder: (context) => RecipeEditScreen(initialName: query.trim()),
+      ),
+    );
+    if (created != null && mounted) await _pick(created.toFood());
   }
 
   // Elegir un alimento (de cualquier lista): panel de cantidad.
@@ -227,10 +241,14 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
           ),
           Expanded(
             child: ListenableBuilder(
-              listenable: foodsStore,
+              listenable: Listenable.merge([foodsStore, recipesStore]),
               builder: (context, _) {
                 final mine = foodsStore.foods.where(matches).toList();
                 // La lista básica solo se muestra al escribir, y recortada.
+                // Las recetas, convertidas en alimentos para poder listarlas.
+                final recipes = [
+                  for (final r in recipesStore.recipes) r.toFood(),
+                ].where(matches).toList();
                 final basicMatches =
                     q.isEmpty ? <Food>[] : basicFoods.foods.where(matches).toList();
                 final basic = basicMatches.take(_maxBasic).toList();
@@ -254,6 +272,12 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
                       subtitle: const Text('Con tus propios valores'),
                       onTap: _createFood,
                     ),
+                    ListTile(
+                      leading: const Icon(Icons.menu_book_outlined),
+                      title: const Text('Crear receta'),
+                      subtitle: const Text('Un plato con varios ingredientes'),
+                      onTap: _createRecipe,
+                    ),
                     if (canSearchOnline)
                       ListTile(
                         leading: const Icon(Icons.travel_explore),
@@ -264,6 +288,10 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
                         enabled: !searching,
                         onTap: _searchOnline,
                       ),
+                    if (recipes.isNotEmpty) ...[
+                      _sectionTitle('Mis recetas'),
+                      for (final food in recipes) _foodTile(food),
+                    ],
                     if (mine.isNotEmpty) ...[
                       _sectionTitle('Mis alimentos'),
                       for (final food in mine) _foodTile(food),
@@ -282,7 +310,10 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
                           'Escribe más para afinar.',
                         ),
                     ],
-                    if (q.isNotEmpty && mine.isEmpty && basic.isEmpty)
+                    if (q.isNotEmpty &&
+                        mine.isEmpty &&
+                        basic.isEmpty &&
+                        recipes.isEmpty)
                       _note('Ningún alimento de tu lista coincide.'),
                     if (searching)
                       const Padding(

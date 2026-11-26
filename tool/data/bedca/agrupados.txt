@@ -1,0 +1,113 @@
+Cerdo, lomo  ->  Crudo / Asado
+     - Cerdo, lomo, asado
+     - Cerdo, lomo, crudo
+Anguila  ->  Cruda / Hervida / Al horno
+     - Anguila, al horno
+     - Anguila, cruda
+     - Anguila, hervida
+Atún  ->  Crudo / Al horno
+     - Atún, al horno
+     - Atún, crudo
+Huevo de gallina  ->  Hervido / Escalfado / Frito / Pasado por agua
+     - Huevo de gallina, escalfado
+     - Huevo de gallina, frito
+     - Huevo de gallina, pasado por agua
+     - Huevo de gallina, hervido, duro
+Caballa  ->  Cruda / Al horno
+     - Caballa, al horno
+     - Caballa, cruda
+Calamar  ->  Crudo / Asado
+     - Calamar, crudo
+     - Calamar, asado
+Carpa  ->  Cruda / Al horno
+     - Carpa, al horno
+     - Carpa, cruda
+Dorada  ->  Cruda / Plancha
+     - Dorada, cruda
+     - Dorada, plancha
+Lenguado  ->  Al horno / Frito / Plancha
+     - Lenguado, al horno
+     - Lenguado, frito
+     - Lenguado, plancha
+Mero  ->  Crudo / Plancha
+     - Mero, crudo
+     - Mero, plancha
+Mújol  ->  Crudo / Al horno
+     - Mújol, al horno
+     - Mújol, crudo
+Perca  ->  Cruda / Al horno
+     - Perca, al horno
+     - Perca, cruda
+Platija  ->  Cruda / Al vapor
+     - Platija, al vapor
+     - Platija, cruda
+Rape  ->  A la parrilla / Plancha
+     - Rape, a la parrilla
+     - Rape, plancha
+Arroz integral  ->  Crudo / Hervido
+     - Arroz integral, crudo
+     - Arroz integral, hervido
+Cerdo, solomillo  ->  Crudo / Asado
+     - Cerdo, solomillo, asado
+     - Cerdo, solomillo, crudo
+Pato, entero  ->  Crudo / Asado
+     - Pato, entero, asado
+     - Pato, entero, crudo
+Corazón, de vaca/buey  ->  Crudo / Cocido
+     - Corazón, de vaca/buey, cocido
+     - Corazón, de vaca/buey, crudo
+Pollo, entero, con piel  ->  Crudo / Asado
+     - Pollo, entero, con piel, asado
+     - Pollo, entero, con piel, crudo
+Vaca/buey, solomillo  ->  Crudo / A la plancha
+     - Vaca/buey, solomillo, crudo
+     - Vaca/buey, solomillo, a la plancha
+Garbanzo  ->  Crudo / Hervido
+     - Garbanzo, seco, crudo
+     - Garbanzo, hervido
+Guisante, congelado  ->  Crudo / Hervido
+     - Guisante, congelado, hervido
+     - Guisante, congelado, crudo
+Lenteja  ->  Cruda / Hervida
+     - Lenteja, seca, cruda
+     - Lenteja, hervida
+Pasta alimenticia, con huevo  ->  Cruda / Hervida
+     - Pasta alimenticia, con huevo, hervida
+     - Pasta alimenticia, con huevo, cruda
+Pasta alimenticia, integral  ->  Cruda / Hervida
+     - Pasta alimenticia, integral, cruda
+     - Pasta alimenticia, integral, hervida
+Sémola de trigo  ->  Cruda / Hervida
+     - Sémola de trigo, cruda
+     - Sémola de trigo, hervida
+Soja  ->  Cruda / Frita
+     - Soja, seca, cruda
+     - Soja, frita
+Brécol  ->  Crudo / Hervido
+     - Brécol, crudo
+     - Brécol, hervido
+Calabaza  ->  Cruda / Hervida
+     - Calabaza, hervida
+     - Calabaza, cruda
+Judía verde  ->  Cruda / Hervida
+     - Judía verde, cruda
+     - Judia verde, hervida
+Cebolla  ->  Hervida / Asada
+     - Cebolla, asada
+     - Cebolla, hervida
+Patata  ->  Cruda / Hervida / Asada
+     - Patata, asada
+     - Patata, cruda
+     - Patata, hervida
+Arroz  ->  Crudo / Hervido
+     - Arroz, hervido
+     - Arroz
+Cabrito lechal, costillar  ->  Crudo / Asado
+     - Cabrito lechal, costillar, crudo
+     - Cabrito lechal, costillar, asado
+Cordero lechal, costillar  ->  Crudo / Asado
+     - Cordero lechal, costillar, crudo
+     - Cordero lechal, costillar, asado
+Cordero ligero, costillar  ->  Crudo / Asado
+     - Cordero ligero, costillar, crudo
+     - Cordero ligero, costillar, asado

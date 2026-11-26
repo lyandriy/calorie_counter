@@ -50,7 +50,8 @@ class ManageMealsScreen extends StatelessWidget {
                   title: Text(meal.name),
                   subtitle: Text(
                     '${meal.goalCalories} kcal · P ${meal.goalProtein} g · '
-                    'H ${meal.goalCarbs} g · G ${meal.goalFat} g',
+                    'H ${meal.goalCarbs} g · G ${meal.goalFat} g · '
+                    'F ${meal.goalFiber} g',
                   ),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () {

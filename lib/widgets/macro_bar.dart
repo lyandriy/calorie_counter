@@ -1,11 +1,45 @@
 import 'package:flutter/material.dart';
 
+import '../models/food.dart';
+
 // Colores de cada macro, compartidos por toda la app.
 const Color proteinColor = Color(0xFFE5574F);
 const Color carbsColor = Color(0xFFF2A93B);
 const Color fatColor = Color(0xFF4F8FE5);
+const Color fiberColor = Color(0xFF5AAE61);
 
-// Una barra de macro individual. La escribimos UNA vez y la usamos 3 veces.
+// La línea que va debajo de la barra de hidratos:
+// "De los cuales azúcares 32 g · complejos 80 g (sin datos en 2 alimentos)".
+class CarbSplitText extends StatelessWidget {
+  const CarbSplitText({super.key, required this.split});
+
+  final CarbSplit split;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+
+    final String text;
+    if (!split.hasData && split.missing == 0) {
+      return const SizedBox.shrink(); // no hay hidratos que repartir
+    } else if (!split.hasData) {
+      text = 'Azúcares: sin datos';
+    } else {
+      final missing = split.missing;
+      text = 'De los cuales azúcares ${split.sugars.round()} g · '
+          'complejos ${split.complex.round()} g'
+          '${missing == 0 ? '' : ' (sin datos en $missing '
+              '${missing == 1 ? 'alimento' : 'alimentos'})'}';
+    }
+
+    return Padding(
+      padding: const EdgeInsets.only(top: 4),
+      child: Text(text, style: textTheme.bodySmall),
+    );
+  }
+}
+
+// Una barra de macro individual. La escribimos UNA vez y la usamos para cada macro.
 class MacroBar extends StatelessWidget {
   const MacroBar({
     super.key,

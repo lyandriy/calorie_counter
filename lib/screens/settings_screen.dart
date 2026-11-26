@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/menu_button.dart';
+
 import 'goals_screen.dart';
 import 'manage_foods_screen.dart';
 import 'manage_meals_screen.dart';
 import 'about_data_screen.dart';
 import 'calculator_screen.dart';
+import 'backup_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -12,7 +15,7 @@ class SettingsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Ajustes')),
+      appBar: AppBar(leading: menuButton(context), title: const Text('Ajustes')),
       body: ListView(
         children: [
           ListTile(
@@ -80,6 +83,18 @@ class SettingsScreen extends StatelessWidget {
                 MaterialPageRoute(
                   builder: (context) => const AboutDataScreen(),
                 ),
+              );
+            },
+          ),
+          ListTile(
+            leading: const Icon(Icons.backup_outlined),
+            title: const Text('Copia de seguridad'),
+            subtitle: const Text('Guardar y restaurar tus datos'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const BackupScreen()),
               );
             },
           ),

@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/menu_button.dart';
 import '../widgets/day_selector.dart';
 import '../widgets/home_cards.dart';
-import 'goals_screen.dart';
+import '../widgets/supplements_card.dart';
 import '../widgets/water_card.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -11,7 +12,7 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Mi diario')),
+      appBar: AppBar(leading: menuButton(context), title: const Text('Mi diario')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: const [
@@ -22,6 +23,8 @@ class HomeScreen extends StatelessWidget {
           MacrosCard(),
           SizedBox(height: 16),
           WaterCard(),
+          SizedBox(height: 16),
+          SupplementsCard(),
           SizedBox(height: 16),
           MealsCard(),
         ],

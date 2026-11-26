@@ -16,6 +16,7 @@ class _GoalsScreenState extends State<GoalsScreen> {
   late final TextEditingController protein;
   late final TextEditingController carbs;
   late final TextEditingController fat;
+  late final TextEditingController fiber;
   late final TextEditingController water;
 
   @override
@@ -26,6 +27,7 @@ class _GoalsScreenState extends State<GoalsScreen> {
     protein = TextEditingController(text: '${g.protein}');
     carbs = TextEditingController(text: '${g.carbs}');
     fat = TextEditingController(text: '${g.fat}');
+    fiber = TextEditingController(text: '${g.fiber}');
     water = TextEditingController(text: '${g.water}');
   }
 
@@ -35,6 +37,7 @@ class _GoalsScreenState extends State<GoalsScreen> {
     protein.dispose();
     carbs.dispose();
     fat.dispose();
+    fiber.dispose();
     water.dispose();
     super.dispose();
   }
@@ -48,6 +51,7 @@ class _GoalsScreenState extends State<GoalsScreen> {
       _value(protein) > 0 &&
       _value(carbs) > 0 &&
       _value(fat) > 0 &&
+      _value(fiber) > 0 &&
       _value(water) > 0;
 
   Widget _field(String label, String suffix, TextEditingController controller) {
@@ -74,6 +78,7 @@ class _GoalsScreenState extends State<GoalsScreen> {
         protein: _value(protein),
         carbs: _value(carbs),
         fat: _value(fat),
+        fiber: _value(fiber),
         water: _value(water),
       ),
     );
@@ -99,8 +104,11 @@ class _GoalsScreenState extends State<GoalsScreen> {
           _field('Proteínas', 'g', protein),
           _field('Hidratos', 'g', carbs),
           _field('Grasas', 'g', fat),
+          _field('Fibra', 'g', fiber),
           Text(
-            'Tus macros suman $macroKcal kcal ($diffText respecto a tu objetivo de calorías).',
+            'Tus macros suman $macroKcal kcal ($diffText respecto a tu objetivo de calorías). '
+            'La fibra no se cuenta en las calorías. Se recomiendan unos 14 g '
+            'por cada 1000 kcal (${Goals.fiberFor(_value(calories))} g para tu objetivo).',
             style: textTheme.bodySmall,
           ),
           const SizedBox(height: 24),

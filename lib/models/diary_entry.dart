@@ -24,6 +24,12 @@ class DiaryEntry {
   double get protein => _nutrition.protein * grams / 100;
   double get carbs => _nutrition.carbs * grams / 100;
   double get fat => _nutrition.fat * grams / 100;
+  double get fiber => _nutrition.fiber * grams / 100;
+  // null si el alimento no tiene el dato de azúcares.
+  double? get sugars {
+    final s = _nutrition.sugars;
+    return s == null ? null : s * grams / 100;
+  }
 
   Map<String, dynamic> toJson() => {
         'food': food.toJson(),

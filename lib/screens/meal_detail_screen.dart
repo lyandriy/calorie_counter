@@ -37,6 +37,7 @@ class MealDetailScreen extends StatelessWidget {
           final protein = entries.fold(0.0, (sum, e) => sum + e.protein);
           final carbs = entries.fold(0.0, (sum, e) => sum + e.carbs);
           final fat = entries.fold(0.0, (sum, e) => sum + e.fat);
+          final fiber = entries.fold(0.0, (sum, e) => sum + e.fiber);
 
           return Column(
             children: [
@@ -59,12 +60,25 @@ class MealDetailScreen extends StatelessWidget {
                         goal: meal.goalCarbs,
                         color: const Color(0xFFF2A93B),
                       ),
+                      Align(
+                        alignment: Alignment.centerLeft,
+                        child: CarbSplitText(
+                          split: Diary.carbSplitOf(entries),
+                        ),
+                      ),
                       const SizedBox(height: 12),
                       MacroBar(
                         label: 'Grasas',
                         consumed: fat.round(),
                         goal: meal.goalFat,
                         color: const Color(0xFF4F8FE5),
+                      ),
+                      const SizedBox(height: 12),
+                      MacroBar(
+                        label: 'Fibra',
+                        consumed: fiber.round(),
+                        goal: meal.goalFiber,
+                        color: fiberColor,
                       ),
                     ],
                   ),
@@ -108,7 +122,11 @@ class MealDetailScreen extends StatelessWidget {
                                   showDragHandle: true,
                                   builder: (context) => QuantitySheet(
                                     food: entry.food,
-                                    entry: entry,
+                                    initial: (
+                                      state: entry.state,
+                                      unit: entry.unit,
+                                      amount: entry.amount,
+                                    ),
                                   ),
                                 );
                                 if (selection != null) {

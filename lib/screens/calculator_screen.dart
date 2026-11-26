@@ -117,8 +117,8 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
         title: const Text('¿Usar estos objetivos?'),
         content: Text(
           'Tus objetivos diarios pasarán a ser ${plan.calories} kcal, '
-          '${plan.protein} g de proteínas, ${plan.carbs} g de hidratos y '
-          '${plan.fat} g de grasas. Podrás cambiarlos cuando quieras en '
+          '${plan.protein} g de proteínas, ${plan.carbs} g de hidratos, '
+          '${plan.fat} g de grasas y ${plan.fiber} g de fibra. Podrás cambiarlos cuando quieras en '
           'Ajustes → Objetivos diarios.',
         ),
         actions: [
@@ -142,6 +142,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
         protein: plan.protein,
         carbs: plan.carbs,
         fat: plan.fat,
+        fiber: plan.fiber,
         water: goalsStore.goals.water,
       ),
     );
@@ -229,6 +230,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
             _row('Proteínas', '${plan.protein} g (${split.proteinPct} %)'),
             _row('Hidratos', '${plan.carbs} g (${split.carbsPct} %)'),
             _row('Grasas', '${plan.fat} g (${split.fatPct} %)'),
+            _row('Fibra', '${plan.fiber} g (14 g por 1000 kcal)'),
             if (plan.raisedToMinimum) ...[
               const SizedBox(height: 12),
               Text(

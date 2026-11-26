@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/menu_button.dart';
 import '../models/body_entry.dart';
 import '../stores/body_store.dart';
 import '../utils.dart';
@@ -30,7 +31,7 @@ class _BodyScreenState extends State<BodyScreen> {
         days == 0 ? null : addDays(dateOnly(DateTime.now()), -days);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Cuerpo')),
+      appBar: AppBar(leading: menuButton(context), title: const Text('Cuerpo')),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: _open,
         icon: const Icon(Icons.add),

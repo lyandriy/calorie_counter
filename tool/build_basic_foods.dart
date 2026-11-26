@@ -81,6 +81,7 @@ void main() {
 
   final foods = <Map<String, dynamic>>[];
   final skipped = <String>[];
+  final incoherentSugars = <String>[];
 
   for (final row in rows.skip(1)) {
     final name = cell(row, 'f_ori_name');
@@ -90,6 +91,8 @@ void main() {
     final protein = grams(row, 'PROT');
     final carbs = grams(row, 'CHO');
     final fat = grams(row, 'FAT');
+    // La fibra es opcional: si BEDCA no la da, la app la cuenta como 0.
+    final fiber = grams(row, 'FIBT');
 
     // Si falta algun dato, no lo inventamos: omitimos el alimento.
     if (energy == null || protein == null || carbs == null || fat == null) {
@@ -103,6 +106,14 @@ void main() {
       continue;
     }
 
+    // Los azúcares también: si no vienen, se quedan "sin datos" (no 0).
+    // Si superan a los hidratos, el dato es incoherente y no se usa.
+    var sugars = grams(row, 'SUGAR');
+    if (sugars != null && sugars > carbs + 0.5) {
+      incoherentSugars.add('$name  (hidratos $carbs g, azúcares $sugars g)');
+      sugars = null;
+    }
+
     foods.add({
       'name': name,
       'states': {
@@ -111,6 +122,8 @@ void main() {
           'protein': protein,
           'carbs': carbs,
           'fat': fat,
+          'fiber': ?fiber,
+          'sugars': ?sugars,
         },
       },
       'units': [
@@ -131,6 +144,11 @@ void main() {
   stdout.writeln('Filas leidas: ${rows.length - 1}');
   stdout.writeln('Alimentos incluidos: ${foods.length}');
   stdout.writeln('Omitidos por datos incompletos: ${skipped.length} (lista en $skippedPath)');
+  stdout.writeln(
+    'Con azucares: ${foods.where((f) => (f['states']['Natural'] as Map).containsKey('sugars')).length}',
+  );
+  stdout.writeln('Azucares descartados por incoherentes: ${incoherentSugars.length}');
+  incoherentSugars.forEach(stdout.writeln);
   stdout.writeln('Unidades de energia encontradas: $energyUnits');
   stdout.writeln('Unidades no reconocidas: $unknownUnits');
   stdout.writeln('Archivo generado: $outputPath');

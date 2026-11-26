@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/day_totals.dart';
 import '../models/diary_entry.dart';
+import '../models/food.dart';
 import '../models/meal.dart';
 import '../utils.dart';
 
@@ -45,6 +46,8 @@ class Diary extends ChangeNotifier {
       protein: entries.fold(0.0, (sum, e) => sum + e.protein),
       carbs: entries.fold(0.0, (sum, e) => sum + e.carbs),
       fat: entries.fold(0.0, (sum, e) => sum + e.fat),
+      fiber: entries.fold(0.0, (sum, e) => sum + e.fiber),
+      carbSplit: carbSplitOf(entries),
       entryCount: entries.length,
     );
   }
@@ -96,6 +99,12 @@ class Diary extends ChangeNotifier {
   double get totalProtein => totalsOn(_selectedDate).protein;
   double get totalCarbs => totalsOn(_selectedDate).carbs;
   double get totalFat => totalsOn(_selectedDate).fat;
+  double get totalFiber => totalsOn(_selectedDate).fiber;
+  CarbSplit get totalCarbSplit => totalsOn(_selectedDate).carbSplit;
+
+  // Hidratos simples y complejos de una lista de entradas.
+  static CarbSplit carbSplitOf(Iterable<DiaryEntry> entries) =>
+      CarbSplit.of([for (final e in entries) (carbs: e.carbs, sugars: e.sugars)]);
   // ─────────────────────────────────────────────────────────────────────
 
   int caloriesFor(Meal meal) =>

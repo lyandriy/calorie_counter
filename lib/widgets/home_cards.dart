@@ -105,12 +105,23 @@ class MacrosCard extends StatelessWidget {
                   goal: goals.carbs,
                   color: const Color(0xFFF2A93B),
                 ),
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: CarbSplitText(split: diary.totalCarbSplit),
+                ),
                 const SizedBox(height: 16),
                 MacroBar(
                   label: 'Grasas',
                   consumed: diary.totalFat.round(),
                   goal: goals.fat,
                   color: const Color(0xFF4F8FE5),
+                ),
+                const SizedBox(height: 16),
+                MacroBar(
+                  label: 'Fibra',
+                  consumed: diary.totalFiber.round(),
+                  goal: goals.fiber,
+                  color: fiberColor,
                 ),
               ],
             ),

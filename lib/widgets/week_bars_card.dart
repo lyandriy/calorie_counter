@@ -1,13 +1,27 @@
 import 'package:flutter/material.dart';
 
-import '../models/day_totals.dart';
 import '../utils.dart';
 
-class WeekCaloriesCard extends StatelessWidget {
-  const WeekCaloriesCard({super.key, required this.days, required this.goal});
+// Gráfico de barras de una semana: un valor por día y una línea con el objetivo.
+class WeekBarsCard extends StatelessWidget {
+  const WeekBarsCard({
+    super.key,
+    required this.title,
+    required this.dates,
+    required this.values,
+    required this.goal,
+    required this.unit,
+    this.highlightOverGoal = false,
+    this.summary,
+  });
 
-  final List<DayTotals> days; // los 7 días, de lunes a domingo
-  final int goal; // objetivo diario de calorías
+  final String title;
+  final List<DateTime> dates; // los 7 días, de lunes a domingo
+  final List<double?> values; // uno por día; null = sin registros
+  final int goal;
+  final String unit;
+  final bool highlightOverGoal; // en rojo los días que superan el objetivo
+  final String? summary; // una línea de resumen bajo el título
 
   static const double _chartHeight = 160;
   static const List<String> _weekdayLetters = ['L', 'M', 'X', 'J', 'V', 'S', 'D'];
@@ -18,13 +32,19 @@ class WeekCaloriesCard extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
     final today = dateOnly(DateTime.now());
 
-    // El valor más alto que hay que poder dibujar: el mayor entre el
-    // objetivo y el mejor día. Dejamos un 20% de margen por arriba.
-    var highest = goal;
-    for (final d in days) {
-      if (d.calories > highest) highest = d.calories;
+    // El valor más alto que hay que poder dibujar: el mayor entre el objetivo
+    // y el mejor día. Dejamos un 20 % de margen por arriba.
+    var highest = goal.toDouble();
+    for (final v in values) {
+      if (v != null && v > highest) highest = v;
     }
     final scale = highest * 1.2;
+
+    final note = highlightOverGoal
+        ? 'La línea marca tu objetivo ($goal $unit). '
+            'En rojo, los días que lo superas.'
+        : 'La línea marca tu objetivo ($goal $unit).';
+    final summaryText = summary;
 
     return Card(
       child: Padding(
@@ -32,7 +52,11 @@ class WeekCaloriesCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('Calorías por día', style: textTheme.titleMedium),
+            Text(title, style: textTheme.titleMedium),
+            if (summaryText != null) ...[
+              const SizedBox(height: 2),
+              Text(summaryText, style: textTheme.bodySmall),
+            ],
             const SizedBox(height: 16),
             SizedBox(
               height: _chartHeight,
@@ -42,26 +66,28 @@ class WeekCaloriesCard extends StatelessWidget {
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.end,
                     children: [
-                      for (final day in days)
+                      for (final value in values)
                         Expanded(
                           child: Column(
                             mainAxisAlignment: MainAxisAlignment.end,
                             children: [
-                              if (day.hasEntries)
-                                Text('${day.calories}',
-                                    style: textTheme.labelSmall),
+                              if (value != null)
+                                Text(
+                                  '${value.round()}',
+                                  style: textTheme.labelSmall,
+                                ),
                               const SizedBox(height: 2),
                               Container(
-                                // Altura proporcional a las calorías.
-                                height: day.hasEntries
-                                    ? _chartHeight * day.calories / scale
+                                // Altura proporcional al valor.
+                                height: value != null
+                                    ? _chartHeight * value / scale
                                     : 3,
                                 margin:
                                     const EdgeInsets.symmetric(horizontal: 6),
                                 decoration: BoxDecoration(
-                                  color: !day.hasEntries
+                                  color: value == null
                                       ? colors.surfaceContainerHighest
-                                      : day.calories > goal
+                                      : (highlightOverGoal && value > goal)
                                           ? colors.error
                                           : colors.primary,
                                   borderRadius: const BorderRadius.vertical(
@@ -88,26 +114,22 @@ class WeekCaloriesCard extends StatelessWidget {
             // Las letras de los días (el de hoy, resaltado).
             Row(
               children: [
-                for (var i = 0; i < days.length; i++)
+                for (var i = 0; i < dates.length; i++)
                   Expanded(
                     child: Text(
                       _weekdayLetters[i],
                       textAlign: TextAlign.center,
                       style: textTheme.labelMedium?.copyWith(
                         fontWeight:
-                            days[i].date == today ? FontWeight.bold : null,
-                        color: days[i].date == today ? colors.primary : null,
+                            dates[i] == today ? FontWeight.bold : null,
+                        color: dates[i] == today ? colors.primary : null,
                       ),
                     ),
                   ),
               ],
             ),
             const SizedBox(height: 12),
-            Text(
-              'La línea marca tu objetivo ($goal kcal). '
-              'En rojo, los días que lo superas.',
-              style: textTheme.bodySmall,
-            ),
+            Text(note, style: textTheme.bodySmall),
           ],
         ),
       ),

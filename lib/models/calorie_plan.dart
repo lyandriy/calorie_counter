@@ -1,3 +1,5 @@
+import 'goals.dart';
+
 // La fórmula usa una constante distinta según el sexo.
 enum Sex {
   female('Mujer', -161),
@@ -59,6 +61,7 @@ class CaloriePlan {
     required this.protein,
     required this.carbs,
     required this.fat,
+    required this.fiber,
     required this.raisedToMinimum,
   });
 
@@ -68,6 +71,7 @@ class CaloriePlan {
   final int protein; // gramos
   final int carbs;
   final int fat;
+  final int fiber; // gramos (no aporta calorías en este cálculo)
   final bool raisedToMinimum; // true si el resultado se subió hasta el mínimo
 
   // Por debajo de esto no conviene ir sin supervisión profesional.
@@ -104,6 +108,7 @@ class CaloriePlan {
       protein: (calories * split.proteinPct / 100 / 4).round(),
       carbs: (calories * split.carbsPct / 100 / 4).round(),
       fat: (calories * split.fatPct / 100 / 9).round(),
+      fiber: Goals.fiberFor(calories), // unos 14 g por cada 1000 kcal
       raisedToMinimum: raised,
     );
   }

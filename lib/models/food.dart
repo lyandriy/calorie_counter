@@ -1,17 +1,37 @@
-// Valores nutricionales por cada 100 g: calorías, proteínas, hidratos, grasas.
+// Valores nutricionales por cada 100 g: calorías, proteínas, hidratos, grasas,
+// fibra y azúcares.
 class Nutrition {
-  const Nutrition(this.calories, this.protein, this.carbs, this.fat);
+  const Nutrition(
+    this.calories,
+    this.protein,
+    this.carbs,
+    this.fat, [
+    this.fiber = 0, // opcional: 0 si no se conoce
+    this.sugars, // opcional: null si no se conoce (¡no es lo mismo que 0!)
+  ]);
 
   final int calories;
   final double protein;
   final double carbs;
   final double fat;
+  final double fiber;
+  // Hidratos simples: "de los cuales azúcares" en las etiquetas.
+  final double? sugars;
+
+  // Hidratos complejos (sobre todo almidón): el resto de los hidratos.
+  // null si no se conocen los azúcares.
+  double? get complexCarbs {
+    final s = sugars;
+    return s == null ? null : (carbs - s).clamp(0, carbs).toDouble();
+  }
 
   Map<String, dynamic> toJson() => {
         'calories': calories,
         'protein': protein,
         'carbs': carbs,
         'fat': fat,
+        'fiber': fiber,
+        if (sugars != null) 'sugars': sugars,
       };
 
   factory Nutrition.fromJson(Map<String, dynamic> json) => Nutrition(
@@ -19,7 +39,54 @@ class Nutrition {
         (json['protein'] as num).toDouble(),
         (json['carbs'] as num).toDouble(),
         (json['fat'] as num).toDouble(),
+        // Los datos guardados antes de añadir la fibra no tienen esta clave.
+        (json['fiber'] as num?)?.toDouble() ?? 0,
+        (json['sugars'] as num?)?.toDouble(),
       );
+}
+
+// Cómo se reparten los hidratos de varios alimentos entre simples (azúcares)
+// y complejos. Solo suma los alimentos con el dato de azúcares, y cuenta
+// cuántos no lo tienen, para poder avisar.
+class CarbSplit {
+  const CarbSplit({
+    required this.sugars,
+    required this.complex,
+    required this.known,
+    required this.missing,
+  });
+
+  final double sugars; // gramos, de los alimentos con el dato
+  final double complex; // gramos, de esos mismos alimentos
+  final int known; // alimentos con el dato
+  final int missing; // alimentos sin el dato
+
+  static const empty = CarbSplit(sugars: 0, complex: 0, known: 0, missing: 0);
+
+  bool get hasData => known > 0;
+  bool get complete => missing == 0;
+
+  // Cada elemento: los hidratos y los azúcares (null = sin dato) de un alimento.
+  // Los que no tienen hidratos no cuentan como "sin dato": no hay nada que repartir.
+  factory CarbSplit.of(Iterable<({double carbs, double? sugars})> items) {
+    var sugars = 0.0, complex = 0.0, known = 0, missing = 0;
+    for (final i in items) {
+      final s = i.sugars;
+      if (s == null) {
+        if (i.carbs > 0) missing++;
+        continue;
+      }
+      known++;
+      sugars += s;
+      complex += (i.carbs - s).clamp(0, i.carbs);
+    }
+    return CarbSplit(
+      sugars: sugars,
+      complex: complex,
+      known: known,
+      missing: missing,
+    );
+  }
 }
 
 // Una unidad de medida y a cuántos gramos equivale.
@@ -68,9 +135,11 @@ class Food {
   String get key => barcode ?? '${name.toLowerCase()}|${brand ?? ''}';
 
   // "Danone · 52 kcal · 100 g", para mostrar en las listas.
+  // Si tiene varios estados, indica a cuál corresponden las calorías.
   String get summary {
     final brandText = brand == null ? '' : '$brand · ';
-    return '$brandText${defaultNutrition.calories} kcal · 100 g';
+    final stateText = states.length > 1 ? ' (${defaultState.toLowerCase()})' : '';
+    return '$brandText${defaultNutrition.calories} kcal$stateText · 100 g';
   }
 
   Map<String, dynamic> toJson() => {

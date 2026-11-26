@@ -9,7 +9,9 @@
           "calories": 291,
           "protein": 23.4,
           "carbs": 0.0,
-          "fat": 22.1
+          "fat": 22.1,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -27,7 +29,9 @@
           "calories": 38,
           "protein": 1.7,
           "carbs": 2.45,
-          "fat": 2.36538
+          "fat": 2.36538,
+          "fiber": 0.0,
+          "sugars": 2.3
         }
       },
       "units": [
@@ -45,7 +49,8 @@
           "calories": 544,
           "protein": 8.7,
           "carbs": 0.09,
-          "fat": 57.5
+          "fat": 57.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -63,7 +68,8 @@
           "calories": 48,
           "protein": 3.1,
           "carbs": 4.6,
-          "fat": 1.9
+          "fat": 1.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -81,7 +87,8 @@
           "calories": 111,
           "protein": 3.8,
           "carbs": 22.9,
-          "fat": 0.34
+          "fat": 0.34,
+          "fiber": 1.6
         }
       },
       "units": [
@@ -99,7 +106,8 @@
           "calories": 95,
           "protein": 14.56,
           "carbs": 0.0,
-          "fat": 3.95
+          "fat": 3.95,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -111,13 +119,22 @@
       ]
     },
     {
-      "name": "Cerdo, lomo, asado",
+      "name": "Cerdo, lomo",
       "states": {
-        "Natural": {
+        "Crudo": {
+          "calories": 152,
+          "protein": 18.0,
+          "carbs": 0.0,
+          "fat": 8.9,
+          "fiber": 0.0
+        },
+        "Asado": {
           "calories": 236,
           "protein": 27.0,
           "carbs": 0.0,
-          "fat": 14.2707
+          "fat": 14.2707,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -135,7 +152,8 @@
           "calories": 212,
           "protein": 19.0,
           "carbs": 0.0,
-          "fat": 15.2
+          "fat": 15.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -153,7 +171,8 @@
           "calories": 395,
           "protein": 22.21,
           "carbs": 2.0,
-          "fat": 34.5
+          "fat": 34.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -171,7 +190,9 @@
           "calories": 298,
           "protein": 1.2,
           "carbs": 2.70609,
-          "fat": 31.9038
+          "fat": 31.9038,
+          "fiber": 2.9,
+          "sugars": 2.52427
         }
       },
       "units": [
@@ -189,7 +210,9 @@
           "calories": 101,
           "protein": 1.2,
           "carbs": 23.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 2.9,
+          "sugars": 10.7
         }
       },
       "units": [
@@ -207,7 +230,9 @@
           "calories": 12,
           "protein": 2.2,
           "carbs": 0.3,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.6,
+          "sugars": 0.3
         }
       },
       "units": [
@@ -225,7 +250,8 @@
           "calories": 19,
           "protein": 0.5,
           "carbs": 2.8,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 0.9
         }
       },
       "units": [
@@ -237,49 +263,30 @@
       ]
     },
     {
-      "name": "Anguila, al horno",
+      "name": "Anguila",
       "states": {
-        "Natural": {
-          "calories": 222,
-          "protein": 23.7,
-          "carbs": 0.0,
-          "fat": 14.2222
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Anguila, cruda",
-      "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 218,
           "protein": 19.97,
           "carbs": 0.0,
-          "fat": 15.525
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Anguila, hervida",
-      "states": {
-        "Natural": {
+          "fat": 15.525,
+          "fiber": 0.0
+        },
+        "Hervida": {
           "calories": 196,
           "protein": 20.5,
           "carbs": 0.0,
-          "fat": 12.7778
+          "fat": 12.7778,
+          "fiber": 0.0,
+          "sugars": 0.0
+        },
+        "Al horno": {
+          "calories": 222,
+          "protein": 23.7,
+          "carbs": 0.0,
+          "fat": 14.2222,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -297,7 +304,8 @@
           "calories": 253,
           "protein": 23.0,
           "carbs": 0.0,
-          "fat": 13.9
+          "fat": 13.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -315,7 +323,8 @@
           "calories": 299,
           "protein": 17.0,
           "carbs": 0.0,
-          "fat": 26.0
+          "fat": 26.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -327,13 +336,22 @@
       ]
     },
     {
-      "name": "Atún, al horno",
+      "name": "Atún",
       "states": {
-        "Natural": {
+        "Crudo": {
+          "calories": 119,
+          "protein": 22.0,
+          "carbs": 0.0,
+          "fat": 3.3,
+          "fiber": 0.0
+        },
+        "Al horno": {
           "calories": 189,
           "protein": 29.4,
           "carbs": 0.0,
-          "fat": 7.88889
+          "fat": 7.88889,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -351,7 +369,8 @@
           "calories": 79,
           "protein": 18.3,
           "carbs": 0.0,
-          "fat": 0.55
+          "fat": 0.55,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -369,7 +388,8 @@
           "calories": 884,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 100.0
+          "fat": 100.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -387,7 +407,8 @@
           "calories": 883,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 99.9
+          "fat": 99.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -405,7 +426,8 @@
           "calories": 884,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 100.0
+          "fat": 100.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -423,7 +445,8 @@
           "calories": 883,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 99.9
+          "fat": 99.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -441,7 +464,8 @@
           "calories": 884,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 100.0
+          "fat": 100.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -459,7 +483,8 @@
           "calories": 884,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 100.0
+          "fat": 100.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -477,7 +502,8 @@
           "calories": 884,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 100.0
+          "fat": 100.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -495,7 +521,8 @@
           "calories": 883,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 99.9
+          "fat": 99.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -513,7 +540,8 @@
           "calories": 883,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 99.9
+          "fat": 99.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -531,7 +559,8 @@
           "calories": 730,
           "protein": 0.7,
           "carbs": 0.5,
-          "fat": 82.0
+          "fat": 82.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -549,7 +578,8 @@
           "calories": 153,
           "protein": 13.1,
           "carbs": 0.4,
-          "fat": 11.1
+          "fat": 11.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -561,49 +591,37 @@
       ]
     },
     {
-      "name": "Huevo de gallina, escalfado",
+      "name": "Huevo de gallina",
       "states": {
-        "Natural": {
+        "Hervido": {
+          "calories": 145,
+          "protein": 12.5,
+          "carbs": 0.3,
+          "fat": 10.5
+        },
+        "Escalfado": {
           "calories": 146,
           "protein": 12.6,
           "carbs": 0.3,
-          "fat": 10.6024
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Huevo de gallina, frito",
-      "states": {
-        "Natural": {
+          "fat": 10.6024,
+          "fiber": 0.0,
+          "sugars": 0.3
+        },
+        "Frito": {
           "calories": 185,
           "protein": 13.4,
           "carbs": 0.3,
-          "fat": 14.5783
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Huevo de gallina, pasado por agua",
-      "states": {
-        "Natural": {
+          "fat": 14.5783,
+          "fiber": 0.0,
+          "sugars": 0.3
+        },
+        "Pasado por agua": {
           "calories": 144,
           "protein": 12.5,
           "carbs": 0.3,
-          "fat": 10.3615
+          "fat": 10.3615,
+          "fiber": 0.0,
+          "sugars": 0.3
         }
       },
       "units": [
@@ -621,7 +639,9 @@
           "calories": 228,
           "protein": 10.2,
           "carbs": 0.8,
-          "fat": 20.7229
+          "fat": 20.7229,
+          "fiber": 0.0,
+          "sugars": 0.8
         }
       },
       "units": [
@@ -639,7 +659,8 @@
           "calories": 662,
           "protein": 31.7,
           "carbs": 2.1,
-          "fat": 59.3
+          "fat": 59.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -657,7 +678,8 @@
           "calories": 163,
           "protein": 13.7,
           "carbs": 1.2,
-          "fat": 11.9
+          "fat": 11.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -675,7 +697,8 @@
           "calories": 490,
           "protein": 4.6,
           "carbs": 58.0,
-          "fat": 26.6
+          "fat": 26.6,
+          "fiber": 3.5
         }
       },
       "units": [
@@ -693,7 +716,8 @@
           "calories": 430,
           "protein": 7.4,
           "carbs": 68.3,
-          "fat": 13.8
+          "fat": 13.8,
+          "fiber": 1.1
         }
       },
       "units": [
@@ -711,7 +735,8 @@
           "calories": 435,
           "protein": 8.3,
           "carbs": 66.6,
-          "fat": 14.8
+          "fat": 14.8,
+          "fiber": 1.4
         }
       },
       "units": [
@@ -729,7 +754,9 @@
           "calories": 454,
           "protein": 5.6,
           "carbs": 65.9,
-          "fat": 18.4833
+          "fat": 18.4833,
+          "fiber": 0.6,
+          "sugars": 65.2
         }
       },
       "units": [
@@ -747,7 +774,9 @@
           "calories": 499,
           "protein": 6.5,
           "carbs": 63.0,
-          "fat": 24.477
+          "fat": 24.477,
+          "fiber": 1.3,
+          "sugars": 48.7
         }
       },
       "units": [
@@ -765,7 +794,8 @@
           "calories": 15,
           "protein": 0.3,
           "carbs": 3.4,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 1.0
         }
       },
       "units": [
@@ -783,7 +813,8 @@
           "calories": 547,
           "protein": 8.6,
           "carbs": 49.8,
-          "fat": 35.0
+          "fat": 35.0,
+          "fiber": 3.9
         }
       },
       "units": [
@@ -801,7 +832,8 @@
           "calories": 515,
           "protein": 6.4,
           "carbs": 63.0,
-          "fat": 26.3
+          "fat": 26.3,
+          "fiber": 1.6
         }
       },
       "units": [
@@ -819,7 +851,8 @@
           "calories": 587,
           "protein": 7.1,
           "carbs": 47.6,
-          "fat": 41.3
+          "fat": 41.3,
+          "fiber": 1.8
         }
       },
       "units": [
@@ -837,7 +870,9 @@
           "calories": 170,
           "protein": 14.6,
           "carbs": 0.4,
-          "fat": 12.2892
+          "fat": 12.2892,
+          "fiber": 0.0,
+          "sugars": 0.4
         }
       },
       "units": [
@@ -855,7 +890,9 @@
           "calories": 397,
           "protein": 0.0,
           "carbs": 97.6,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugars": 97.6
         }
       },
       "units": [
@@ -873,7 +910,8 @@
           "calories": 533,
           "protein": 8.2,
           "carbs": 41.5,
-          "fat": 37.4
+          "fat": 37.4,
+          "fiber": 9.1
         }
       },
       "units": [
@@ -909,7 +947,9 @@
           "calories": 541,
           "protein": 5.4,
           "carbs": 56.02,
-          "fat": 33.0
+          "fat": 33.0,
+          "fiber": 1.1,
+          "sugars": 54.7
         }
       },
       "units": [
@@ -927,7 +967,9 @@
           "calories": 123,
           "protein": 5.5,
           "carbs": 11.9,
-          "fat": 5.92593
+          "fat": 5.92593,
+          "fiber": 0.0,
+          "sugars": 11.9
         }
       },
       "units": [
@@ -945,7 +987,9 @@
           "calories": 484,
           "protein": 13.05,
           "carbs": 44.9,
-          "fat": 28.07
+          "fat": 28.07,
+          "fiber": 5.9,
+          "sugars": 44.1
         }
       },
       "units": [
@@ -963,7 +1007,9 @@
           "calories": 406,
           "protein": 0.0,
           "carbs": 100.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0,
+          "sugars": 100.0
         }
       },
       "units": [
@@ -981,7 +1027,9 @@
           "calories": 158,
           "protein": 4.9,
           "carbs": 22.3,
-          "fat": 5.36508
+          "fat": 5.36508,
+          "fiber": 0.3,
+          "sugars": 17.5
         }
       },
       "units": [
@@ -1017,7 +1065,8 @@
           "calories": 507,
           "protein": 10.3,
           "carbs": 58.2,
-          "fat": 25.9
+          "fat": 25.9,
+          "fiber": 6.3
         }
       },
       "units": [
@@ -1035,7 +1084,9 @@
           "calories": 782,
           "protein": 0.46,
           "carbs": 2.84,
-          "fat": 86.89
+          "fat": 86.89,
+          "fiber": 0.14,
+          "sugars": 0.28
         }
       },
       "units": [
@@ -1071,7 +1122,8 @@
           "calories": 34,
           "protein": 1.0,
           "carbs": 6.4,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 1.9
         }
       },
       "units": [
@@ -1089,7 +1141,8 @@
           "calories": 16,
           "protein": 0.8,
           "carbs": 2.6,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 1.9
         }
       },
       "units": [
@@ -1107,7 +1160,8 @@
           "calories": 99,
           "protein": 22.1,
           "carbs": 0.0,
-          "fat": 1.05714
+          "fat": 1.05714,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1125,7 +1179,8 @@
           "calories": 109,
           "protein": 26.0,
           "carbs": 0.0,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1143,7 +1198,8 @@
           "calories": 163,
           "protein": 30.0,
           "carbs": 0.0,
-          "fat": 4.7
+          "fat": 4.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1161,7 +1217,8 @@
           "calories": 205,
           "protein": 32.2,
           "carbs": 0.0,
-          "fat": 8.4
+          "fat": 8.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1179,7 +1236,8 @@
           "calories": 204,
           "protein": 26.23,
           "carbs": 0.0,
-          "fat": 4.73
+          "fat": 4.73,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1197,7 +1255,8 @@
           "calories": 75,
           "protein": 15.4,
           "carbs": 1.0,
-          "fat": 1.59
+          "fat": 1.59,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1209,13 +1268,21 @@
       ]
     },
     {
-      "name": "Caballa, al horno",
+      "name": "Caballa",
       "states": {
-        "Natural": {
+        "Cruda": {
+          "calories": 181,
+          "protein": 18.68,
+          "carbs": 0.0,
+          "fat": 11.9,
+          "fiber": 0.0
+        },
+        "Al horno": {
           "calories": 248,
           "protein": 16.7,
           "carbs": 0.0,
-          "fat": 20.3333
+          "fat": 20.3333,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1233,7 +1300,8 @@
           "calories": 207,
           "protein": 14.9,
           "carbs": 0.0,
-          "fat": 16.6
+          "fat": 16.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1251,7 +1319,8 @@
           "calories": 92,
           "protein": 19.0,
           "carbs": 0.0,
-          "fat": 1.68571
+          "fat": 1.68571,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1263,13 +1332,20 @@
       ]
     },
     {
-      "name": "Calamar, crudo",
+      "name": "Calamar",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 71,
           "protein": 14.0,
           "carbs": 1.09091,
-          "fat": 1.47
+          "fat": 1.47,
+          "fiber": 0.0
+        },
+        "Asado": {
+          "calories": 81,
+          "protein": 16.58,
+          "carbs": 0.5,
+          "fat": 1.3
         }
       },
       "units": [
@@ -1287,7 +1363,8 @@
           "calories": 98,
           "protein": 19.7,
           "carbs": 1.0,
-          "fat": 1.61429
+          "fat": 1.61429,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1299,31 +1376,21 @@
       ]
     },
     {
-      "name": "Carpa, al horno",
+      "name": "Carpa",
       "states": {
-        "Natural": {
-          "calories": 149,
-          "protein": 20.4,
-          "carbs": 0.0,
-          "fat": 7.42857
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Carpa, cruda",
-      "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 116,
           "protein": 17.75,
           "carbs": 0.0,
-          "fat": 4.95
+          "fat": 4.95,
+          "fiber": 0.0
+        },
+        "Al horno": {
+          "calories": 149,
+          "protein": 20.4,
+          "carbs": 0.0,
+          "fat": 7.42857,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1335,13 +1402,21 @@
       ]
     },
     {
-      "name": "Dorada, cruda",
+      "name": "Dorada",
       "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 78,
           "protein": 17.0,
           "carbs": 0.0,
-          "fat": 7.22
+          "fat": 7.22,
+          "fiber": 0.0
+        },
+        "Plancha": {
+          "calories": 93,
+          "protein": 17.0,
+          "carbs": 0.0,
+          "fat": 2.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1359,7 +1434,8 @@
           "calories": 89,
           "protein": 18.0,
           "carbs": 0.0,
-          "fat": 1.81429
+          "fat": 1.81429,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1377,7 +1453,8 @@
           "calories": 112,
           "protein": 15.4,
           "carbs": 0.8,
-          "fat": 1.97
+          "fat": 1.97,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1389,13 +1466,28 @@
       ]
     },
     {
-      "name": "Lenguado, al horno",
+      "name": "Lenguado",
       "states": {
-        "Natural": {
+        "Al horno": {
           "calories": 73,
           "protein": 16.0,
           "carbs": 0.0,
-          "fat": 0.957143
+          "fat": 0.957143,
+          "fiber": 0.0
+        },
+        "Frito": {
+          "calories": 92,
+          "protein": 17.9,
+          "carbs": 0.0,
+          "fat": 2.2,
+          "fiber": 0.0
+        },
+        "Plancha": {
+          "calories": 135,
+          "protein": 15.36,
+          "carbs": 0.47,
+          "fat": 7.97,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1413,7 +1505,8 @@
           "calories": 135,
           "protein": 18.0,
           "carbs": 0.0,
-          "fat": 7.0
+          "fat": 7.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1431,7 +1524,8 @@
           "calories": 95,
           "protein": 21.5,
           "carbs": 0.0,
-          "fat": 0.871429
+          "fat": 0.871429,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1449,7 +1543,8 @@
           "calories": 83,
           "protein": 12.0,
           "carbs": 2.0,
-          "fat": 2.9
+          "fat": 2.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1467,7 +1562,8 @@
           "calories": 112,
           "protein": 18.45,
           "carbs": 3.18182,
-          "fat": 2.7
+          "fat": 2.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1485,7 +1581,8 @@
           "calories": 84,
           "protein": 16.7033,
           "carbs": 0.0,
-          "fat": 1.8775
+          "fat": 1.8775,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1497,13 +1594,21 @@
       ]
     },
     {
-      "name": "Mero, crudo",
+      "name": "Mero",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 88,
           "protein": 19.4,
           "carbs": 0.0,
-          "fat": 1.2
+          "fat": 1.2,
+          "fiber": 0.0
+        },
+        "Plancha": {
+          "calories": 146,
+          "protein": 14.33,
+          "carbs": 0.32,
+          "fat": 9.79,
+          "fiber": 0.16
         }
       },
       "units": [
@@ -1515,31 +1620,21 @@
       ]
     },
     {
-      "name": "Mújol, al horno",
+      "name": "Mújol",
       "states": {
-        "Natural": {
-          "calories": 148,
-          "protein": 24.8,
-          "carbs": 0.0,
-          "fat": 5.31429
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Mújol, crudo",
-      "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 128,
           "protein": 15.8,
           "carbs": 0.8,
-          "fat": 6.8
+          "fat": 6.8,
+          "fiber": 0.0
+        },
+        "Al horno": {
+          "calories": 148,
+          "protein": 24.8,
+          "carbs": 0.0,
+          "fat": 5.31429,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1557,7 +1652,9 @@
           "calories": 64,
           "protein": 8.145,
           "carbs": 2.76,
-          "fat": 2.21
+          "fat": 2.21,
+          "fiber": 0.0,
+          "sugars": 1.05
         }
       },
       "units": [
@@ -1569,31 +1666,21 @@
       ]
     },
     {
-      "name": "Perca, al horno",
+      "name": "Perca",
       "states": {
-        "Natural": {
-          "calories": 97,
-          "protein": 21.6,
-          "carbs": 0.0,
-          "fat": 1.1
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Perca, cruda",
-      "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 90,
           "protein": 18.6,
           "carbs": 0.0,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 0.0
+        },
+        "Al horno": {
+          "calories": 97,
+          "protein": 21.6,
+          "carbs": 0.0,
+          "fat": 1.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1611,7 +1698,8 @@
           "calories": 177,
           "protein": 18.1,
           "carbs": 3.0,
-          "fat": 10.2857
+          "fat": 10.2857,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -1629,7 +1717,8 @@
           "calories": 110,
           "protein": 18.0,
           "carbs": 0.0,
-          "fat": 4.2
+          "fat": 4.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1641,31 +1730,21 @@
       ]
     },
     {
-      "name": "Platija, al vapor",
+      "name": "Platija",
       "states": {
-        "Natural": {
-          "calories": 101,
-          "protein": 19.0,
-          "carbs": 0.0,
-          "fat": 2.74714
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Platija, cruda",
-      "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 82,
           "protein": 17.6075,
           "carbs": 0.0,
-          "fat": 1.23
+          "fat": 1.23,
+          "fiber": 0.0
+        },
+        "Al vapor": {
+          "calories": 101,
+          "protein": 19.0,
+          "carbs": 0.0,
+          "fat": 2.74714,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1677,13 +1756,21 @@
       ]
     },
     {
-      "name": "Rape, a la parrilla",
+      "name": "Rape",
       "states": {
-        "Natural": {
+        "A la parrilla": {
           "calories": 95,
           "protein": 22.0,
           "carbs": 0.0,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 0.0
+        },
+        "Plancha": {
+          "calories": 87,
+          "protein": 17.0,
+          "carbs": 0.0,
+          "fat": 2.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1701,7 +1788,8 @@
           "calories": 103,
           "protein": 12.7,
           "carbs": 7.9,
-          "fat": 0.95
+          "fat": 0.95,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1719,7 +1807,8 @@
           "calories": 92,
           "protein": 17.7,
           "carbs": 3.3,
-          "fat": 4.3
+          "fat": 4.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1737,7 +1826,8 @@
           "calories": 198,
           "protein": 21.9,
           "carbs": 0.0,
-          "fat": 6.7
+          "fat": 6.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1755,7 +1845,8 @@
           "calories": 83,
           "protein": 12.1,
           "carbs": 4.9,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1773,7 +1864,8 @@
           "calories": 88,
           "protein": 21.0,
           "carbs": 0.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -1791,7 +1883,9 @@
           "calories": 13,
           "protein": 2.0,
           "carbs": 1.0,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 2.3,
+          "sugars": 0.5
         }
       },
       "units": [
@@ -1809,7 +1903,9 @@
           "calories": 25,
           "protein": 3.0,
           "carbs": 1.9,
-          "fat": 0.525
+          "fat": 0.525,
+          "fiber": 2.3,
+          "sugars": 1.9
         }
       },
       "units": [
@@ -1827,7 +1923,8 @@
           "calories": 34,
           "protein": 3.4,
           "carbs": 1.4,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 3.3
         }
       },
       "units": [
@@ -1845,7 +1942,9 @@
           "calories": 636,
           "protein": 0.2,
           "carbs": 0.2,
-          "fat": 71.7573
+          "fat": 71.7573,
+          "fiber": 0.0,
+          "sugars": 0.2
         }
       },
       "units": [
@@ -1863,7 +1962,8 @@
           "calories": 67,
           "protein": 1.3,
           "carbs": 5.2,
-          "fat": 4.6
+          "fat": 4.6,
+          "fiber": 1.8
         }
       },
       "units": [
@@ -1881,7 +1981,8 @@
           "calories": 76,
           "protein": 1.9,
           "carbs": 6.5,
-          "fat": 4.7
+          "fat": 4.7,
+          "fiber": 1.4
         }
       },
       "units": [
@@ -1899,7 +2000,9 @@
           "calories": 303,
           "protein": 7.481,
           "carbs": 2.01,
-          "fat": 29.9394
+          "fat": 29.9394,
+          "fiber": 0.0,
+          "sugars": 2.01
         }
       },
       "units": [
@@ -1917,7 +2020,9 @@
           "calories": 18,
           "protein": 2.0,
           "carbs": 2.1,
-          "fat": 0.175
+          "fat": 0.175,
+          "fiber": 2.3,
+          "sugars": 1.8
         }
       },
       "units": [
@@ -1935,7 +2040,9 @@
           "calories": 22,
           "protein": 2.7125,
           "carbs": 1.0,
-          "fat": 0.8
+          "fat": 0.8,
+          "fiber": 2.9,
+          "sugars": 0.9
         }
       },
       "units": [
@@ -1953,7 +2060,9 @@
           "calories": 450,
           "protein": 7.23,
           "carbs": 0.1942,
-          "fat": 47.4874
+          "fat": 47.4874,
+          "fiber": 0.0,
+          "sugars": 0.188
         }
       },
       "units": [
@@ -1971,7 +2080,9 @@
           "calories": 457,
           "protein": 7.05,
           "carbs": 57.0991,
-          "fat": 22.25
+          "fat": 22.25,
+          "fiber": 8.85,
+          "sugars": 0.735437
         }
       },
       "units": [
@@ -1989,7 +2100,9 @@
           "calories": 341,
           "protein": 12.0,
           "carbs": 62.9,
-          "fat": 4.2
+          "fat": 4.2,
+          "fiber": 15.0,
+          "sugars": 1.2
         }
       },
       "units": [
@@ -2007,7 +2120,8 @@
           "calories": 43,
           "protein": 3.8,
           "carbs": 5.3,
-          "fat": 0.73
+          "fat": 0.73,
+          "fiber": 6.8
         }
       },
       "units": [
@@ -2025,7 +2139,9 @@
           "calories": 707,
           "protein": 1.3,
           "carbs": 0.7,
-          "fat": 79.0032
+          "fat": 79.0032,
+          "fiber": 0.0,
+          "sugars": 0.5
         }
       },
       "units": [
@@ -2043,7 +2159,8 @@
           "calories": 782,
           "protein": 2.1,
           "carbs": 0.0971,
-          "fat": 87.3807
+          "fat": 87.3807,
+          "sugars": 0.0971
         }
       },
       "units": [
@@ -2061,7 +2178,9 @@
           "calories": 480,
           "protein": 11.8,
           "carbs": 49.1,
-          "fat": 26.2552
+          "fat": 26.2552,
+          "fiber": 3.1,
+          "sugars": 6.9
         }
       },
       "units": [
@@ -2079,7 +2198,8 @@
           "calories": 76,
           "protein": 5.7,
           "carbs": 7.9,
-          "fat": 2.4
+          "fat": 2.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -2115,7 +2235,9 @@
           "calories": 29,
           "protein": 1.875,
           "carbs": 4.1,
-          "fat": 0.55
+          "fat": 0.55,
+          "fiber": 3.4,
+          "sugars": 2.4
         }
       },
       "units": [
@@ -2133,7 +2255,9 @@
           "calories": 94,
           "protein": 3.2,
           "carbs": 18.3,
-          "fat": 0.8
+          "fat": 0.8,
+          "fiber": 3.8,
+          "sugars": 2.3
         }
       },
       "units": [
@@ -2151,7 +2275,9 @@
           "calories": 18,
           "protein": 0.9,
           "carbs": 3.2,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.0,
+          "sugars": 3.0
         }
       },
       "units": [
@@ -2169,7 +2295,9 @@
           "calories": 14,
           "protein": 1.89,
           "carbs": 0.1,
-          "fat": 0.67
+          "fat": 0.67,
+          "fiber": 6.89,
+          "sugars": 0.1
         }
       },
       "units": [
@@ -2187,7 +2315,8 @@
           "calories": 47,
           "protein": 2.8,
           "carbs": 8.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "sugars": 8.0
         }
       },
       "units": [
@@ -2205,7 +2334,8 @@
           "calories": 289,
           "protein": 3.8,
           "carbs": 30.0,
-          "fat": 17.125
+          "fat": 17.125,
+          "fiber": 3.0
         }
       },
       "units": [
@@ -2223,7 +2353,9 @@
           "calories": 134,
           "protein": 1.946,
           "carbs": 13.992,
-          "fat": 7.838
+          "fat": 7.838,
+          "fiber": 1.472,
+          "sugars": 0.836
         }
       },
       "units": [
@@ -2241,7 +2373,8 @@
           "calories": 460,
           "protein": 10.9,
           "carbs": 70.5,
-          "fat": 1.1
+          "fat": 1.1,
+          "fiber": 6.6
         }
       },
       "units": [
@@ -2259,7 +2392,9 @@
           "calories": 94,
           "protein": 2.2,
           "carbs": 13.7,
-          "fat": 3.375
+          "fat": 3.375,
+          "fiber": 1.7,
+          "sugars": 1.0
         }
       },
       "units": [
@@ -2277,7 +2412,8 @@
           "calories": 360,
           "protein": 4.0,
           "carbs": 74.8,
-          "fat": 4.5
+          "fat": 4.5,
+          "fiber": 2.2
         }
       },
       "units": [
@@ -2295,7 +2431,8 @@
           "calories": 72,
           "protein": 4.5,
           "carbs": 12.9,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.8
         }
       },
       "units": [
@@ -2313,7 +2450,8 @@
           "calories": 348,
           "protein": 0.76,
           "carbs": 85.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -2331,7 +2469,8 @@
           "calories": 94,
           "protein": 9.0,
           "carbs": 13.0,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 16.5
         }
       },
       "units": [
@@ -2349,7 +2488,8 @@
           "calories": 353,
           "protein": 0.4,
           "carbs": 86.1,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -2367,7 +2507,9 @@
           "calories": 586,
           "protein": 19.1333,
           "carbs": 6.2038,
-          "fat": 45.22
+          "fat": 45.22,
+          "fiber": 8.3475,
+          "sugars": 5.29926
         }
       },
       "units": [
@@ -2385,7 +2527,9 @@
           "calories": 590,
           "protein": 19.0,
           "carbs": 4.5,
-          "fat": 55.9623
+          "fat": 55.9623,
+          "fiber": 15.0,
+          "sugars": 2.8
         }
       },
       "units": [
@@ -2403,7 +2547,9 @@
           "calories": 93,
           "protein": 6.7,
           "carbs": 15.7,
-          "fat": 0.2375
+          "fat": 0.2375,
+          "fiber": 4.4,
+          "sugars": 1.0
         }
       },
       "units": [
@@ -2421,7 +2567,9 @@
           "calories": 271,
           "protein": 22.225,
           "carbs": 41.6364,
-          "fat": 1.3425
+          "fat": 1.3425,
+          "fiber": 19.7,
+          "sugars": 2.4
         }
       },
       "units": [
@@ -2439,7 +2587,9 @@
           "calories": 92,
           "protein": 8.4,
           "carbs": 13.7,
-          "fat": 0.2125
+          "fat": 0.2125,
+          "fiber": 8.7,
+          "sugars": 0.9
         }
       },
       "units": [
@@ -2457,7 +2607,8 @@
           "calories": 124,
           "protein": 2.9,
           "carbs": 19.1,
-          "fat": 3.5
+          "fat": 3.5,
+          "fiber": 0.01
         }
       },
       "units": [
@@ -2475,7 +2626,8 @@
           "calories": 75,
           "protein": 3.6,
           "carbs": 13.9,
-          "fat": 3.4
+          "fat": 3.4,
+          "fiber": 0.4
         }
       },
       "units": [
@@ -2493,7 +2645,8 @@
           "calories": 86,
           "protein": 3.9,
           "carbs": 9.9,
-          "fat": 3.4
+          "fat": 3.4,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -2505,13 +2658,22 @@
       ]
     },
     {
-      "name": "Arroz integral, crudo",
+      "name": "Arroz integral",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 384,
           "protein": 7.5,
           "carbs": 81.3,
-          "fat": 2.63529
+          "fat": 2.63529,
+          "fiber": 3.0
+        },
+        "Hervido": {
+          "calories": 112,
+          "protein": 2.6,
+          "carbs": 22.9,
+          "fat": 0.9,
+          "fiber": 1.8,
+          "sugars": 0.4
         }
       },
       "units": [
@@ -2529,7 +2691,9 @@
           "calories": 334,
           "protein": 8.5095,
           "carbs": 53.65,
-          "fat": 9.2455
+          "fat": 9.2455,
+          "fiber": 0.0,
+          "sugars": 53.65
         }
       },
       "units": [
@@ -2547,7 +2711,8 @@
           "calories": 586,
           "protein": 6.2,
           "carbs": 11.8,
-          "fat": 58.0
+          "fat": 58.0,
+          "fiber": 17.0
         }
       },
       "units": [
@@ -2565,7 +2730,8 @@
           "calories": 371,
           "protein": 3.3,
           "carbs": 15.2,
-          "fat": 33.5
+          "fat": 33.5,
+          "fiber": 9.0
         }
       },
       "units": [
@@ -2601,7 +2767,9 @@
           "calories": 444,
           "protein": 29.8,
           "carbs": 43.9,
-          "fat": 16.2963
+          "fat": 16.2963,
+          "fiber": 0.0,
+          "sugars": 43.9
         }
       },
       "units": [
@@ -2619,7 +2787,8 @@
           "calories": 84,
           "protein": 3.0,
           "carbs": 10.7,
-          "fat": 3.2
+          "fat": 3.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -2637,7 +2806,9 @@
           "calories": 38,
           "protein": 1.2,
           "carbs": 7.0,
-          "fat": 0.525
+          "fat": 0.525,
+          "fiber": 6.7,
+          "sugars": 7.0
         }
       },
       "units": [
@@ -2655,7 +2826,9 @@
           "calories": 34,
           "protein": 3.3,
           "carbs": 4.6,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 0.0,
+          "sugars": 4.6
         }
       },
       "units": [
@@ -2673,7 +2846,9 @@
           "calories": 46,
           "protein": 3.2,
           "carbs": 4.6,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 0.0,
+          "sugars": 4.6
         }
       },
       "units": [
@@ -2691,7 +2866,8 @@
           "calories": 135,
           "protein": 5.4,
           "carbs": 16.0,
-          "fat": 5.4
+          "fat": 5.4,
+          "fiber": 0.2
         }
       },
       "units": [
@@ -2709,7 +2885,8 @@
           "calories": 106,
           "protein": 8.5,
           "carbs": 11.4,
-          "fat": 2.8
+          "fat": 2.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -2727,7 +2904,8 @@
           "calories": 117,
           "protein": 5.6,
           "carbs": 19.2,
-          "fat": 1.8
+          "fat": 1.8,
+          "fiber": 0.3
         }
       },
       "units": [
@@ -2781,7 +2959,8 @@
           "calories": 574,
           "protein": 17.5,
           "carbs": 32.0,
-          "fat": 43.1
+          "fat": 43.1,
+          "fiber": 1.4
         }
       },
       "units": [
@@ -2799,7 +2978,9 @@
           "calories": 201,
           "protein": 2.51,
           "carbs": 3.4,
-          "fat": 19.9894
+          "fat": 19.9894,
+          "fiber": 0.0,
+          "sugars": 3.4
         }
       },
       "units": [
@@ -2817,7 +2998,8 @@
           "calories": 165,
           "protein": 7.2,
           "carbs": 16.5,
-          "fat": 7.8
+          "fat": 7.8,
+          "fiber": 0.07
         }
       },
       "units": [
@@ -2835,7 +3017,9 @@
           "calories": 590,
           "protein": 26.8,
           "carbs": 8.9,
-          "fat": 50.3138
+          "fat": 50.3138,
+          "fiber": 8.4,
+          "sugars": 4.9
         }
       },
       "units": [
@@ -2853,7 +3037,8 @@
           "calories": 174,
           "protein": 4.3,
           "carbs": 24.7,
-          "fat": 6.4
+          "fat": 6.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -2871,7 +3056,8 @@
           "calories": 127,
           "protein": 7.0,
           "carbs": 16.7,
-          "fat": 3.5
+          "fat": 3.5,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -2889,7 +3075,8 @@
           "calories": 79,
           "protein": 2.8,
           "carbs": 14.5,
-          "fat": 1.0
+          "fat": 1.0,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -2907,7 +3094,9 @@
           "calories": 297,
           "protein": 19.8,
           "carbs": 1.1,
-          "fat": 23.9333
+          "fat": 23.9333,
+          "fiber": 0.0,
+          "sugars": 1.1
         }
       },
       "units": [
@@ -2925,7 +3114,9 @@
           "calories": 224,
           "protein": 4.0,
           "carbs": 39.7,
-          "fat": 5.3
+          "fat": 5.3,
+          "fiber": 7.1,
+          "sugars": 7.9
         }
       },
       "units": [
@@ -2943,7 +3134,9 @@
           "calories": 17,
           "protein": 0.4,
           "carbs": 3.6,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 0.1,
+          "sugars": 1.16
         }
       },
       "units": [
@@ -2961,7 +3154,8 @@
           "calories": 57,
           "protein": 0.82,
           "carbs": 11.9,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 5.4
         }
       },
       "units": [
@@ -2979,7 +3173,8 @@
           "calories": 96,
           "protein": 8.1,
           "carbs": 15.3,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 0.23
         }
       },
       "units": [
@@ -2997,7 +3192,9 @@
           "calories": 323,
           "protein": 9.3,
           "carbs": 2.4,
-          "fat": 31.2
+          "fat": 31.2,
+          "fiber": 0.0,
+          "sugars": 2.25
         }
       },
       "units": [
@@ -3015,7 +3212,8 @@
           "calories": 106,
           "protein": 0.9,
           "carbs": 25.0,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 1.1
         }
       },
       "units": [
@@ -3033,7 +3231,8 @@
           "calories": 250,
           "protein": 6.5,
           "carbs": 3.1,
-          "fat": 23.9
+          "fat": 23.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3051,7 +3250,8 @@
           "calories": 270,
           "protein": 3.6,
           "carbs": 61.3,
-          "fat": 0.76
+          "fat": 0.76,
+          "fiber": 8.2
         }
       },
       "units": [
@@ -3069,7 +3269,8 @@
           "calories": 257,
           "protein": 7.3,
           "carbs": 3.1,
-          "fat": 24.3
+          "fat": 24.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3087,7 +3288,8 @@
           "calories": 141,
           "protein": 14.2,
           "carbs": 4.2,
-          "fat": 13.0
+          "fat": 13.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3105,7 +3307,9 @@
           "calories": 76,
           "protein": 2.9,
           "carbs": 12.8,
-          "fat": 1.376
+          "fat": 1.376,
+          "fiber": 0.0,
+          "sugars": 12.8
         }
       },
       "units": [
@@ -3123,7 +3327,8 @@
           "calories": 114,
           "protein": 2.9,
           "carbs": 20.8,
-          "fat": 2.0
+          "fat": 2.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3141,7 +3346,8 @@
           "calories": 74,
           "protein": 5.0,
           "carbs": 5.8,
-          "fat": 3.4
+          "fat": 3.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3159,7 +3365,8 @@
           "calories": 51,
           "protein": 4.2,
           "carbs": 8.2,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3177,7 +3384,8 @@
           "calories": 53,
           "protein": 0.4,
           "carbs": 12.1,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.7
         }
       },
       "units": [
@@ -3189,13 +3397,23 @@
       ]
     },
     {
-      "name": "Cerdo, solomillo, asado",
+      "name": "Cerdo, solomillo",
       "states": {
-        "Natural": {
+        "Crudo": {
+          "calories": 130,
+          "protein": 21.0,
+          "carbs": 0.0,
+          "fat": 5.1,
+          "fiber": 0.0,
+          "sugars": 0.0
+        },
+        "Asado": {
           "calories": 159,
           "protein": 28.8,
           "carbs": 0.0,
-          "fat": 4.70094
+          "fat": 4.70094,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3213,7 +3431,8 @@
           "calories": 104,
           "protein": 22.2,
           "carbs": 0.0,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3231,7 +3450,9 @@
           "calories": 195,
           "protein": 29.0,
           "carbs": 0.0,
-          "fat": 8.67725
+          "fat": 8.67725,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3249,7 +3470,8 @@
           "calories": 113,
           "protein": 21.0,
           "carbs": 0.4,
-          "fat": 3.0
+          "fat": 3.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3267,7 +3489,8 @@
           "calories": 118,
           "protein": 16.5,
           "carbs": 0.21,
-          "fat": 5.7
+          "fat": 5.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3285,7 +3508,8 @@
           "calories": 120,
           "protein": 21.4,
           "carbs": 0.0,
-          "fat": 3.7
+          "fat": 3.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3303,7 +3527,8 @@
           "calories": 289,
           "protein": 11.9,
           "carbs": 11.3,
-          "fat": 28.0
+          "fat": 28.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3315,13 +3540,22 @@
       ]
     },
     {
-      "name": "Pato, entero, asado",
+      "name": "Pato, entero",
       "states": {
-        "Natural": {
+        "Crudo": {
+          "calories": 138,
+          "protein": 19.7,
+          "carbs": 0.0,
+          "fat": 6.5,
+          "fiber": 0.0
+        },
+        "Asado": {
           "calories": 189,
           "protein": 25.0,
           "carbs": 0.0,
-          "fat": 9.84127
+          "fat": 9.84127,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3339,7 +3573,8 @@
           "calories": 149,
           "protein": 15.6,
           "carbs": 0.71,
-          "fat": 9.3
+          "fat": 9.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3357,7 +3592,9 @@
           "calories": 408,
           "protein": 6.13,
           "carbs": 42.5402,
-          "fat": 23.74
+          "fat": 23.74,
+          "fiber": 17.4,
+          "sugars": 14.71
         }
       },
       "units": [
@@ -3375,7 +3612,8 @@
           "calories": 114,
           "protein": 17.3,
           "carbs": 1.3,
-          "fat": 4.4
+          "fat": 4.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3387,13 +3625,23 @@
       ]
     },
     {
-      "name": "Corazón, de vaca/buey, cocido",
+      "name": "Corazón, de vaca/buey",
       "states": {
-        "Natural": {
+        "Crudo": {
+          "calories": 104,
+          "protein": 17.0,
+          "carbs": 0.0,
+          "fat": 3.95437,
+          "fiber": 0.0,
+          "sugars": 0.0
+        },
+        "Cocido": {
           "calories": 163,
           "protein": 27.9,
           "carbs": 0.0,
-          "fat": 5.6654
+          "fat": 5.6654,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3411,7 +3659,9 @@
           "calories": 222,
           "protein": 25.0,
           "carbs": 0.0,
-          "fat": 13.5887
+          "fat": 13.5887,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3429,25 +3679,8 @@
           "calories": 230,
           "protein": 17.3,
           "carbs": 0.0,
-          "fat": 18.1
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Pato, entero, crudo",
-      "states": {
-        "Natural": {
-          "calories": 138,
-          "protein": 19.7,
-          "carbs": 0.0,
-          "fat": 6.5
+          "fat": 18.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3465,7 +3698,9 @@
           "calories": 177,
           "protein": 37.0,
           "carbs": 0.0,
-          "fat": 3.0
+          "fat": 3.0,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3483,7 +3718,9 @@
           "calories": 275,
           "protein": 29.1,
           "carbs": 0.0,
-          "fat": 17.672
+          "fat": 17.672,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3501,7 +3738,9 @@
           "calories": 600,
           "protein": 25.5,
           "carbs": 11.2,
-          "fat": 50.9414
+          "fat": 50.9414,
+          "fiber": 7.0,
+          "sugars": 5.7
         }
       },
       "units": [
@@ -3513,13 +3752,22 @@
       ]
     },
     {
-      "name": "Pollo, entero, con piel, asado",
+      "name": "Pollo, entero, con piel",
       "states": {
-        "Natural": {
+        "Crudo": {
+          "calories": 167,
+          "protein": 20.85,
+          "carbs": 0.0,
+          "fat": 9.25,
+          "fiber": 0.0
+        },
+        "Asado": {
           "calories": 177,
           "protein": 32.6,
           "carbs": 0.0,
-          "fat": 5.0
+          "fat": 5.0,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3531,13 +3779,22 @@
       ]
     },
     {
-      "name": "Vaca/buey, solomillo, crudo",
+      "name": "Vaca/buey, solomillo",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 135,
           "protein": 23.5,
           "carbs": 0.0,
-          "fat": 4.5
+          "fat": 4.5,
+          "fiber": 0.0
+        },
+        "A la plancha": {
+          "calories": 166,
+          "protein": 28.1,
+          "carbs": 0.0,
+          "fat": 5.8447,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3555,7 +3812,8 @@
           "calories": 273,
           "protein": 10.3,
           "carbs": 2.0,
-          "fat": 25.2
+          "fat": 25.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3573,7 +3831,8 @@
           "calories": 218,
           "protein": 14.9,
           "carbs": 3.7,
-          "fat": 16.1
+          "fat": 16.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3591,7 +3850,9 @@
           "calories": 156,
           "protein": 28.4,
           "carbs": 0.0,
-          "fat": 4.63799
+          "fat": 4.63799,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3609,7 +3870,9 @@
           "calories": 135,
           "protein": 17.8,
           "carbs": 0.0,
-          "fat": 7.1
+          "fat": 7.1,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3627,7 +3890,8 @@
           "calories": 192,
           "protein": 29.9,
           "carbs": 0.0,
-          "fat": 8.0
+          "fat": 8.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3645,7 +3909,9 @@
           "calories": 384,
           "protein": 18.57,
           "carbs": 0.86,
-          "fat": 34.5
+          "fat": 34.5,
+          "fiber": 0.0,
+          "sugars": 0.86
         }
       },
       "units": [
@@ -3663,7 +3929,9 @@
           "calories": 221,
           "protein": 29.5,
           "carbs": 0.0,
-          "fat": 11.4376
+          "fat": 11.4376,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3681,7 +3949,9 @@
           "calories": 145,
           "protein": 29.9,
           "carbs": 0.0,
-          "fat": 2.6455
+          "fat": 2.6455,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3699,7 +3969,8 @@
           "calories": 111,
           "protein": 20.2,
           "carbs": 0.0,
-          "fat": 3.3
+          "fat": 3.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3717,7 +3988,9 @@
           "calories": 226,
           "protein": 26.3,
           "carbs": 0.0,
-          "fat": 13.5
+          "fat": 13.5,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3735,7 +4008,8 @@
           "calories": 104,
           "protein": 23.1,
           "carbs": 0.0,
-          "fat": 1.2
+          "fat": 1.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3753,25 +4027,9 @@
           "calories": 230,
           "protein": 31.0,
           "carbs": 0.0,
-          "fat": 11.7314
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Vaca/buey, solomillo, a la plancha",
-      "states": {
-        "Natural": {
-          "calories": 166,
-          "protein": 28.1,
-          "carbs": 0.0,
-          "fat": 5.8447
+          "fat": 11.7314,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3789,7 +4047,9 @@
           "calories": 196,
           "protein": 30.0,
           "carbs": 0.0,
-          "fat": 8.33158
+          "fat": 8.33158,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -3807,7 +4067,9 @@
           "calories": 27,
           "protein": 1.1,
           "carbs": 5.0,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 8.2,
+          "sugars": 5.0
         }
       },
       "units": [
@@ -3825,7 +4087,9 @@
           "calories": 64,
           "protein": 3.4,
           "carbs": 4.4,
-          "fat": 3.7037
+          "fat": 3.7037,
+          "fiber": 0.0,
+          "sugars": 4.4
         }
       },
       "units": [
@@ -3843,7 +4107,9 @@
           "calories": 8,
           "protein": 0.6,
           "carbs": 1.0,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.8,
+          "sugars": 1.0
         }
       },
       "units": [
@@ -3861,7 +4127,9 @@
           "calories": 99,
           "protein": 5.6,
           "carbs": 5.0,
-          "fat": 6.34921
+          "fat": 6.34921,
+          "fiber": 0.0,
+          "sugars": 5.0
         }
       },
       "units": [
@@ -3879,7 +4147,9 @@
           "calories": 67,
           "protein": 0.9,
           "carbs": 14.6,
-          "fat": 0.44
+          "fat": 0.44,
+          "fiber": 1.3,
+          "sugars": 14.5
         }
       },
       "units": [
@@ -3897,7 +4167,8 @@
           "calories": 403,
           "protein": 26.0,
           "carbs": 0.1,
-          "fat": 33.5979
+          "fat": 33.5979,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -3915,7 +4186,9 @@
           "calories": 29,
           "protein": 0.3,
           "carbs": 6.3,
-          "fat": 0.225
+          "fat": 0.225,
+          "fiber": 6.4,
+          "sugars": 6.3
         }
       },
       "units": [
@@ -3933,25 +4206,9 @@
           "calories": 121,
           "protein": 7.33333,
           "carbs": 14.3667,
-          "fat": 3.75
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Arroz integral, hervido",
-      "states": {
-        "Natural": {
-          "calories": 112,
-          "protein": 2.6,
-          "carbs": 22.9,
-          "fat": 0.9
+          "fat": 3.75,
+          "fiber": 0.0,
+          "sugars": 14.3667
         }
       },
       "units": [
@@ -3969,7 +4226,8 @@
           "calories": 399,
           "protein": 16.9,
           "carbs": 66.3,
-          "fat": 6.9
+          "fat": 6.9,
+          "fiber": 10.6
         }
       },
       "units": [
@@ -3987,7 +4245,8 @@
           "calories": 373,
           "protein": 23.42,
           "carbs": 0.36,
-          "fat": 31.3
+          "fat": 31.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -4005,7 +4264,8 @@
           "calories": 372,
           "protein": 0.26,
           "carbs": 91.3,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.9
         }
       },
       "units": [
@@ -4023,7 +4283,9 @@
           "calories": 61,
           "protein": 0.2,
           "carbs": 14.5,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.7,
+          "sugars": 14.5
         }
       },
       "units": [
@@ -4041,7 +4303,8 @@
           "calories": 322,
           "protein": 10.6,
           "carbs": 64.0,
-          "fat": 2.1
+          "fat": 2.1,
+          "fiber": 14.8
         }
       },
       "units": [
@@ -4059,7 +4322,9 @@
           "calories": 72,
           "protein": 0.6,
           "carbs": 15.5,
-          "fat": 0.7
+          "fat": 0.7,
+          "fiber": 0.4,
+          "sugars": 15.5
         }
       },
       "units": [
@@ -4077,7 +4342,8 @@
           "calories": 386,
           "protein": 6.0,
           "carbs": 86.6,
-          "fat": 1.1
+          "fat": 1.1,
+          "fiber": 1.7
         }
       },
       "units": [
@@ -4095,7 +4361,8 @@
           "calories": 302,
           "protein": 10.4,
           "carbs": 30.4,
-          "fat": 15.4
+          "fat": 15.4,
+          "fiber": 58.2
         }
       },
       "units": [
@@ -4107,49 +4374,22 @@
       ]
     },
     {
-      "name": "Garbanzo, seco, crudo",
+      "name": "Garbanzo",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 334,
           "protein": 19.305,
           "carbs": 49.2463,
-          "fat": 6.3
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Cerdo, solomillo, crudo",
-      "states": {
-        "Natural": {
-          "calories": 130,
-          "protein": 21.0,
-          "carbs": 0.0,
-          "fat": 5.1
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Corazón, de vaca/buey, crudo",
-      "states": {
-        "Natural": {
-          "calories": 104,
-          "protein": 17.0,
-          "carbs": 0.0,
-          "fat": 3.95437
+          "fat": 6.3,
+          "fiber": 14.9667,
+          "sugars": 6.176
+        },
+        "Hervido": {
+          "calories": 359,
+          "protein": 8.9,
+          "carbs": 18.7,
+          "fat": 2.5,
+          "fiber": 13.6
         }
       },
       "units": [
@@ -4167,7 +4407,8 @@
           "calories": 383,
           "protein": 5.1,
           "carbs": 87.0,
-          "fat": 1.0
+          "fat": 1.0,
+          "fiber": 1.0
         }
       },
       "units": [
@@ -4185,7 +4426,8 @@
           "calories": 354,
           "protein": 5.8,
           "carbs": 76.6,
-          "fat": 2.2
+          "fat": 2.2,
+          "fiber": 5.8
         }
       },
       "units": [
@@ -4203,7 +4445,9 @@
           "calories": 109,
           "protein": 20.19,
           "carbs": 0.0,
-          "fat": 3.06333
+          "fat": 3.06333,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -4221,7 +4465,9 @@
           "calories": 140,
           "protein": 20.0,
           "carbs": 0.0,
-          "fat": 6.6107
+          "fat": 6.6107,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -4239,7 +4485,8 @@
           "calories": 393,
           "protein": 6.0,
           "carbs": 83.0,
-          "fat": 3.5
+          "fat": 3.5,
+          "fiber": 3.0
         }
       },
       "units": [
@@ -4257,7 +4504,8 @@
           "calories": 379,
           "protein": 6.0,
           "carbs": 80.8,
-          "fat": 3.0
+          "fat": 3.0,
+          "fiber": 3.4
         }
       },
       "units": [
@@ -4275,7 +4523,8 @@
           "calories": 383,
           "protein": 7.0,
           "carbs": 84.0,
-          "fat": 1.5
+          "fat": 1.5,
+          "fiber": 3.5
         }
       },
       "units": [
@@ -4293,7 +4542,8 @@
           "calories": 379,
           "protein": 16.0,
           "carbs": 75.0,
-          "fat": 1.0
+          "fat": 1.0,
+          "fiber": 2.5
         }
       },
       "units": [
@@ -4311,7 +4561,8 @@
           "calories": 365,
           "protein": 8.0,
           "carbs": 71.0,
-          "fat": 5.0
+          "fat": 5.0,
+          "fiber": 1.8
         }
       },
       "units": [
@@ -4329,7 +4580,8 @@
           "calories": 395,
           "protein": 5.7,
           "carbs": 88.0,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -4347,7 +4599,8 @@
           "calories": 397,
           "protein": 8.0,
           "carbs": 79.0,
-          "fat": 4.9
+          "fat": 4.9,
+          "fiber": 3.0
         }
       },
       "units": [
@@ -4365,7 +4618,8 @@
           "calories": 391,
           "protein": 11.0,
           "carbs": 80.0,
-          "fat": 2.4
+          "fat": 2.4,
+          "fiber": 4.4
         }
       },
       "units": [
@@ -4383,7 +4637,8 @@
           "calories": 380,
           "protein": 4.5,
           "carbs": 88.0,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -4401,7 +4656,8 @@
           "calories": 479,
           "protein": 5.6,
           "carbs": 79.1,
-          "fat": 15.2
+          "fat": 15.2,
+          "fiber": 3.0
         }
       },
       "units": [
@@ -4419,7 +4675,8 @@
           "calories": 452,
           "protein": 4.93,
           "carbs": 51.33,
-          "fat": 25.25
+          "fat": 25.25,
+          "fiber": 1.9
         }
       },
       "units": [
@@ -4431,13 +4688,23 @@
       ]
     },
     {
-      "name": "Guisante, congelado, hervido",
+      "name": "Guisante, congelado",
       "states": {
-        "Natural": {
+        "Crudo": {
+          "calories": 62,
+          "protein": 5.4,
+          "carbs": 8.8,
+          "fat": 0.5,
+          "fiber": 4.7,
+          "sugars": 2.1
+        },
+        "Hervido": {
           "calories": 60,
           "protein": 6.0,
           "carbs": 6.89409,
-          "fat": 0.9
+          "fat": 0.9,
+          "fiber": 7.3,
+          "sugars": 2.62136
         }
       },
       "units": [
@@ -4455,7 +4722,8 @@
           "calories": 511,
           "protein": 6.8,
           "carbs": 66.5,
-          "fat": 24.1
+          "fat": 24.1,
+          "fiber": 3.1
         }
       },
       "units": [
@@ -4473,7 +4741,9 @@
           "calories": 118,
           "protein": 10.4,
           "carbs": 0.0,
-          "fat": 8.6
+          "fat": 8.6,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -4491,7 +4761,9 @@
           "calories": 368,
           "protein": 5.2,
           "carbs": 73.0,
-          "fat": 5.64854
+          "fat": 5.64854,
+          "fiber": 2.0,
+          "sugars": 55.7
         }
       },
       "units": [
@@ -4509,7 +4781,8 @@
           "calories": 336,
           "protein": 21.6,
           "carbs": 56.0,
-          "fat": 2.3
+          "fat": 2.3,
+          "fiber": 16.7
         }
       },
       "units": [
@@ -4527,7 +4800,8 @@
           "calories": 541,
           "protein": 5.7,
           "carbs": 67.4,
-          "fat": 27.6
+          "fat": 27.6,
+          "fiber": 2.9
         }
       },
       "units": [
@@ -4545,7 +4819,9 @@
           "calories": 489,
           "protein": 6.2,
           "carbs": 64.3,
-          "fat": 22.92
+          "fat": 22.92,
+          "fiber": 1.8,
+          "sugars": 26.7
         }
       },
       "units": [
@@ -4563,7 +4839,9 @@
           "calories": 482,
           "protein": 7.0,
           "carbs": 68.0,
-          "fat": 20.0
+          "fat": 20.0,
+          "fiber": 1.6,
+          "sugars": 25.0
         }
       },
       "units": [
@@ -4581,7 +4859,9 @@
           "calories": 136,
           "protein": 21.1,
           "carbs": 3.5,
-          "fat": 4.02159
+          "fat": 4.02159,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -4599,7 +4879,8 @@
           "calories": 352,
           "protein": 15.0,
           "carbs": 57.7,
-          "fat": 6.4
+          "fat": 6.4,
+          "fiber": 10.0
         }
       },
       "units": [
@@ -4617,7 +4898,8 @@
           "calories": 46,
           "protein": 1.4,
           "carbs": 8.0,
-          "fat": 0.9
+          "fat": 0.9,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -4635,7 +4917,8 @@
           "calories": 360,
           "protein": 10.5,
           "carbs": 74.5,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 10.1
         }
       },
       "units": [
@@ -4653,7 +4936,9 @@
           "calories": 151,
           "protein": 18.9,
           "carbs": 0.0,
-          "fat": 8.35979
+          "fat": 8.35979,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -4671,7 +4956,9 @@
           "calories": 408,
           "protein": 4.85,
           "carbs": 31.6796,
-          "fat": 29.35
+          "fat": 29.35,
+          "fiber": 1.5,
+          "sugars": 0.679612
         }
       },
       "units": [
@@ -4689,7 +4976,8 @@
           "calories": 466,
           "protein": 7.0,
           "carbs": 49.0,
-          "fat": 27.0
+          "fat": 27.0,
+          "fiber": 7.2
         }
       },
       "units": [
@@ -4707,7 +4995,9 @@
           "calories": 95,
           "protein": 16.8,
           "carbs": 0.0,
-          "fat": 2.99866
+          "fat": 2.99866,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -4725,7 +5015,9 @@
           "calories": 262,
           "protein": 8.0,
           "carbs": 53.9,
-          "fat": 1.14925
+          "fat": 1.14925,
+          "fiber": 3.5,
+          "sugars": 1.9
         }
       },
       "units": [
@@ -4737,13 +5029,22 @@
       ]
     },
     {
-      "name": "Lenteja, seca, cruda",
+      "name": "Lenteja",
       "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 309,
           "protein": 24.7674,
           "carbs": 48.6954,
-          "fat": 1.17286
+          "fat": 1.17286,
+          "fiber": 9.6975,
+          "sugars": 1.27
+        },
+        "Hervida": {
+          "calories": 331,
+          "protein": 23.0,
+          "carbs": 54.8,
+          "fat": 1.7,
+          "fiber": 11.2
         }
       },
       "units": [
@@ -4761,7 +5062,9 @@
           "calories": 270,
           "protein": 8.0,
           "carbs": 55.9,
-          "fat": 1.14925
+          "fat": 1.14925,
+          "fiber": 3.5,
+          "sugars": 1.9
         }
       },
       "units": [
@@ -4779,7 +5082,8 @@
           "calories": 270,
           "protein": 8.4,
           "carbs": 48.5,
-          "fat": 4.4
+          "fat": 4.4,
+          "fiber": 4.0
         }
       },
       "units": [
@@ -4797,7 +5101,9 @@
           "calories": 106,
           "protein": 16.8,
           "carbs": 0.0,
-          "fat": 4.32396
+          "fat": 4.32396,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -4815,7 +5121,8 @@
           "calories": 198,
           "protein": 6.4,
           "carbs": 39.9,
-          "fat": 1.1
+          "fat": 1.1,
+          "fiber": 4.6
         }
       },
       "units": [
@@ -4833,7 +5140,8 @@
           "calories": 313,
           "protein": 7.2,
           "carbs": 48.1,
-          "fat": 10.0
+          "fat": 10.0,
+          "fiber": 2.4
         }
       },
       "units": [
@@ -4845,13 +5153,23 @@
       ]
     },
     {
-      "name": "Pasta alimenticia, con huevo, hervida",
+      "name": "Pasta alimenticia, con huevo",
       "states": {
-        "Natural": {
+        "Cruda": {
+          "calories": 373,
+          "protein": 13.5,
+          "carbs": 69.2,
+          "fat": 4.1791,
+          "fiber": 2.8,
+          "sugars": 1.9
+        },
+        "Hervida": {
           "calories": 125,
           "protein": 4.7,
           "carbs": 22.9,
-          "fat": 1.49254
+          "fat": 1.49254,
+          "fiber": 1.0,
+          "sugars": 0.6
         }
       },
       "units": [
@@ -4869,7 +5187,8 @@
           "calories": 339,
           "protein": 12.0,
           "carbs": 67.0,
-          "fat": 2.0
+          "fat": 2.0,
+          "fiber": 6.0
         }
       },
       "units": [
@@ -4881,13 +5200,21 @@
       ]
     },
     {
-      "name": "Pasta alimenticia, integral, cruda",
+      "name": "Pasta alimenticia, integral",
       "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 346,
           "protein": 13.4,
           "carbs": 66.2,
-          "fat": 2.5
+          "fat": 2.5,
+          "fiber": 11.5
+        },
+        "Hervida": {
+          "calories": 121,
+          "protein": 4.7,
+          "carbs": 23.2,
+          "fat": 0.9,
+          "fiber": 4.0
         }
       },
       "units": [
@@ -4905,25 +5232,9 @@
           "calories": 123,
           "protein": 10.6,
           "carbs": 0.0,
-          "fat": 9.0
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Pasta alimenticia, integral, hervida",
-      "states": {
-        "Natural": {
-          "calories": 121,
-          "protein": 4.7,
-          "carbs": 23.2,
-          "fat": 0.9
+          "fat": 9.0,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -4941,7 +5252,9 @@
           "calories": 100,
           "protein": 4.7,
           "carbs": 12.7,
-          "fat": 3.3682
+          "fat": 3.3682,
+          "fiber": 1.8,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -4959,7 +5272,8 @@
           "calories": 382,
           "protein": 3.5,
           "carbs": 57.4,
-          "fat": 15.2
+          "fat": 15.2,
+          "fiber": 2.1
         }
       },
       "units": [
@@ -4977,7 +5291,9 @@
           "calories": 135,
           "protein": 10.0,
           "carbs": 0.0,
-          "fat": 10.7
+          "fat": 10.7,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -5013,7 +5329,9 @@
           "calories": 305,
           "protein": 13.8,
           "carbs": 49.195,
-          "fat": 5.55555
+          "fat": 5.55555,
+          "fiber": 7.9,
+          "sugars": 5.92233
         }
       },
       "units": [
@@ -5025,31 +5343,22 @@
       ]
     },
     {
-      "name": "Sémola de trigo, cruda",
+      "name": "Sémola de trigo",
       "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 348,
           "protein": 12.6,
           "carbs": 70.4,
-          "fat": 1.23881
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Sémola de trigo, hervida",
-      "states": {
-        "Natural": {
+          "fat": 1.23881,
+          "fiber": 4.0
+        },
+        "Hervida": {
           "calories": 55,
           "protein": 2.0,
           "carbs": 11.0,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 0.6,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -5067,7 +5376,8 @@
           "calories": 437,
           "protein": 5.9,
           "carbs": 46.7,
-          "fat": 25.2
+          "fat": 25.2,
+          "fiber": 3.6
         }
       },
       "units": [
@@ -5085,7 +5395,8 @@
           "calories": 313,
           "protein": 11.7,
           "carbs": 61.0,
-          "fat": 2.0
+          "fat": 2.0,
+          "fiber": 10.3
         }
       },
       "units": [
@@ -5103,7 +5414,9 @@
           "calories": 15,
           "protein": 0.3,
           "carbs": 3.2,
-          "fat": 0.125
+          "fat": 0.125,
+          "fiber": 0.1,
+          "sugars": 3.2
         }
       },
       "units": [
@@ -5121,7 +5434,9 @@
           "calories": 38,
           "protein": 1.7,
           "carbs": 2.45,
-          "fat": 2.36538
+          "fat": 2.36538,
+          "fiber": 0.0,
+          "sugars": 2.3
         }
       },
       "units": [
@@ -5139,7 +5454,9 @@
           "calories": 466,
           "protein": 6.3,
           "carbs": 63.2039,
-          "fat": 20.8159
+          "fat": 20.8159,
+          "fiber": 4.6,
+          "sugars": 13.2039
         }
       },
       "units": [
@@ -5157,7 +5474,9 @@
           "calories": 110,
           "protein": 18.5,
           "carbs": 8.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 0.0,
+          "sugars": 4.0
         }
       },
       "units": [
@@ -5175,7 +5494,9 @@
           "calories": 335,
           "protein": 25.0,
           "carbs": 33.3,
-          "fat": 11.1111
+          "fat": 11.1111,
+          "fiber": 15.9,
+          "sugars": 13.0
         }
       },
       "units": [
@@ -5193,7 +5514,8 @@
           "calories": 358,
           "protein": 8.2,
           "carbs": 75.9,
-          "fat": 1.8
+          "fat": 1.8,
+          "fiber": 11.7
         }
       },
       "units": [
@@ -5211,7 +5533,9 @@
           "calories": 320,
           "protein": 11.5,
           "carbs": 62.6,
-          "fat": 2.18056
+          "fat": 2.18056,
+          "fiber": 9.0,
+          "sugars": 2.1
         }
       },
       "units": [
@@ -5229,7 +5553,9 @@
           "calories": 390,
           "protein": 8.4,
           "carbs": 85.6,
-          "fat": 0.92
+          "fat": 0.92,
+          "fiber": 2.7,
+          "sugars": 2.3
         }
       },
       "units": [
@@ -5247,7 +5573,9 @@
           "calories": 367,
           "protein": 5.1,
           "carbs": 57.0,
-          "fat": 13.0
+          "fat": 13.0,
+          "fiber": 1.0,
+          "sugars": 37.8
         }
       },
       "units": [
@@ -5265,7 +5593,9 @@
           "calories": 438,
           "protein": 5.187,
           "carbs": 41.77,
-          "fat": 27.9417
+          "fat": 27.9417,
+          "fiber": 1.838,
+          "sugars": 35.655
         }
       },
       "units": [
@@ -5283,25 +5613,9 @@
           "calories": 352,
           "protein": 12.5,
           "carbs": 70.9,
-          "fat": 1.44776
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Pasta alimenticia, con huevo, cruda",
-      "states": {
-        "Natural": {
-          "calories": 373,
-          "protein": 13.5,
-          "carbs": 69.2,
-          "fat": 4.1791
+          "fat": 1.44776,
+          "fiber": 5.0,
+          "sugars": 2.6
         }
       },
       "units": [
@@ -5319,7 +5633,9 @@
           "calories": 266,
           "protein": 14.0,
           "carbs": 45.6,
-          "fat": 2.7
+          "fat": 2.7,
+          "fiber": 29.0,
+          "sugars": 17.8
         }
       },
       "units": [
@@ -5337,7 +5653,9 @@
           "calories": 387,
           "protein": 6.3,
           "carbs": 87.7,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 1.4,
+          "sugars": 10.1
         }
       },
       "units": [
@@ -5355,7 +5673,9 @@
           "calories": 119,
           "protein": 11.5,
           "carbs": 3.3,
-          "fat": 6.625
+          "fat": 6.625,
+          "fiber": 0.3,
+          "sugars": 1.65
         }
       },
       "units": [
@@ -5373,7 +5693,9 @@
           "calories": 136,
           "protein": 14.0,
           "carbs": 3.76611,
-          "fat": 7.25
+          "fat": 7.25,
+          "fiber": 6.1,
+          "sugars": 2.03884
         }
       },
       "units": [
@@ -5391,7 +5713,8 @@
           "calories": 356,
           "protein": 26.1,
           "carbs": 58.3,
-          "fat": 1.5
+          "fat": 1.5,
+          "fiber": 25.0
         }
       },
       "units": [
@@ -5409,7 +5732,8 @@
           "calories": 158,
           "protein": 13.0,
           "carbs": 11.1,
-          "fat": 6.8
+          "fat": 6.8,
+          "fiber": 4.2
         }
       },
       "units": [
@@ -5427,7 +5751,9 @@
           "calories": 410,
           "protein": 37.3,
           "carbs": 13.0,
-          "fat": 23.25
+          "fat": 23.25,
+          "fiber": 17.3,
+          "sugars": 7.0
         }
       },
       "units": [
@@ -5445,7 +5771,9 @@
           "calories": 74,
           "protein": 6.28,
           "carbs": 11.4,
-          "fat": 0.21
+          "fat": 0.21,
+          "fiber": 5.1,
+          "sugars": 0.7
         }
       },
       "units": [
@@ -5463,7 +5791,9 @@
           "calories": 560,
           "protein": 19.0,
           "carbs": 10.0,
-          "fat": 50.0
+          "fat": 50.0,
+          "fiber": 11.0,
+          "sugars": 5.0
         }
       },
       "units": [
@@ -5481,7 +5811,9 @@
           "calories": 58,
           "protein": 5.8,
           "carbs": 7.2,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 6.5,
+          "sugars": 1.0
         }
       },
       "units": [
@@ -5493,13 +5825,21 @@
       ]
     },
     {
-      "name": "Soja, seca, cruda",
+      "name": "Soja",
       "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 350,
           "protein": 35.9,
           "carbs": 9.70344,
-          "fat": 18.625
+          "fat": 18.625,
+          "fiber": 15.7,
+          "sugars": 5.33981
+        },
+        "Frita": {
+          "calories": 140,
+          "protein": 13.7,
+          "carbs": 10.3,
+          "fat": 4.8
         }
       },
       "units": [
@@ -5517,7 +5857,8 @@
           "calories": 66,
           "protein": 3.1,
           "carbs": 4.9,
-          "fat": 3.8
+          "fat": 3.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -5535,7 +5876,8 @@
           "calories": 122,
           "protein": 2.6,
           "carbs": 21.0,
-          "fat": 2.9
+          "fat": 2.9,
+          "fiber": 0.16
         }
       },
       "units": [
@@ -5553,7 +5895,9 @@
           "calories": 70,
           "protein": 3.0,
           "carbs": 11.6,
-          "fat": 1.16402
+          "fat": 1.16402,
+          "fiber": 0.0,
+          "sugars": 11.6
         }
       },
       "units": [
@@ -5571,7 +5915,9 @@
           "calories": 40,
           "protein": 3.965,
           "carbs": 5.65,
-          "fat": 0.1333
+          "fat": 0.1333,
+          "fiber": 1.16667,
+          "sugars": 5.65
         }
       },
       "units": [
@@ -5589,7 +5935,9 @@
           "calories": 40,
           "protein": 3.965,
           "carbs": 5.65,
-          "fat": 0.1333
+          "fat": 0.1333,
+          "fiber": 1.16667,
+          "sugars": 5.65
         }
       },
       "units": [
@@ -5607,7 +5955,9 @@
           "calories": 40,
           "protein": 3.965,
           "carbs": 5.65,
-          "fat": 0.1333
+          "fat": 0.1333,
+          "fiber": 1.16667,
+          "sugars": 5.65
         }
       },
       "units": [
@@ -5625,7 +5975,9 @@
           "calories": 40,
           "protein": 3.965,
           "carbs": 5.65,
-          "fat": 0.1333
+          "fat": 0.1333,
+          "fiber": 1.16667,
+          "sugars": 5.65
         }
       },
       "units": [
@@ -5643,7 +5995,8 @@
           "calories": 63,
           "protein": 3.2,
           "carbs": 3.9,
-          "fat": 3.9
+          "fat": 3.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -5661,7 +6014,9 @@
           "calories": 40,
           "protein": 3.965,
           "carbs": 5.65,
-          "fat": 0.1333
+          "fat": 0.1333,
+          "fiber": 1.16667,
+          "sugars": 5.65
         }
       },
       "units": [
@@ -5679,7 +6034,8 @@
           "calories": 99,
           "protein": 3.1,
           "carbs": 13.5,
-          "fat": 3.6
+          "fat": 3.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -5697,7 +6053,9 @@
           "calories": 40,
           "protein": 3.965,
           "carbs": 5.65,
-          "fat": 0.1333
+          "fat": 0.1333,
+          "fiber": 1.16667,
+          "sugars": 5.65
         }
       },
       "units": [
@@ -5715,7 +6073,8 @@
           "calories": 197,
           "protein": 3.7,
           "carbs": 37.0,
-          "fat": 3.6
+          "fat": 3.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -5751,7 +6110,8 @@
           "calories": 107,
           "protein": 5.3,
           "carbs": 17.1,
-          "fat": 1.8
+          "fat": 1.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -5769,7 +6129,8 @@
           "calories": 120,
           "protein": 2.7,
           "carbs": 21.4,
-          "fat": 2.5
+          "fat": 2.5,
+          "fiber": 0.4
         }
       },
       "units": [
@@ -5787,7 +6148,9 @@
           "calories": 87,
           "protein": 2.8,
           "carbs": 14.3,
-          "fat": 1.534
+          "fat": 1.534,
+          "fiber": 0.0,
+          "sugars": 14.3
         }
       },
       "units": [
@@ -5805,7 +6168,9 @@
           "calories": 473,
           "protein": 19.5,
           "carbs": 5.5,
-          "fat": 42.0
+          "fat": 42.0,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -5823,7 +6188,8 @@
           "calories": 131,
           "protein": 20.7,
           "carbs": 0.0,
-          "fat": 5.3
+          "fat": 5.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -5841,7 +6207,8 @@
           "calories": 320,
           "protein": 75.0,
           "carbs": 0.0,
-          "fat": 1.75
+          "fat": 1.75,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -5859,7 +6226,9 @@
           "calories": 89,
           "protein": 17.0,
           "carbs": 0.5,
-          "fat": 2.0
+          "fat": 2.0,
+          "fiber": 0.0,
+          "sugars": 0.5
         }
       },
       "units": [
@@ -5877,7 +6246,8 @@
           "calories": 64,
           "protein": 3.3,
           "carbs": 4.8,
-          "fat": 3.5
+          "fat": 3.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -5895,7 +6265,8 @@
           "calories": 212,
           "protein": 16.3,
           "carbs": 0.0,
-          "fat": 16.5
+          "fat": 16.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -5913,7 +6284,9 @@
           "calories": 54,
           "protein": 0.75,
           "carbs": 12.0,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.3,
+          "sugars": 12.0
         }
       },
       "units": [
@@ -5931,7 +6304,9 @@
           "calories": 45,
           "protein": 10.5,
           "carbs": 0.3,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 0.0,
+          "sugars": 0.3
         }
       },
       "units": [
@@ -5949,25 +6324,9 @@
           "calories": 55,
           "protein": 11.75,
           "carbs": 0.0,
-          "fat": 0.835979
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Guisante, congelado, crudo",
-      "states": {
-        "Natural": {
-          "calories": 62,
-          "protein": 5.4,
-          "carbs": 8.8,
-          "fat": 0.5
+          "fat": 0.835979,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -5985,7 +6344,9 @@
           "calories": 23,
           "protein": 2.9,
           "carbs": 2.26,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 9.4,
+          "sugars": 2.25
         }
       },
       "units": [
@@ -5997,13 +6358,22 @@
       ]
     },
     {
-      "name": "Brécol, crudo",
+      "name": "Brécol",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 25,
           "protein": 3.0,
           "carbs": 2.4,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 3.0,
+          "sugars": 2.3
+        },
+        "Hervido": {
+          "calories": 24,
+          "protein": 3.1,
+          "carbs": 1.1,
+          "fat": 0.8,
+          "fiber": 0.65
         }
       },
       "units": [
@@ -6021,7 +6391,9 @@
           "calories": 18,
           "protein": 1.0,
           "carbs": 2.75,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 2.4,
+          "sugars": 2.75
         }
       },
       "units": [
@@ -6039,7 +6411,8 @@
           "calories": 25,
           "protein": 2.9,
           "carbs": 2.0,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 1.7
         }
       },
       "units": [
@@ -6057,7 +6430,9 @@
           "calories": 35,
           "protein": 4.0,
           "carbs": 3.5,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 4.3,
+          "sugars": 2.9
         }
       },
       "units": [
@@ -6075,7 +6450,9 @@
           "calories": 209,
           "protein": 1.11,
           "carbs": 4.71,
-          "fat": 20.97
+          "fat": 20.97,
+          "fiber": 1.4,
+          "sugars": 4.63
         }
       },
       "units": [
@@ -6087,13 +6464,21 @@
       ]
     },
     {
-      "name": "Calabaza, hervida",
+      "name": "Calabaza",
       "states": {
-        "Natural": {
+        "Cruda": {
+          "calories": 32,
+          "protein": 1.2,
+          "carbs": 5.6,
+          "fat": 0.5,
+          "fiber": 2.4
+        },
+        "Hervida": {
           "calories": 12,
           "protein": 0.6,
           "carbs": 2.1,
-          "fat": 0.15
+          "fat": 0.15,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -6111,7 +6496,9 @@
           "calories": 36,
           "protein": 1.48,
           "carbs": 7.10333,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 7.0,
+          "sugars": 7.10333
         }
       },
       "units": [
@@ -6129,7 +6516,9 @@
           "calories": 59,
           "protein": 0.6,
           "carbs": 13.4,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.3,
+          "sugars": 13.1
         }
       },
       "units": [
@@ -6147,7 +6536,8 @@
           "calories": 406,
           "protein": 14.8,
           "carbs": 79.8,
-          "fat": 2.5
+          "fat": 2.5,
+          "fiber": 14.6
         }
       },
       "units": [
@@ -6165,7 +6555,8 @@
           "calories": 414,
           "protein": 6.2,
           "carbs": 80.9,
-          "fat": 6.8
+          "fat": 6.8,
+          "fiber": 2.4
         }
       },
       "units": [
@@ -6183,7 +6574,8 @@
           "calories": 301,
           "protein": 32.3,
           "carbs": 0.1,
-          "fat": 19.2
+          "fat": 19.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6201,7 +6593,8 @@
           "calories": 333,
           "protein": 33.2,
           "carbs": 0.5,
-          "fat": 22.2
+          "fat": 22.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6219,7 +6612,8 @@
           "calories": 304,
           "protein": 8.8,
           "carbs": 16.7,
-          "fat": 7.9
+          "fat": 7.9,
+          "fiber": 1.6
         }
       },
       "units": [
@@ -6237,7 +6631,8 @@
           "calories": 4,
           "protein": 0.4,
           "carbs": 0.6,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6255,25 +6650,8 @@
           "calories": 355,
           "protein": 16.5,
           "carbs": 2.3,
-          "fat": 31.5
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Huevo de gallina, hervido, duro",
-      "states": {
-        "Natural": {
-          "calories": 145,
-          "protein": 12.5,
-          "carbs": 0.3,
-          "fat": 10.5
+          "fat": 31.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6291,7 +6669,8 @@
           "calories": 203,
           "protein": 28.89,
           "carbs": 0.0,
-          "fat": 9.71
+          "fat": 9.71,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6309,7 +6688,8 @@
           "calories": 179,
           "protein": 26.53,
           "carbs": 0.0,
-          "fat": 8.08
+          "fat": 8.08,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6327,7 +6707,8 @@
           "calories": 204,
           "protein": 23.81,
           "carbs": 0.0,
-          "fat": 12.1
+          "fat": 12.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6345,7 +6726,8 @@
           "calories": 101,
           "protein": 23.5,
           "carbs": 0.0,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6363,25 +6745,8 @@
           "calories": 101,
           "protein": 23.5,
           "carbs": 0.0,
-          "fat": 0.6
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Atún, crudo",
-      "states": {
-        "Natural": {
-          "calories": 119,
-          "protein": 22.0,
-          "carbs": 0.0,
-          "fat": 3.3
+          "fat": 0.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6399,7 +6764,8 @@
           "calories": 77,
           "protein": 17.4,
           "carbs": 0.0,
-          "fat": 0.7
+          "fat": 0.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -6417,7 +6783,8 @@
           "calories": 370,
           "protein": 10.3,
           "carbs": 65.8,
-          "fat": 6.9
+          "fat": 6.9,
+          "fiber": 6.1
         }
       },
       "units": [
@@ -6435,7 +6802,8 @@
           "calories": 344,
           "protein": 11.01,
           "carbs": 64.4,
-          "fat": 4.2
+          "fat": 4.2,
+          "fiber": 8.5
         }
       },
       "units": [
@@ -6453,7 +6821,8 @@
           "calories": 208,
           "protein": 11.69,
           "carbs": 26.47,
-          "fat": 6.01
+          "fat": 6.01,
+          "fiber": 5.4
         }
       },
       "units": [
@@ -6471,7 +6840,8 @@
           "calories": 382,
           "protein": 9.0,
           "carbs": 61.0,
-          "fat": 11.0
+          "fat": 11.0,
+          "fiber": 8.0
         }
       },
       "units": [
@@ -6489,7 +6859,8 @@
           "calories": 533,
           "protein": 5.0,
           "carbs": 61.0,
-          "fat": 30.0
+          "fat": 30.0,
+          "fiber": 2.4
         }
       },
       "units": [
@@ -6507,7 +6878,8 @@
           "calories": 239,
           "protein": 8.3,
           "carbs": 47.0,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 3.5
         }
       },
       "units": [
@@ -6525,7 +6897,8 @@
           "calories": 248,
           "protein": 7.3,
           "carbs": 45.7,
-          "fat": 3.7
+          "fat": 3.7,
+          "fiber": 3.6
         }
       },
       "units": [
@@ -6543,7 +6916,8 @@
           "calories": 259,
           "protein": 8.82,
           "carbs": 51.5,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 3.5
         }
       },
       "units": [
@@ -6561,7 +6935,8 @@
           "calories": 250,
           "protein": 10.9,
           "carbs": 44.0,
-          "fat": 3.0
+          "fat": 3.0,
+          "fiber": 6.0
         }
       },
       "units": [
@@ -6579,7 +6954,8 @@
           "calories": 250,
           "protein": 10.9,
           "carbs": 44.0,
-          "fat": 3.0
+          "fat": 3.0,
+          "fiber": 6.0
         }
       },
       "units": [
@@ -6597,7 +6973,8 @@
           "calories": 304,
           "protein": 10.1,
           "carbs": 59.2,
-          "fat": 2.5
+          "fat": 2.5,
+          "fiber": 4.5
         }
       },
       "units": [
@@ -6615,7 +6992,8 @@
           "calories": 304,
           "protein": 10.1,
           "carbs": 59.2,
-          "fat": 2.5
+          "fat": 2.5,
+          "fiber": 4.5
         }
       },
       "units": [
@@ -6633,7 +7011,8 @@
           "calories": 220,
           "protein": 6.21,
           "carbs": 45.8,
-          "fat": 1.0
+          "fat": 1.0,
+          "fiber": 6.46
         }
       },
       "units": [
@@ -6651,7 +7030,8 @@
           "calories": 414,
           "protein": 10.0,
           "carbs": 52.1,
-          "fat": 18.3
+          "fat": 18.3,
+          "fiber": 2.3
         }
       },
       "units": [
@@ -6669,7 +7049,8 @@
           "calories": 250,
           "protein": 10.9,
           "carbs": 44.0,
-          "fat": 3.0
+          "fat": 3.0,
+          "fiber": 6.0
         }
       },
       "units": [
@@ -6687,7 +7068,8 @@
           "calories": 267,
           "protein": 10.8,
           "carbs": 48.7,
-          "fat": 2.9
+          "fat": 2.9,
+          "fiber": 8.7
         }
       },
       "units": [
@@ -6705,7 +7087,8 @@
           "calories": 258,
           "protein": 8.47,
           "carbs": 51.5,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 3.5
         }
       },
       "units": [
@@ -6723,7 +7106,8 @@
           "calories": 304,
           "protein": 10.1,
           "carbs": 59.2,
-          "fat": 2.5
+          "fat": 2.5,
+          "fiber": 4.5
         }
       },
       "units": [
@@ -6741,7 +7125,8 @@
           "calories": 265,
           "protein": 7.54,
           "carbs": 47.5,
-          "fat": 4.7
+          "fat": 4.7,
+          "fiber": 4.1
         }
       },
       "units": [
@@ -6777,7 +7162,8 @@
           "calories": 349,
           "protein": 7.8,
           "carbs": 49.3,
-          "fat": 13.2
+          "fat": 13.2,
+          "fiber": 2.7
         }
       },
       "units": [
@@ -6795,7 +7181,8 @@
           "calories": 189,
           "protein": 15.55,
           "carbs": 21.72,
-          "fat": 4.25
+          "fat": 4.25,
+          "fiber": 42.8
         }
       },
       "units": [
@@ -6813,7 +7200,8 @@
           "calories": 564,
           "protein": 18.29,
           "carbs": 28.88,
-          "fat": 42.16
+          "fat": 42.16,
+          "fiber": 27.3
         }
       },
       "units": [
@@ -6831,7 +7219,8 @@
           "calories": 151,
           "protein": 1.9,
           "carbs": 21.0,
-          "fat": 6.6
+          "fat": 6.6,
+          "fiber": 0.2
         }
       },
       "units": [
@@ -6849,7 +7238,8 @@
           "calories": 586,
           "protein": 21.22,
           "carbs": 5.36,
-          "fat": 54.1
+          "fat": 54.1,
+          "fiber": 13.5
         }
       },
       "units": [
@@ -6867,7 +7257,8 @@
           "calories": 588,
           "protein": 22.9,
           "carbs": 6.6,
-          "fat": 52.93
+          "fat": 52.93,
+          "fiber": 13.4
         }
       },
       "units": [
@@ -6903,7 +7294,8 @@
           "calories": 636,
           "protein": 12.009,
           "carbs": 10.5,
-          "fat": 61.6
+          "fat": 61.6,
+          "fiber": 8.22
         }
       },
       "units": [
@@ -6921,7 +7313,8 @@
           "calories": 541,
           "protein": 25.23,
           "carbs": 7.91,
-          "fat": 43.06
+          "fat": 43.06,
+          "fiber": 8.1
         }
       },
       "units": [
@@ -6939,7 +7332,8 @@
           "calories": 597,
           "protein": 24.5,
           "carbs": 7.1,
-          "fat": 53.0
+          "fat": 53.0,
+          "fiber": 6.9
         }
       },
       "units": [
@@ -6957,7 +7351,8 @@
           "calories": 179,
           "protein": 2.65,
           "carbs": 36.5,
-          "fat": 2.52
+          "fat": 2.52,
+          "fiber": 6.7
         }
       },
       "units": [
@@ -6975,7 +7370,8 @@
           "calories": 378,
           "protein": 4.6,
           "carbs": 59.7,
-          "fat": 13.2
+          "fat": 13.2,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -6993,7 +7389,8 @@
           "calories": 563,
           "protein": 1.3,
           "carbs": 25.35,
-          "fat": 51.45
+          "fat": 51.45,
+          "fiber": 9.0
         }
       },
       "units": [
@@ -7011,25 +7408,8 @@
           "calories": 133,
           "protein": 7.2,
           "carbs": 14.12,
-          "fat": 2.9
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Garbanzo, hervido",
-      "states": {
-        "Natural": {
-          "calories": 359,
-          "protein": 8.9,
-          "carbs": 18.7,
-          "fat": 2.5
+          "fat": 2.9,
+          "fiber": 4.1
         }
       },
       "units": [
@@ -7047,7 +7427,8 @@
           "calories": 67,
           "protein": 5.6,
           "carbs": 9.7,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 3.36
         }
       },
       "units": [
@@ -7065,7 +7446,8 @@
           "calories": 57,
           "protein": 4.6,
           "carbs": 8.6,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 4.2
         }
       },
       "units": [
@@ -7083,7 +7465,8 @@
           "calories": 57,
           "protein": 4.6,
           "carbs": 8.6,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 4.2
         }
       },
       "units": [
@@ -7101,7 +7484,8 @@
           "calories": 241,
           "protein": 21.1,
           "carbs": 34.7,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 23.2
         }
       },
       "units": [
@@ -7119,7 +7503,8 @@
           "calories": 246,
           "protein": 23.58,
           "carbs": 35.11,
-          "fat": 0.83
+          "fat": 0.83,
+          "fiber": 24.9
         }
       },
       "units": [
@@ -7131,13 +7516,21 @@
       ]
     },
     {
-      "name": "Judía verde, cruda",
+      "name": "Judía verde",
       "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 28,
           "protein": 2.2,
           "carbs": 3.7,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 2.8
+        },
+        "Hervida": {
+          "calories": 83,
+          "protein": 1.78,
+          "carbs": 3.94,
+          "fat": 6.79,
+          "fiber": 2.25
         }
       },
       "units": [
@@ -7155,25 +7548,8 @@
           "calories": 323,
           "protein": 21.4,
           "carbs": 54.8,
-          "fat": 1.5
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Lenteja, hervida",
-      "states": {
-        "Natural": {
-          "calories": 331,
-          "protein": 23.0,
-          "carbs": 54.8,
-          "fat": 1.7
+          "fat": 1.5,
+          "fiber": 21.3
         }
       },
       "units": [
@@ -7191,7 +7567,8 @@
           "calories": 592,
           "protein": 14.0,
           "carbs": 3.3,
-          "fat": 63.28
+          "fat": 63.28,
+          "fiber": 5.2
         }
       },
       "units": [
@@ -7209,7 +7586,8 @@
           "calories": 592,
           "protein": 14.0,
           "carbs": 3.3,
-          "fat": 59.0
+          "fat": 59.0,
+          "fiber": 5.2
         }
       },
       "units": [
@@ -7227,7 +7605,8 @@
           "calories": 679,
           "protein": 14.0,
           "carbs": 3.9,
-          "fat": 68.6
+          "fat": 68.6,
+          "fiber": 8.5
         }
       },
       "units": [
@@ -7245,7 +7624,8 @@
           "calories": 600,
           "protein": 30.23,
           "carbs": 10.71,
-          "fat": 47.33
+          "fat": 47.33,
+          "fiber": 6.0
         }
       },
       "units": [
@@ -7263,7 +7643,8 @@
           "calories": 571,
           "protein": 27.0,
           "carbs": 20.0,
-          "fat": 43.0
+          "fat": 43.0,
+          "fiber": 2.7
         }
       },
       "units": [
@@ -7281,7 +7662,8 @@
           "calories": 624,
           "protein": 17.25,
           "carbs": 12.8,
-          "fat": 56.8
+          "fat": 56.8,
+          "fiber": 11.5
         }
       },
       "units": [
@@ -7299,25 +7681,8 @@
           "calories": 592,
           "protein": 17.6,
           "carbs": 15.7,
-          "fat": 49.2
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Soja, frita",
-      "states": {
-        "Natural": {
-          "calories": 140,
-          "protein": 13.7,
-          "carbs": 10.3,
-          "fat": 4.8
+          "fat": 49.2,
+          "fiber": 6.5
         }
       },
       "units": [
@@ -7335,7 +7700,8 @@
           "calories": 21,
           "protein": 2.1,
           "carbs": 2.7,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.0
         }
       },
       "units": [
@@ -7353,7 +7719,8 @@
           "calories": 67,
           "protein": 0.7,
           "carbs": 15.3,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.5
         }
       },
       "units": [
@@ -7371,7 +7738,8 @@
           "calories": 120,
           "protein": 1.3,
           "carbs": 1.0,
-          "fat": 12.5
+          "fat": 12.5,
+          "fiber": 4.8
         }
       },
       "units": [
@@ -7389,7 +7757,8 @@
           "calories": 288,
           "protein": 2.0,
           "carbs": 4.0,
-          "fat": 29.8
+          "fat": 29.8,
+          "fiber": 3.5
         }
       },
       "units": [
@@ -7407,7 +7776,8 @@
           "calories": 136,
           "protein": 1.5,
           "carbs": 0.4,
-          "fat": 12.0
+          "fat": 12.0,
+          "fiber": 6.3
         }
       },
       "units": [
@@ -7425,7 +7795,8 @@
           "calories": 223,
           "protein": 1.9,
           "carbs": 0.0004,
-          "fat": 23.5
+          "fat": 23.5,
+          "fiber": 6.3
         }
       },
       "units": [
@@ -7443,7 +7814,8 @@
           "calories": 653,
           "protein": 12.009,
           "carbs": 10.5,
-          "fat": 56.25
+          "fat": 56.25,
+          "fiber": 8.22
         }
       },
       "units": [
@@ -7461,7 +7833,8 @@
           "calories": 63,
           "protein": 0.8,
           "carbs": 13.5,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -7479,7 +7852,8 @@
           "calories": 23,
           "protein": 0.82,
           "carbs": 4.51,
-          "fat": 0.13
+          "fat": 0.13,
+          "fiber": 1.7
         }
       },
       "units": [
@@ -7497,7 +7871,8 @@
           "calories": 87,
           "protein": 1.0,
           "carbs": 20.0,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.9
         }
       },
       "units": [
@@ -7515,7 +7890,8 @@
           "calories": 287,
           "protein": 2.5,
           "carbs": 67.0,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 7.1
         }
       },
       "units": [
@@ -7533,7 +7909,8 @@
           "calories": 36,
           "protein": 0.7,
           "carbs": 7.0,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 2.2
         }
       },
       "units": [
@@ -7551,7 +7928,8 @@
           "calories": 62,
           "protein": 1.0,
           "carbs": 13.7,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 3.5
         }
       },
       "units": [
@@ -7569,7 +7947,8 @@
           "calories": 52,
           "protein": 1.1,
           "carbs": 10.6,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 1.9
         }
       },
       "units": [
@@ -7587,7 +7966,8 @@
           "calories": 42,
           "protein": 0.63,
           "carbs": 9.2,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.8
         }
       },
       "units": [
@@ -7605,7 +7985,8 @@
           "calories": 43,
           "protein": 1.4,
           "carbs": 9.0,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 2.2
         }
       },
       "units": [
@@ -7623,7 +8004,8 @@
           "calories": 39,
           "protein": 0.56,
           "carbs": 8.6,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.1
         }
       },
       "units": [
@@ -7641,7 +8023,8 @@
           "calories": 46,
           "protein": 0.9,
           "carbs": 10.2,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 2.2
         }
       },
       "units": [
@@ -7659,7 +8042,8 @@
           "calories": 257,
           "protein": 1.0,
           "carbs": 62.2,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 3.2
         }
       },
       "units": [
@@ -7677,7 +8061,8 @@
           "calories": 65,
           "protein": 0.375,
           "carbs": 15.4,
-          "fat": 0.11
+          "fat": 0.11,
+          "fiber": 0.82
         }
       },
       "units": [
@@ -7695,7 +8080,8 @@
           "calories": 680,
           "protein": 14.0,
           "carbs": 4.0,
-          "fat": 62.61
+          "fat": 62.61,
+          "fiber": 1.9
         }
       },
       "units": [
@@ -7713,7 +8099,8 @@
           "calories": 89,
           "protein": 1.2,
           "carbs": 20.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 3.4
         }
       },
       "units": [
@@ -7731,7 +8118,8 @@
           "calories": 26,
           "protein": 0.7,
           "carbs": 5.4,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 1.3
         }
       },
       "units": [
@@ -7749,7 +8137,8 @@
           "calories": 16,
           "protein": 0.76,
           "carbs": 2.96,
-          "fat": 0.05
+          "fat": 0.05,
+          "fiber": 0.6
         }
       },
       "units": [
@@ -7767,7 +8156,8 @@
           "calories": 70,
           "protein": 0.72,
           "carbs": 16.1,
-          "fat": 0.16
+          "fat": 0.16,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -7785,7 +8175,8 @@
           "calories": 296,
           "protein": 2.46,
           "carbs": 69.3,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 6.5
         }
       },
       "units": [
@@ -7803,7 +8194,8 @@
           "calories": 23,
           "protein": 0.63,
           "carbs": 4.75,
-          "fat": 0.15
+          "fat": 0.15,
+          "fiber": 0.62
         }
       },
       "units": [
@@ -7821,7 +8213,8 @@
           "calories": 114,
           "protein": 21.67,
           "carbs": 0.0,
-          "fat": 2.95
+          "fat": 2.95,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -7839,7 +8232,8 @@
           "calories": 240,
           "protein": 10.0,
           "carbs": 5.5,
-          "fat": 20.0
+          "fat": 20.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -7857,7 +8251,8 @@
           "calories": 242,
           "protein": 39.0,
           "carbs": 0.0,
-          "fat": 9.5
+          "fat": 9.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -7875,7 +8270,8 @@
           "calories": 210,
           "protein": 19.0,
           "carbs": 0.0,
-          "fat": 15.0
+          "fat": 15.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -7893,25 +8289,8 @@
           "calories": 278,
           "protein": 17.1,
           "carbs": 0.0,
-          "fat": 23.6
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Cerdo, lomo, crudo",
-      "states": {
-        "Natural": {
-          "calories": 152,
-          "protein": 18.0,
-          "carbs": 0.0,
-          "fat": 8.9
+          "fat": 23.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -7929,7 +8308,8 @@
           "calories": 465,
           "protein": 12.5,
           "carbs": 0.5,
-          "fat": 46.6
+          "fat": 46.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -7947,7 +8327,8 @@
           "calories": 271,
           "protein": 16.6,
           "carbs": 0.0,
-          "fat": 23.0
+          "fat": 23.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -7965,7 +8346,8 @@
           "calories": 512,
           "protein": 15.3,
           "carbs": 0.9,
-          "fat": 50.5
+          "fat": 50.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -7983,7 +8365,8 @@
           "calories": 308,
           "protein": 14.0,
           "carbs": 3.0,
-          "fat": 27.0
+          "fat": 27.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8001,7 +8384,8 @@
           "calories": 322,
           "protein": 27.0,
           "carbs": 1.9,
-          "fat": 23.1
+          "fat": 23.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8019,7 +8403,8 @@
           "calories": 104,
           "protein": 17.0,
           "carbs": 0.0,
-          "fat": 4.0
+          "fat": 4.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8037,7 +8422,8 @@
           "calories": 241,
           "protein": 15.6,
           "carbs": 0.0,
-          "fat": 20.1
+          "fat": 20.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8055,7 +8441,8 @@
           "calories": 353,
           "protein": 15.6,
           "carbs": 0.0,
-          "fat": 32.7
+          "fat": 32.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8073,7 +8460,8 @@
           "calories": 154,
           "protein": 5.78,
           "carbs": 20.43,
-          "fat": 5.32
+          "fat": 5.32,
+          "fiber": 2.45
         }
       },
       "units": [
@@ -8091,7 +8479,8 @@
           "calories": 442,
           "protein": 10.0,
           "carbs": 3.0,
-          "fat": 44.0
+          "fat": 44.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8109,7 +8498,8 @@
           "calories": 136,
           "protein": 22.12,
           "carbs": 1.2,
-          "fat": 4.7
+          "fat": 4.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8127,7 +8517,8 @@
           "calories": 125,
           "protein": 18.4,
           "carbs": 1.3,
-          "fat": 5.1
+          "fat": 5.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8145,7 +8536,8 @@
           "calories": 318,
           "protein": 28.8,
           "carbs": 0.2,
-          "fat": 22.6
+          "fat": 22.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8163,7 +8555,8 @@
           "calories": 213,
           "protein": 19.12,
           "carbs": 9.9,
-          "fat": 10.8
+          "fat": 10.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8181,7 +8574,8 @@
           "calories": 156,
           "protein": 16.0,
           "carbs": 0.0,
-          "fat": 10.3
+          "fat": 10.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8199,7 +8593,8 @@
           "calories": 191,
           "protein": 15.3,
           "carbs": 0.0,
-          "fat": 14.6
+          "fat": 14.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8217,7 +8612,8 @@
           "calories": 321,
           "protein": 34.0,
           "carbs": 0.0,
-          "fat": 20.7
+          "fat": 20.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8235,7 +8631,8 @@
           "calories": 131,
           "protein": 15.3,
           "carbs": 0.0,
-          "fat": 7.8
+          "fat": 7.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8271,7 +8668,8 @@
           "calories": 306,
           "protein": 12.58,
           "carbs": 15.0,
-          "fat": 21.9
+          "fat": 21.9,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -8289,7 +8687,8 @@
           "calories": 294,
           "protein": 14.0,
           "carbs": 3.0,
-          "fat": 25.39
+          "fat": 25.39,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8307,7 +8706,8 @@
           "calories": 338,
           "protein": 14.0,
           "carbs": 5.0,
-          "fat": 29.5
+          "fat": 29.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8325,7 +8725,8 @@
           "calories": 157,
           "protein": 20.18,
           "carbs": 0.0,
-          "fat": 8.5
+          "fat": 8.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8343,7 +8744,8 @@
           "calories": 147,
           "protein": 15.3,
           "carbs": 0.4,
-          "fat": 9.4
+          "fat": 9.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8361,7 +8763,8 @@
           "calories": 100,
           "protein": 19.3,
           "carbs": 3.6,
-          "fat": 0.8
+          "fat": 0.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8379,7 +8782,8 @@
           "calories": 111,
           "protein": 22.37,
           "carbs": 0.0,
-          "fat": 2.32
+          "fat": 2.32,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8397,7 +8801,8 @@
           "calories": 227,
           "protein": 17.57,
           "carbs": 5.34,
-          "fat": 15.12
+          "fat": 15.12,
+          "fiber": 0.26
         }
       },
       "units": [
@@ -8415,25 +8820,8 @@
           "calories": 216,
           "protein": 18.33,
           "carbs": 0.0,
-          "fat": 15.97
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Pollo, entero, con piel, crudo",
-      "states": {
-        "Natural": {
-          "calories": 167,
-          "protein": 20.85,
-          "carbs": 0.0,
-          "fat": 9.25
+          "fat": 15.97,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8451,7 +8839,8 @@
           "calories": 140,
           "protein": 19.85,
           "carbs": 2.3,
-          "fat": 5.6
+          "fat": 5.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8469,7 +8858,8 @@
           "calories": 87,
           "protein": 18.3,
           "carbs": 1.7,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8487,7 +8877,8 @@
           "calories": 202,
           "protein": 17.08,
           "carbs": 0.74,
-          "fat": 14.61
+          "fat": 14.61,
+          "fiber": 0.02
         }
       },
       "units": [
@@ -8505,7 +8896,8 @@
           "calories": 166,
           "protein": 19.9,
           "carbs": 0.0,
-          "fat": 9.6
+          "fat": 9.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8523,7 +8915,8 @@
           "calories": 145,
           "protein": 22.2,
           "carbs": 0.0,
-          "fat": 6.2
+          "fat": 6.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8541,7 +8934,8 @@
           "calories": 81,
           "protein": 14.08,
           "carbs": 0.0,
-          "fat": 2.72
+          "fat": 2.72,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8559,7 +8953,8 @@
           "calories": 91,
           "protein": 16.7,
           "carbs": 0.0,
-          "fat": 2.6
+          "fat": 2.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8577,7 +8972,8 @@
           "calories": 88,
           "protein": 16.2,
           "carbs": 0.0,
-          "fat": 2.5
+          "fat": 2.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8595,7 +8991,8 @@
           "calories": 199,
           "protein": 18.6,
           "carbs": 0.0,
-          "fat": 14.0
+          "fat": 14.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8613,7 +9010,8 @@
           "calories": 433,
           "protein": 17.8,
           "carbs": 1.3,
-          "fat": 40.2
+          "fat": 40.2,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -8631,7 +9029,8 @@
           "calories": 75,
           "protein": 16.97,
           "carbs": 0.0,
-          "fat": 0.7
+          "fat": 0.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8649,7 +9048,8 @@
           "calories": 305,
           "protein": 13.12,
           "carbs": 0.9,
-          "fat": 28.1
+          "fat": 28.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8667,7 +9067,8 @@
           "calories": 48,
           "protein": 10.7,
           "carbs": 0.0,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8685,7 +9086,8 @@
           "calories": 305,
           "protein": 13.12,
           "carbs": 0.9,
-          "fat": 28.1
+          "fat": 28.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8703,7 +9105,8 @@
           "calories": 287,
           "protein": 12.7,
           "carbs": 1.3,
-          "fat": 26.0
+          "fat": 26.0,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -8721,7 +9124,8 @@
           "calories": 420,
           "protein": 25.8,
           "carbs": 2.0,
-          "fat": 34.7
+          "fat": 34.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8739,7 +9143,8 @@
           "calories": 595,
           "protein": 12.9,
           "carbs": 0.0,
-          "fat": 61.4
+          "fat": 61.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8757,7 +9162,8 @@
           "calories": 90,
           "protein": 18.12,
           "carbs": 0.0,
-          "fat": 1.8
+          "fat": 1.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8775,7 +9181,8 @@
           "calories": 92,
           "protein": 18.3,
           "carbs": 0.0,
-          "fat": 2.0
+          "fat": 2.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8793,7 +9200,8 @@
           "calories": 199,
           "protein": 23.875,
           "carbs": 0.0,
-          "fat": 11.5
+          "fat": 11.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8811,7 +9219,8 @@
           "calories": 254,
           "protein": 16.7,
           "carbs": 0.0,
-          "fat": 21.0
+          "fat": 21.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8829,7 +9238,8 @@
           "calories": 127,
           "protein": 17.6,
           "carbs": 0.0,
-          "fat": 6.3
+          "fat": 6.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8847,7 +9257,8 @@
           "calories": 662,
           "protein": 8.4,
           "carbs": 0.0,
-          "fat": 71.0
+          "fat": 71.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8865,43 +9276,8 @@
           "calories": 137,
           "protein": 20.09,
           "carbs": 0.5,
-          "fat": 6.0
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Caballa, cruda",
-      "states": {
-        "Natural": {
-          "calories": 181,
-          "protein": 18.68,
-          "carbs": 0.0,
-          "fat": 11.9
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Calamar, asado",
-      "states": {
-        "Natural": {
-          "calories": 81,
-          "protein": 16.58,
-          "carbs": 0.5,
-          "fat": 1.3
+          "fat": 6.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8919,7 +9295,8 @@
           "calories": 83,
           "protein": 17.6,
           "carbs": 1.5,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8937,7 +9314,8 @@
           "calories": 345,
           "protein": 25.0,
           "carbs": 0.0,
-          "fat": 27.5
+          "fat": 27.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8955,7 +9333,8 @@
           "calories": 216,
           "protein": 22.5,
           "carbs": 0.6,
-          "fat": 13.8
+          "fat": 13.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8973,7 +9352,8 @@
           "calories": 124,
           "protein": 19.5,
           "carbs": 0.0,
-          "fat": 5.1
+          "fat": 5.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -8991,7 +9371,8 @@
           "calories": 86,
           "protein": 16.1,
           "carbs": 2.0,
-          "fat": 1.4
+          "fat": 1.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9009,7 +9390,8 @@
           "calories": 14,
           "protein": 0.76,
           "carbs": 2.4,
-          "fat": 0.11
+          "fat": 0.11,
+          "fiber": 1.7
         }
       },
       "units": [
@@ -9027,7 +9409,8 @@
           "calories": 128,
           "protein": 20.1,
           "carbs": 0.0,
-          "fat": 5.2
+          "fat": 5.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9045,7 +9428,8 @@
           "calories": 81,
           "protein": 16.25,
           "carbs": 0.7,
-          "fat": 1.4
+          "fat": 1.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9063,7 +9447,8 @@
           "calories": 47,
           "protein": 10.7,
           "carbs": 0.0,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9081,7 +9466,8 @@
           "calories": 86,
           "protein": 17.7,
           "carbs": 0.5,
-          "fat": 1.4
+          "fat": 1.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9099,25 +9485,8 @@
           "calories": 102,
           "protein": 19.0,
           "carbs": 0.0,
-          "fat": 2.8
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Dorada, plancha",
-      "states": {
-        "Natural": {
-          "calories": 93,
-          "protein": 17.0,
-          "carbs": 0.0,
-          "fat": 2.7
+          "fat": 2.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9135,7 +9504,8 @@
           "calories": 75,
           "protein": 15.4,
           "carbs": 1.0,
-          "fat": 1.0
+          "fat": 1.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9153,7 +9523,8 @@
           "calories": 85,
           "protein": 17.501,
           "carbs": 0.5,
-          "fat": 1.3
+          "fat": 1.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9171,7 +9542,9 @@
           "calories": 81,
           "protein": 15.8,
           "carbs": 0.0,
-          "fat": 1.9
+          "fat": 1.9,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -9189,7 +9562,8 @@
           "calories": 95,
           "protein": 19.78,
           "carbs": 0.0,
-          "fat": 1.71
+          "fat": 1.71,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9207,7 +9581,8 @@
           "calories": 274,
           "protein": 24.6,
           "carbs": 4.0,
-          "fat": 17.9
+          "fat": 17.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9225,7 +9600,8 @@
           "calories": 91,
           "protein": 18.0,
           "carbs": 0.0,
-          "fat": 2.0
+          "fat": 2.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9243,7 +9619,8 @@
           "calories": 112,
           "protein": 24.3,
           "carbs": 1.5,
-          "fat": 0.8
+          "fat": 0.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9261,43 +9638,8 @@
           "calories": 79,
           "protein": 16.5,
           "carbs": 0.0,
-          "fat": 1.3
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Lenguado, frito",
-      "states": {
-        "Natural": {
-          "calories": 92,
-          "protein": 17.9,
-          "carbs": 0.0,
-          "fat": 2.2
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Lenguado, plancha",
-      "states": {
-        "Natural": {
-          "calories": 135,
-          "protein": 15.36,
-          "carbs": 0.47,
-          "fat": 7.97
+          "fat": 1.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9315,7 +9657,8 @@
           "calories": 85,
           "protein": 18.0,
           "carbs": 0.0,
-          "fat": 1.3
+          "fat": 1.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9333,7 +9676,8 @@
           "calories": 61,
           "protein": 10.8,
           "carbs": 0.0,
-          "fat": 1.9
+          "fat": 1.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9351,7 +9695,8 @@
           "calories": 167,
           "protein": 10.7,
           "carbs": 0.0,
-          "fat": 14.0
+          "fat": 14.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9369,7 +9714,8 @@
           "calories": 64,
           "protein": 11.93,
           "carbs": 0.0,
-          "fat": 1.8
+          "fat": 1.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9387,25 +9733,8 @@
           "calories": 149,
           "protein": 10.65,
           "carbs": 3.52,
-          "fat": 10.29
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Mero, plancha",
-      "states": {
-        "Natural": {
-          "calories": 146,
-          "protein": 14.33,
-          "carbs": 0.32,
-          "fat": 9.79
+          "fat": 10.29,
+          "fiber": 0.15
         }
       },
       "units": [
@@ -9423,7 +9752,8 @@
           "calories": 66,
           "protein": 13.4,
           "carbs": 0.3,
-          "fat": 1.2
+          "fat": 1.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9441,7 +9771,8 @@
           "calories": 60,
           "protein": 13.6,
           "carbs": 0.0,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9459,7 +9790,8 @@
           "calories": 96,
           "protein": 20.1,
           "carbs": 0.0,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9477,7 +9809,8 @@
           "calories": 147,
           "protein": 16.01,
           "carbs": 1.28,
-          "fat": 8.71
+          "fat": 8.71,
+          "fiber": 0.02
         }
       },
       "units": [
@@ -9495,7 +9828,8 @@
           "calories": 64,
           "protein": 11.93,
           "carbs": 0.0,
-          "fat": 1.8
+          "fat": 1.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9513,7 +9847,8 @@
           "calories": 17,
           "protein": 1.8,
           "carbs": 2.3,
-          "fat": 0.08
+          "fat": 0.08,
+          "fiber": 1.3
         }
       },
       "units": [
@@ -9531,7 +9866,8 @@
           "calories": 29,
           "protein": 1.9,
           "carbs": 4.37,
-          "fat": 0.39
+          "fat": 0.39,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -9549,7 +9885,8 @@
           "calories": 117,
           "protein": 3.9375,
           "carbs": 24.3,
-          "fat": 0.23
+          "fat": 0.23,
+          "fiber": 1.2
         }
       },
       "units": [
@@ -9567,7 +9904,8 @@
           "calories": 101,
           "protein": 7.7,
           "carbs": 15.97,
-          "fat": 0.59
+          "fat": 0.59,
+          "fiber": 1.55
         }
       },
       "units": [
@@ -9585,7 +9923,8 @@
           "calories": 18,
           "protein": 2.9,
           "carbs": 1.2,
-          "fat": 0.16
+          "fat": 0.16,
+          "fiber": 9.4
         }
       },
       "units": [
@@ -9603,7 +9942,8 @@
           "calories": 26,
           "protein": 2.36,
           "carbs": 2.1,
-          "fat": 0.86
+          "fat": 0.86,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -9621,7 +9961,8 @@
           "calories": 11,
           "protein": 0.9,
           "carbs": 1.5,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 2.0
         }
       },
       "units": [
@@ -9639,7 +9980,8 @@
           "calories": 32,
           "protein": 0.625,
           "carbs": 6.05,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 4.9
         }
       },
       "units": [
@@ -9657,7 +9999,8 @@
           "calories": 34,
           "protein": 2.6,
           "carbs": 5.2,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 2.2
         }
       },
       "units": [
@@ -9675,7 +10018,8 @@
           "calories": 20,
           "protein": 0.7,
           "carbs": 3.8,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.4
         }
       },
       "units": [
@@ -9705,31 +10049,14 @@
       ]
     },
     {
-      "name": "Brécol, hervido",
-      "states": {
-        "Natural": {
-          "calories": 24,
-          "protein": 3.1,
-          "carbs": 1.1,
-          "fat": 0.8
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
       "name": "Pulpo, hervido",
       "states": {
         "Natural": {
           "calories": 69,
           "protein": 13.39,
           "carbs": 1.43,
-          "fat": 0.95
+          "fat": 0.95,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -9747,7 +10074,8 @@
           "calories": 17,
           "protein": 1.8,
           "carbs": 2.0,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.0
         }
       },
       "units": [
@@ -9765,25 +10093,8 @@
           "calories": 18,
           "protein": 1.76,
           "carbs": 1.76,
-          "fat": 0.39
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Calabaza, cruda",
-      "states": {
-        "Natural": {
-          "calories": 32,
-          "protein": 1.2,
-          "carbs": 5.6,
-          "fat": 0.5
+          "fat": 0.39,
+          "fiber": 1.6
         }
       },
       "units": [
@@ -9801,7 +10112,8 @@
           "calories": 14,
           "protein": 1.8,
           "carbs": 0.7,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -9819,7 +10131,8 @@
           "calories": 22,
           "protein": 1.4,
           "carbs": 3.5,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.0
         }
       },
       "units": [
@@ -9831,31 +10144,21 @@
       ]
     },
     {
-      "name": "Cebolla, asada",
+      "name": "Cebolla",
       "states": {
-        "Natural": {
-          "calories": 38,
-          "protein": 1.17,
-          "carbs": 7.74,
-          "fat": 0.2
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Cebolla, hervida",
-      "states": {
-        "Natural": {
+        "Hervida": {
           "calories": 18,
           "protein": 0.6,
           "carbs": 3.7,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 0.7
+        },
+        "Asada": {
+          "calories": 38,
+          "protein": 1.17,
+          "carbs": 7.74,
+          "fat": 0.2,
+          "fiber": 1.45
         }
       },
       "units": [
@@ -9873,7 +10176,8 @@
           "calories": 26,
           "protein": 1.8,
           "carbs": 4.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 2.5
         }
       },
       "units": [
@@ -9891,7 +10195,9 @@
           "calories": 14,
           "protein": 2.25,
           "carbs": 0.07,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 1.5,
+          "sugars": 0.1
         }
       },
       "units": [
@@ -9909,7 +10215,8 @@
           "calories": 36,
           "protein": 4.3,
           "carbs": 2.54,
-          "fat": 0.9
+          "fat": 0.9,
+          "fiber": 4.2
         }
       },
       "units": [
@@ -9927,7 +10234,8 @@
           "calories": 27,
           "protein": 2.76,
           "carbs": 2.04,
-          "fat": 0.87
+          "fat": 0.87,
+          "fiber": 1.6
         }
       },
       "units": [
@@ -9945,7 +10253,8 @@
           "calories": 9,
           "protein": 1.1,
           "carbs": 0.7,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.9
         }
       },
       "units": [
@@ -9963,7 +10272,8 @@
           "calories": 19,
           "protein": 1.11,
           "carbs": 2.99,
-          "fat": 0.28
+          "fat": 0.28,
+          "fiber": 1.26
         }
       },
       "units": [
@@ -9981,7 +10291,8 @@
           "calories": 12,
           "protein": 1.6,
           "carbs": 1.0,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.6
         }
       },
       "units": [
@@ -9999,7 +10310,8 @@
           "calories": 24,
           "protein": 1.9,
           "carbs": 3.4,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 1.0
         }
       },
       "units": [
@@ -10017,7 +10329,8 @@
           "calories": 15,
           "protein": 2.2,
           "carbs": 0.52,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 6.3
         }
       },
       "units": [
@@ -10035,7 +10348,8 @@
           "calories": 22,
           "protein": 2.39,
           "carbs": 1.94,
-          "fat": 0.49
+          "fat": 0.49,
+          "fiber": 1.84
         }
       },
       "units": [
@@ -10053,25 +10367,8 @@
           "calories": 11,
           "protein": 2.7,
           "carbs": 0.1,
-          "fat": 0.2
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Judia verde, hervida",
-      "states": {
-        "Natural": {
-          "calories": 83,
-          "protein": 1.78,
-          "carbs": 3.94,
-          "fat": 6.79
+          "fat": 0.2,
+          "fiber": 3.9
         }
       },
       "units": [
@@ -10089,7 +10386,8 @@
           "calories": 12,
           "protein": 1.188,
           "carbs": 1.63,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -10107,7 +10405,8 @@
           "calories": 16,
           "protein": 1.125,
           "carbs": 1.4,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -10125,7 +10424,8 @@
           "calories": 22,
           "protein": 1.5,
           "carbs": 3.5,
-          "fat": 0.18
+          "fat": 0.18,
+          "fiber": 2.5
         }
       },
       "units": [
@@ -10143,7 +10443,8 @@
           "calories": 45,
           "protein": 3.3,
           "carbs": 6.6,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 4.0
         }
       },
       "units": [
@@ -10155,49 +10456,28 @@
       ]
     },
     {
-      "name": "Patata, asada",
+      "name": "Patata",
       "states": {
-        "Natural": {
-          "calories": 205,
-          "protein": 4.29,
-          "carbs": 46.06,
-          "fat": 0.1
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Patata, cruda",
-      "states": {
-        "Natural": {
+        "Cruda": {
           "calories": 72,
           "protein": 2.2,
           "carbs": 15.2,
-          "fat": 0.2
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Patata, hervida",
-      "states": {
-        "Natural": {
+          "fat": 0.2,
+          "fiber": 1.7
+        },
+        "Hervida": {
           "calories": 75,
           "protein": 2.38,
           "carbs": 15.62,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.8
+        },
+        "Asada": {
+          "calories": 205,
+          "protein": 4.29,
+          "carbs": 46.06,
+          "fat": 0.1,
+          "fiber": 7.9
         }
       },
       "units": [
@@ -10215,7 +10495,8 @@
           "calories": 269,
           "protein": 4.1,
           "carbs": 32.79,
-          "fat": 13.5
+          "fat": 13.5,
+          "fiber": 3.5
         }
       },
       "units": [
@@ -10233,7 +10514,8 @@
           "calories": 16,
           "protein": 1.04,
           "carbs": 2.6,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 1.2
         }
       },
       "units": [
@@ -10251,7 +10533,8 @@
           "calories": 12,
           "protein": 0.7,
           "carbs": 2.0,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -10269,7 +10552,8 @@
           "calories": 30,
           "protein": 1.19,
           "carbs": 5.2,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -10287,7 +10571,8 @@
           "calories": 29,
           "protein": 1.3,
           "carbs": 4.5,
-          "fat": 0.6
+          "fat": 0.6,
+          "fiber": 1.8
         }
       },
       "units": [
@@ -10305,7 +10590,8 @@
           "calories": 20,
           "protein": 0.88,
           "carbs": 3.63,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.4
         }
       },
       "units": [
@@ -10323,7 +10609,8 @@
           "calories": 24,
           "protein": 1.6,
           "carbs": 3.7,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 2.8
         }
       },
       "units": [
@@ -10341,7 +10628,8 @@
           "calories": 360,
           "protein": 8.2,
           "carbs": 78.65,
-          "fat": 0.8
+          "fat": 0.8,
+          "fiber": 6.05
         }
       },
       "units": [
@@ -10359,7 +10647,8 @@
           "calories": 387,
           "protein": 10.3,
           "carbs": 75.2,
-          "fat": 4.5
+          "fat": 4.5,
+          "fiber": 1.7
         }
       },
       "units": [
@@ -10377,7 +10666,8 @@
           "calories": 16,
           "protein": 0.6,
           "carbs": 2.6,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 1.2
         }
       },
       "units": [
@@ -10395,7 +10685,8 @@
           "calories": 29,
           "protein": 1.2,
           "carbs": 5.6,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.5
         }
       },
       "units": [
@@ -10413,7 +10704,8 @@
           "calories": 26,
           "protein": 1.8,
           "carbs": 3.7,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 3.1
         }
       },
       "units": [
@@ -10431,7 +10723,8 @@
           "calories": 31,
           "protein": 2.58,
           "carbs": 3.65,
-          "fat": 0.66
+          "fat": 0.66,
+          "fiber": 1.6
         }
       },
       "units": [
@@ -10449,7 +10742,8 @@
           "calories": 26,
           "protein": 1.8,
           "carbs": 4.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 2.5
         }
       },
       "units": [
@@ -10467,7 +10761,8 @@
           "calories": 13,
           "protein": 1.76,
           "carbs": 0.39,
-          "fat": 0.49
+          "fat": 0.49,
+          "fiber": 1.7
         }
       },
       "units": [
@@ -10485,7 +10780,8 @@
           "calories": 19,
           "protein": 0.9,
           "carbs": 3.5,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 1.1
         }
       },
       "units": [
@@ -10503,7 +10799,8 @@
           "calories": 19,
           "protein": 0.98,
           "carbs": 3.43,
-          "fat": 0.11
+          "fat": 0.11,
+          "fiber": 1.4
         }
       },
       "units": [
@@ -10521,7 +10818,8 @@
           "calories": 36,
           "protein": 2.3,
           "carbs": 5.55,
-          "fat": 0.5
+          "fat": 0.5,
+          "fiber": 1.204
         }
       },
       "units": [
@@ -10539,7 +10837,8 @@
           "calories": 34,
           "protein": 0.8,
           "carbs": 7.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 2.6
         }
       },
       "units": [
@@ -10557,7 +10856,8 @@
           "calories": 0,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10575,7 +10875,8 @@
           "calories": 0,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10611,7 +10912,8 @@
           "calories": 5,
           "protein": 0.25,
           "carbs": 0.7,
-          "fat": 0.08
+          "fat": 0.08,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10629,7 +10931,8 @@
           "calories": 32,
           "protein": 0.0,
           "carbs": 7.9,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10647,7 +10950,8 @@
           "calories": 384,
           "protein": 9.8,
           "carbs": 67.1,
-          "fat": 8.1
+          "fat": 8.1,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -10665,7 +10969,8 @@
           "calories": 2,
           "protein": 0.12,
           "carbs": 0.0,
-          "fat": 0.18
+          "fat": 0.18,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10683,7 +10988,8 @@
           "calories": 2,
           "protein": 0.12,
           "carbs": 0.0,
-          "fat": 0.18
+          "fat": 0.18,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10701,7 +11007,8 @@
           "calories": 409,
           "protein": 12.3,
           "carbs": 80.9,
-          "fat": 3.4
+          "fat": 3.4,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -10719,7 +11026,8 @@
           "calories": 70,
           "protein": 0.2,
           "carbs": 1.5,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10737,7 +11045,8 @@
           "calories": 42,
           "protein": 0.5,
           "carbs": 3.12,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10755,7 +11064,8 @@
           "calories": 26,
           "protein": 0.375,
           "carbs": 5.4,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10773,7 +11083,8 @@
           "calories": 34,
           "protein": 0.2,
           "carbs": 2.1,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10791,7 +11102,8 @@
           "calories": 109,
           "protein": 0.0,
           "carbs": 7.35,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10809,7 +11121,8 @@
           "calories": 219,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10827,7 +11140,8 @@
           "calories": 98,
           "protein": 1.2,
           "carbs": 17.0,
-          "fat": 2.7
+          "fat": 2.7,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -10845,7 +11159,8 @@
           "calories": 259,
           "protein": 0.0,
           "carbs": 33.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10863,7 +11178,8 @@
           "calories": 343,
           "protein": 0.0,
           "carbs": 46.8,
-          "fat": 0.29
+          "fat": 0.29,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10881,7 +11197,8 @@
           "calories": 226,
           "protein": 0.1,
           "carbs": 35.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10899,7 +11216,8 @@
           "calories": 12,
           "protein": 0.5,
           "carbs": 1.9,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 2.8
         }
       },
       "units": [
@@ -10917,7 +11235,8 @@
           "calories": 44,
           "protein": 0.0,
           "carbs": 10.75,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10935,7 +11254,8 @@
           "calories": 1,
           "protein": 0.1,
           "carbs": 0.1,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10953,7 +11273,8 @@
           "calories": 37,
           "protein": 0.0,
           "carbs": 9.2,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10971,7 +11292,8 @@
           "calories": 44,
           "protein": 0.0,
           "carbs": 10.85,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -10989,7 +11311,8 @@
           "calories": 0,
           "protein": 0.0,
           "carbs": 0.1,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11007,7 +11330,8 @@
           "calories": 263,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11025,7 +11349,8 @@
           "calories": 60,
           "protein": 0.1,
           "carbs": 0.1,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11043,7 +11368,8 @@
           "calories": 131,
           "protein": 0.3,
           "carbs": 14.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11061,7 +11387,8 @@
           "calories": 66,
           "protein": 0.1,
           "carbs": 1.4,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11079,7 +11406,8 @@
           "calories": 70,
           "protein": 0.23,
           "carbs": 0.3,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11097,7 +11425,8 @@
           "calories": 244,
           "protein": 0.0,
           "carbs": 0.11,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11115,7 +11444,8 @@
           "calories": 41,
           "protein": 0.7,
           "carbs": 9.0,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -11133,7 +11463,8 @@
           "calories": 46,
           "protein": 0.4,
           "carbs": 10.7,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -11151,7 +11482,8 @@
           "calories": 98,
           "protein": 20.56,
           "carbs": 0.8,
-          "fat": 1.26
+          "fat": 1.26,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11169,7 +11501,8 @@
           "calories": 91,
           "protein": 17.9,
           "carbs": 1.4,
-          "fat": 1.4
+          "fat": 1.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11187,7 +11520,8 @@
           "calories": 177,
           "protein": 14.4,
           "carbs": 20.5,
-          "fat": 3.98
+          "fat": 3.98,
+          "fiber": 40.5
         }
       },
       "units": [
@@ -11205,7 +11539,8 @@
           "calories": 141,
           "protein": 6.8,
           "carbs": 6.8,
-          "fat": 9.72
+          "fat": 9.72,
+          "fiber": 5.05
         }
       },
       "units": [
@@ -11223,7 +11558,8 @@
           "calories": 348,
           "protein": 11.4,
           "carbs": 61.5,
-          "fat": 5.9
+          "fat": 5.9,
+          "fiber": 3.9
         }
       },
       "units": [
@@ -11241,7 +11577,8 @@
           "calories": 224,
           "protein": 11.06,
           "carbs": 35.28,
-          "fat": 4.08
+          "fat": 4.08,
+          "fiber": 2.38
         }
       },
       "units": [
@@ -11259,7 +11596,8 @@
           "calories": 372,
           "protein": 3.9,
           "carbs": 80.59,
-          "fat": 3.2
+          "fat": 3.2,
+          "fiber": 54.3
         }
       },
       "units": [
@@ -11277,7 +11615,8 @@
           "calories": 191,
           "protein": 11.2,
           "carbs": 9.7,
-          "fat": 12.0
+          "fat": 12.0,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -11295,7 +11634,8 @@
           "calories": 92,
           "protein": 3.3,
           "carbs": 16.4,
-          "fat": 1.3
+          "fat": 1.3,
+          "fiber": 0.1
         }
       },
       "units": [
@@ -11313,7 +11653,8 @@
           "calories": 83,
           "protein": 2.7,
           "carbs": 9.8,
-          "fat": 3.6
+          "fat": 3.6,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -11331,7 +11672,8 @@
           "calories": 66,
           "protein": 2.8,
           "carbs": 11.2,
-          "fat": 1.0
+          "fat": 1.0,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -11349,7 +11691,8 @@
           "calories": 82,
           "protein": 5.0,
           "carbs": 3.9,
-          "fat": 5.2
+          "fat": 5.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11385,7 +11728,8 @@
           "calories": 260,
           "protein": 6.7,
           "carbs": 3.0,
-          "fat": 25.0
+          "fat": 25.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11403,7 +11747,8 @@
           "calories": 87,
           "protein": 4.5,
           "carbs": 6.6,
-          "fat": 4.7
+          "fat": 4.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11439,7 +11784,8 @@
           "calories": 227,
           "protein": 3.8,
           "carbs": 28.2,
-          "fat": 11.0
+          "fat": 11.0,
+          "fiber": 1.2
         }
       },
       "units": [
@@ -11457,7 +11803,8 @@
           "calories": 199,
           "protein": 3.2,
           "carbs": 27.6,
-          "fat": 8.4
+          "fat": 8.4,
+          "fiber": 0.9
         }
       },
       "units": [
@@ -11475,7 +11822,8 @@
           "calories": 210,
           "protein": 3.9,
           "carbs": 24.4,
-          "fat": 10.8
+          "fat": 10.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11493,7 +11841,8 @@
           "calories": 351,
           "protein": 14.5,
           "carbs": 60.0,
-          "fat": 5.5
+          "fat": 5.5,
+          "fiber": 6.0
         }
       },
       "units": [
@@ -11511,7 +11860,8 @@
           "calories": 53,
           "protein": 3.2,
           "carbs": 5.76,
-          "fat": 1.84
+          "fat": 1.84,
+          "fiber": 1.3
         }
       },
       "units": [
@@ -11529,7 +11879,8 @@
           "calories": 286,
           "protein": 10.0,
           "carbs": 60.0,
-          "fat": 0.201
+          "fat": 0.201,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11547,7 +11898,8 @@
           "calories": 65,
           "protein": 3.06,
           "carbs": 4.7,
-          "fat": 3.8
+          "fat": 3.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11565,7 +11917,8 @@
           "calories": 69,
           "protein": 1.15,
           "carbs": 7.0,
-          "fat": 4.03
+          "fat": 4.03,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11601,7 +11954,8 @@
           "calories": 246,
           "protein": 5.1,
           "carbs": 37.8,
-          "fat": 8.1
+          "fat": 8.1,
+          "fiber": 2.3
         }
       },
       "units": [
@@ -11637,7 +11991,8 @@
           "calories": 448,
           "protein": 35.77,
           "carbs": 0.51,
-          "fat": 34.0
+          "fat": 34.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11655,7 +12010,8 @@
           "calories": 309,
           "protein": 18.0,
           "carbs": 2.5,
-          "fat": 25.5
+          "fat": 25.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11673,7 +12029,8 @@
           "calories": 197,
           "protein": 12.4,
           "carbs": 2.5,
-          "fat": 15.4
+          "fat": 15.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11691,7 +12048,8 @@
           "calories": 388,
           "protein": 28.77,
           "carbs": 0.5,
-          "fat": 30.4
+          "fat": 30.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11709,7 +12067,8 @@
           "calories": 222,
           "protein": 19.5,
           "carbs": 0.0,
-          "fat": 16.1
+          "fat": 16.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11727,7 +12086,8 @@
           "calories": 359,
           "protein": 15.63,
           "carbs": 2.3,
-          "fat": 32.4
+          "fat": 32.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11745,7 +12105,8 @@
           "calories": 389,
           "protein": 29.0,
           "carbs": 0.5,
-          "fat": 30.4
+          "fat": 30.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11763,7 +12124,8 @@
           "calories": 101,
           "protein": 12.31,
           "carbs": 3.3,
-          "fat": 4.3
+          "fat": 4.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11781,7 +12143,8 @@
           "calories": 63,
           "protein": 3.6,
           "carbs": 4.4,
-          "fat": 3.4
+          "fat": 3.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11799,7 +12162,8 @@
           "calories": 89,
           "protein": 2.35,
           "carbs": 17.06,
-          "fat": 1.18
+          "fat": 1.18,
+          "fiber": 0.6
         }
       },
       "units": [
@@ -11817,7 +12181,8 @@
           "calories": 138,
           "protein": 6.4,
           "carbs": 5.4,
-          "fat": 10.2
+          "fat": 10.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11853,7 +12218,8 @@
           "calories": 70,
           "protein": 3.8,
           "carbs": 13.1,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 1.1
         }
       },
       "units": [
@@ -11871,7 +12237,8 @@
           "calories": 58,
           "protein": 4.1,
           "carbs": 9.9,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 1.3
         }
       },
       "units": [
@@ -11889,7 +12256,8 @@
           "calories": 58,
           "protein": 4.1,
           "carbs": 9.9,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 1.3
         }
       },
       "units": [
@@ -11907,7 +12275,8 @@
           "calories": 71,
           "protein": 3.83,
           "carbs": 13.1,
-          "fat": 0.2003
+          "fat": 0.2003,
+          "fiber": 1.1
         }
       },
       "units": [
@@ -11925,7 +12294,8 @@
           "calories": 58,
           "protein": 4.1,
           "carbs": 9.9,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 0.0013
         }
       },
       "units": [
@@ -11943,7 +12313,8 @@
           "calories": 46,
           "protein": 4.3,
           "carbs": 6.3,
-          "fat": 0.32
+          "fat": 0.32,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11961,7 +12332,8 @@
           "calories": 77,
           "protein": 4.5,
           "carbs": 13.8,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -11979,7 +12351,9 @@
           "calories": 64,
           "protein": 5.3,
           "carbs": 7.0,
-          "fat": 1.6
+          "fat": 1.6,
+          "fiber": 0.0,
+          "sugars": 6.0
         }
       },
       "units": [
@@ -11997,7 +12371,8 @@
           "calories": 91,
           "protein": 3.5,
           "carbs": 11.8,
-          "fat": 3.3
+          "fat": 3.3,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -12015,7 +12390,8 @@
           "calories": 90,
           "protein": 3.3,
           "carbs": 11.9,
-          "fat": 3.2
+          "fat": 3.2,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -12033,7 +12409,8 @@
           "calories": 90,
           "protein": 3.3,
           "carbs": 12.2,
-          "fat": 3.1
+          "fat": 3.1,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -12051,7 +12428,8 @@
           "calories": 90,
           "protein": 3.3,
           "carbs": 11.9,
-          "fat": 3.2
+          "fat": 3.2,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -12069,7 +12447,8 @@
           "calories": 115,
           "protein": 5.4,
           "carbs": 15.6,
-          "fat": 3.4
+          "fat": 3.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12087,7 +12466,8 @@
           "calories": 115,
           "protein": 5.4,
           "carbs": 15.6,
-          "fat": 3.4
+          "fat": 3.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12105,7 +12485,8 @@
           "calories": 115,
           "protein": 5.4,
           "carbs": 15.6,
-          "fat": 3.4
+          "fat": 3.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12123,7 +12504,8 @@
           "calories": 115,
           "protein": 5.4,
           "carbs": 15.6,
-          "fat": 3.4
+          "fat": 3.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12141,7 +12523,8 @@
           "calories": 884,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 100.0
+          "fat": 100.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12159,7 +12542,8 @@
           "calories": 883,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 99.9
+          "fat": 99.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12177,7 +12561,8 @@
           "calories": 884,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 99.99
+          "fat": 99.99,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12195,7 +12580,8 @@
           "calories": 883,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 99.8
+          "fat": 99.8,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12213,7 +12599,8 @@
           "calories": 501,
           "protein": 0.0,
           "carbs": 8.0,
-          "fat": 53.0
+          "fat": 53.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12231,7 +12618,8 @@
           "calories": 875,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 99.0
+          "fat": 99.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12249,7 +12637,8 @@
           "calories": 501,
           "protein": 3.3,
           "carbs": 0.0,
-          "fat": 55.1
+          "fat": 55.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12267,7 +12656,8 @@
           "calories": 715,
           "protein": 0.9,
           "carbs": 0.9,
-          "fat": 80.0
+          "fat": 80.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12285,7 +12675,8 @@
           "calories": 362,
           "protein": 1.62,
           "carbs": 0.4,
-          "fat": 40.0
+          "fat": 40.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12303,7 +12694,8 @@
           "calories": 697,
           "protein": 1.3,
           "carbs": 5.8,
-          "fat": 75.6
+          "fat": 75.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12321,7 +12713,8 @@
           "calories": 296,
           "protein": 1.0,
           "carbs": 10.8,
-          "fat": 28.1
+          "fat": 28.1,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12339,7 +12732,8 @@
           "calories": 303,
           "protein": 2.36,
           "carbs": 3.27,
-          "fat": 31.7
+          "fat": 31.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12357,7 +12751,8 @@
           "calories": 4,
           "protein": 0.4,
           "carbs": 0.6,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12375,7 +12770,8 @@
           "calories": 71,
           "protein": 0.49,
           "carbs": 17.03,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12393,7 +12789,8 @@
           "calories": 52,
           "protein": 0.06,
           "carbs": 12.7,
-          "fat": 0.06
+          "fat": 0.06,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12411,7 +12808,8 @@
           "calories": 334,
           "protein": 9.1,
           "carbs": 57.1,
-          "fat": 7.4
+          "fat": 7.4,
+          "fiber": 18.6
         }
       },
       "units": [
@@ -12429,7 +12827,8 @@
           "calories": 84,
           "protein": 1.5,
           "carbs": 5.2,
-          "fat": 6.4
+          "fat": 6.4,
+          "fiber": 1.6
         }
       },
       "units": [
@@ -12447,7 +12846,8 @@
           "calories": 15,
           "protein": 1.29,
           "carbs": 0.8,
-          "fat": 0.76
+          "fat": 0.76,
+          "fiber": 0.6
         }
       },
       "units": [
@@ -12483,7 +12883,8 @@
           "calories": 392,
           "protein": 87.75,
           "carbs": 0.0,
-          "fat": 4.0
+          "fat": 4.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12501,7 +12902,8 @@
           "calories": 320,
           "protein": 10.99,
           "carbs": 58.24,
-          "fat": 4.34
+          "fat": 4.34,
+          "fiber": 2.2
         }
       },
       "units": [
@@ -12519,7 +12921,8 @@
           "calories": 332,
           "protein": 12.59,
           "carbs": 62.03,
-          "fat": 3.24
+          "fat": 3.24,
+          "fiber": 2.2
         }
       },
       "units": [
@@ -12537,7 +12940,8 @@
           "calories": 591,
           "protein": 18.2,
           "carbs": 0.9,
-          "fat": 58.0
+          "fat": 58.0,
+          "fiber": 7.9
         }
       },
       "units": [
@@ -12573,7 +12977,8 @@
           "calories": 237,
           "protein": 4.14,
           "carbs": 25.16,
-          "fat": 13.34
+          "fat": 13.34,
+          "fiber": 4.52
         }
       },
       "units": [
@@ -12591,7 +12996,8 @@
           "calories": 418,
           "protein": 17.8,
           "carbs": 45.4,
-          "fat": 18.2
+          "fat": 18.2,
+          "fiber": 10.5
         }
       },
       "units": [
@@ -12627,7 +13033,8 @@
           "calories": 369,
           "protein": 16.55,
           "carbs": 72.73,
-          "fat": 0.73
+          "fat": 0.73,
+          "fiber": 9.0
         }
       },
       "units": [
@@ -12645,7 +13052,8 @@
           "calories": 482,
           "protein": 10.26,
           "carbs": 52.19,
-          "fat": 25.8
+          "fat": 25.8,
+          "fiber": 6.25
         }
       },
       "units": [
@@ -12663,7 +13071,8 @@
           "calories": 63,
           "protein": 8.7,
           "carbs": 6.7,
-          "fat": 0.1
+          "fat": 0.1,
+          "fiber": 1.6
         }
       },
       "units": [
@@ -12681,7 +13090,8 @@
           "calories": 110,
           "protein": 5.3,
           "carbs": 8.4,
-          "fat": 6.1
+          "fat": 6.1,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -12699,7 +13109,8 @@
           "calories": 144,
           "protein": 8.0,
           "carbs": 3.4,
-          "fat": 11.1
+          "fat": 11.1,
+          "fiber": 1.1
         }
       },
       "units": [
@@ -12717,7 +13128,8 @@
           "calories": 152,
           "protein": 4.1,
           "carbs": 10.8,
-          "fat": 10.3
+          "fat": 10.3,
+          "fiber": 0.3
         }
       },
       "units": [
@@ -12735,7 +13147,8 @@
           "calories": 177,
           "protein": 1.8,
           "carbs": 37.81,
-          "fat": 1.8
+          "fat": 1.8,
+          "fiber": 5.91
         }
       },
       "units": [
@@ -12753,7 +13166,8 @@
           "calories": 78,
           "protein": 0.7,
           "carbs": 9.1,
-          "fat": 2.3
+          "fat": 2.3,
+          "fiber": 0.3
         }
       },
       "units": [
@@ -12771,7 +13185,8 @@
           "calories": 120,
           "protein": 0.48,
           "carbs": 23.99,
-          "fat": 2.38
+          "fat": 2.38,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -12789,7 +13204,8 @@
           "calories": 0,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -12807,7 +13223,8 @@
           "calories": 343,
           "protein": 5.0,
           "carbs": 46.4,
-          "fat": 15.2
+          "fat": 15.2,
+          "fiber": 24.1
         }
       },
       "units": [
@@ -12825,7 +13242,8 @@
           "calories": 250,
           "protein": 8.28,
           "carbs": 27.29,
-          "fat": 11.94
+          "fat": 11.94,
+          "fiber": 2.6
         }
       },
       "units": [
@@ -12843,7 +13261,8 @@
           "calories": 296,
           "protein": 4.6,
           "carbs": 47.2,
-          "fat": 9.7
+          "fat": 9.7,
+          "fiber": 3.0
         }
       },
       "units": [
@@ -12861,7 +13280,8 @@
           "calories": 210,
           "protein": 8.2,
           "carbs": 22.2,
-          "fat": 9.8
+          "fat": 9.8,
+          "fiber": 1.7
         }
       },
       "units": [
@@ -12879,7 +13299,8 @@
           "calories": 230,
           "protein": 11.0,
           "carbs": 38.3,
-          "fat": 3.3
+          "fat": 3.3,
+          "fiber": 26.5
         }
       },
       "units": [
@@ -12897,7 +13318,8 @@
           "calories": 232,
           "protein": 10.4,
           "carbs": 42.4,
-          "fat": 2.1
+          "fat": 2.1,
+          "fiber": 26.2
         }
       },
       "units": [
@@ -12915,7 +13337,8 @@
           "calories": 329,
           "protein": 14.8,
           "carbs": 38.0,
-          "fat": 13.0
+          "fat": 13.0,
+          "fiber": 20.0
         }
       },
       "units": [
@@ -12933,7 +13356,8 @@
           "calories": 35,
           "protein": 3.0,
           "carbs": 2.7,
-          "fat": 1.3
+          "fat": 1.3,
+          "fiber": 5.0
         }
       },
       "units": [
@@ -12951,7 +13375,8 @@
           "calories": 536,
           "protein": 6.5,
           "carbs": 49.5,
-          "fat": 34.9
+          "fat": 34.9,
+          "fiber": 4.0
         }
       },
       "units": [
@@ -12969,7 +13394,8 @@
           "calories": 122,
           "protein": 3.55,
           "carbs": 25.13,
-          "fat": 0.62
+          "fat": 0.62,
+          "fiber": 2.03
         }
       },
       "units": [
@@ -12987,7 +13413,8 @@
           "calories": 172,
           "protein": 12.37,
           "carbs": 17.44,
-          "fat": 5.74
+          "fat": 5.74,
+          "fiber": 0.5
         }
       },
       "units": [
@@ -13005,7 +13432,8 @@
           "calories": 416,
           "protein": 11.0,
           "carbs": 68.92,
-          "fat": 10.3
+          "fat": 10.3,
+          "fiber": 42.8
         }
       },
       "units": [
@@ -13023,7 +13451,8 @@
           "calories": 545,
           "protein": 5.8,
           "carbs": 49.29,
-          "fat": 36.3
+          "fat": 36.3,
+          "fiber": 20.8
         }
       },
       "units": [
@@ -13041,7 +13470,8 @@
           "calories": 133,
           "protein": 5.9,
           "carbs": 5.0,
-          "fat": 10.0
+          "fat": 10.0,
+          "fiber": 1.3
         }
       },
       "units": [
@@ -13059,7 +13489,8 @@
           "calories": 709,
           "protein": 0.94,
           "carbs": 1.78,
-          "fat": 78.9
+          "fat": 78.9,
+          "fiber": 0.16
         }
       },
       "units": [
@@ -13077,7 +13508,8 @@
           "calories": 564,
           "protein": 6.6,
           "carbs": 51.0,
-          "fat": 37.31
+          "fat": 37.31,
+          "fiber": 4.9
         }
       },
       "units": [
@@ -13095,7 +13527,8 @@
           "calories": 303,
           "protein": 7.6,
           "carbs": 48.6,
-          "fat": 8.4
+          "fat": 8.4,
+          "fiber": 26.3
         }
       },
       "units": [
@@ -13113,7 +13546,8 @@
           "calories": 137,
           "protein": 6.3,
           "carbs": 10.3,
-          "fat": 7.9
+          "fat": 7.9,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -13131,7 +13565,8 @@
           "calories": 104,
           "protein": 3.4,
           "carbs": 21.7,
-          "fat": 0.2
+          "fat": 0.2,
+          "fiber": 0.9
         }
       },
       "units": [
@@ -13167,7 +13602,8 @@
           "calories": 550,
           "protein": 7.4,
           "carbs": 44.2,
-          "fat": 38.5
+          "fat": 38.5,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -13185,7 +13621,8 @@
           "calories": 476,
           "protein": 9.139,
           "carbs": 50.9,
-          "fat": 26.2
+          "fat": 26.2,
+          "fiber": 5.5
         }
       },
       "units": [
@@ -13203,7 +13640,8 @@
           "calories": 45,
           "protein": 1.87,
           "carbs": 6.7,
-          "fat": 1.1
+          "fat": 1.1,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -13221,7 +13659,8 @@
           "calories": 304,
           "protein": 12.0,
           "carbs": 31.7,
-          "fat": 14.28
+          "fat": 14.28,
+          "fiber": 34.8
         }
       },
       "units": [
@@ -13239,7 +13678,8 @@
           "calories": 89,
           "protein": 2.73,
           "carbs": 0.14,
-          "fat": 8.7
+          "fat": 8.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13257,7 +13697,8 @@
           "calories": 343,
           "protein": 84.4,
           "carbs": 0.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13275,7 +13716,8 @@
           "calories": 34,
           "protein": 0.6,
           "carbs": 1.6,
-          "fat": 2.8
+          "fat": 2.8,
+          "fiber": 0.2
         }
       },
       "units": [
@@ -13293,7 +13735,8 @@
           "calories": 230,
           "protein": 19.2,
           "carbs": 4.4,
-          "fat": 15.13
+          "fat": 15.13,
+          "fiber": 0.31
         }
       },
       "units": [
@@ -13311,7 +13754,8 @@
           "calories": 157,
           "protein": 6.06,
           "carbs": 13.42,
-          "fat": 8.82
+          "fat": 8.82,
+          "fiber": 7.8
         }
       },
       "units": [
@@ -13329,7 +13773,8 @@
           "calories": 110,
           "protein": 2.7,
           "carbs": 9.76,
-          "fat": 6.68
+          "fat": 6.68,
+          "fiber": 2.27
         }
       },
       "units": [
@@ -13347,7 +13792,8 @@
           "calories": 291,
           "protein": 19.9,
           "carbs": 42.2,
-          "fat": 4.4
+          "fat": 4.4,
+          "fiber": 37.6
         }
       },
       "units": [
@@ -13365,7 +13811,8 @@
           "calories": 247,
           "protein": 4.76,
           "carbs": 29.74,
-          "fat": 12.03
+          "fat": 12.03,
+          "fiber": 5.37
         }
       },
       "units": [
@@ -13383,7 +13830,8 @@
           "calories": 298,
           "protein": 21.91,
           "carbs": 12.01,
-          "fat": 18.11
+          "fat": 18.11,
+          "fiber": 0.13
         }
       },
       "units": [
@@ -13401,7 +13849,8 @@
           "calories": 437,
           "protein": 15.0,
           "carbs": 60.0,
-          "fat": 15.0
+          "fat": 15.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13419,25 +13868,8 @@
           "calories": 249,
           "protein": 15.7,
           "carbs": 5.0,
-          "fat": 18.7
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Rape, plancha",
-      "states": {
-        "Natural": {
-          "calories": 87,
-          "protein": 17.0,
-          "carbs": 0.0,
-          "fat": 2.0
+          "fat": 18.7,
+          "fiber": 0.2
         }
       },
       "units": [
@@ -13455,7 +13887,8 @@
           "calories": 97,
           "protein": 16.1,
           "carbs": 0.0,
-          "fat": 3.6
+          "fat": 3.6,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13473,7 +13906,8 @@
           "calories": 181,
           "protein": 18.4,
           "carbs": 0.0,
-          "fat": 12.0
+          "fat": 12.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13491,7 +13925,8 @@
           "calories": 180,
           "protein": 25.4,
           "carbs": 0.0,
-          "fat": 8.7
+          "fat": 8.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13509,7 +13944,8 @@
           "calories": 90,
           "protein": 14.1,
           "carbs": 0.0,
-          "fat": 3.7
+          "fat": 3.7,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13527,7 +13963,8 @@
           "calories": 140,
           "protein": 18.1,
           "carbs": 0.0,
-          "fat": 7.5
+          "fat": 7.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13545,7 +13982,8 @@
           "calories": 255,
           "protein": 16.67,
           "carbs": 0.0,
-          "fat": 21.2
+          "fat": 21.2,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13563,7 +14001,8 @@
           "calories": 237,
           "protein": 23.93,
           "carbs": 0.0,
-          "fat": 15.75
+          "fat": 15.75,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13581,7 +14020,8 @@
           "calories": 131,
           "protein": 15.0,
           "carbs": 0.8,
-          "fat": 7.5
+          "fat": 7.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13599,7 +14039,8 @@
           "calories": 100,
           "protein": 15.0,
           "carbs": 0.0,
-          "fat": 4.4
+          "fat": 4.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13617,7 +14058,8 @@
           "calories": 90,
           "protein": 15.7,
           "carbs": 0.0,
-          "fat": 3.0
+          "fat": 3.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13635,7 +14077,8 @@
           "calories": 85,
           "protein": 19.0,
           "carbs": 0.0,
-          "fat": 0.9
+          "fat": 0.9,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13653,7 +14096,8 @@
           "calories": 78,
           "protein": 15.4,
           "carbs": 1.5,
-          "fat": 1.0
+          "fat": 1.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13671,7 +14115,8 @@
           "calories": 48,
           "protein": 10.7,
           "carbs": 0.0,
-          "fat": 1.61
+          "fat": 1.61,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13689,7 +14134,8 @@
           "calories": 80,
           "protein": 17.43,
           "carbs": 1.5,
-          "fat": 0.4
+          "fat": 0.4,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13707,7 +14153,8 @@
           "calories": 406,
           "protein": 0.0,
           "carbs": 100.0,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13725,7 +14172,8 @@
           "calories": 314,
           "protein": 0.5,
           "carbs": 76.8,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13743,7 +14191,8 @@
           "calories": 328,
           "protein": 8.29,
           "carbs": 66.3,
-          "fat": 2.82
+          "fat": 2.82,
+          "fiber": 9.42
         }
       },
       "units": [
@@ -13761,7 +14210,8 @@
           "calories": 475,
           "protein": 4.8,
           "carbs": 66.0,
-          "fat": 21.2
+          "fat": 21.2,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -13779,7 +14229,8 @@
           "calories": 388,
           "protein": 5.88,
           "carbs": 81.02,
-          "fat": 4.0
+          "fat": 4.0,
+          "fiber": 3.5
         }
       },
       "units": [
@@ -13797,7 +14248,8 @@
           "calories": 3,
           "protein": 0.0,
           "carbs": 0.0,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -13815,7 +14267,8 @@
           "calories": 545,
           "protein": 8.0,
           "carbs": 58.8,
-          "fat": 30.9
+          "fat": 30.9,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -13833,7 +14286,8 @@
           "calories": 536,
           "protein": 9.19,
           "carbs": 54.1,
-          "fat": 31.5
+          "fat": 31.5,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -13851,7 +14305,8 @@
           "calories": 266,
           "protein": 4.63,
           "carbs": 69.95,
-          "fat": 0.02
+          "fat": 0.02,
+          "fiber": 1.0
         }
       },
       "units": [
@@ -13869,7 +14324,8 @@
           "calories": 221,
           "protein": 0.7,
           "carbs": 53.6,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 2.8
         }
       },
       "units": [
@@ -13887,7 +14343,8 @@
           "calories": 252,
           "protein": 0.45,
           "carbs": 60.9,
-          "fat": 0.3
+          "fat": 0.3,
+          "fiber": 1.2
         }
       },
       "units": [
@@ -13905,7 +14362,8 @@
           "calories": 249,
           "protein": 0.31,
           "carbs": 59.6,
-          "fat": 0.63
+          "fat": 0.63,
+          "fiber": 2.6
         }
       },
       "units": [
@@ -13923,7 +14381,8 @@
           "calories": 221,
           "protein": 0.7,
           "carbs": 53.6,
-          "fat": 0.0
+          "fat": 0.0,
+          "fiber": 2.3
         }
       },
       "units": [
@@ -13941,7 +14400,8 @@
           "calories": 400,
           "protein": 5.2,
           "carbs": 49.2,
-          "fat": 20.2
+          "fat": 20.2,
+          "fiber": 1.2
         }
       },
       "units": [
@@ -13959,7 +14419,8 @@
           "calories": 323,
           "protein": 3.9,
           "carbs": 71.5,
-          "fat": 1.9
+          "fat": 1.9,
+          "fiber": 2.0
         }
       },
       "units": [
@@ -13973,29 +14434,19 @@
     {
       "name": "Arroz",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 386,
           "protein": 7.0,
           "carbs": 86.0,
-          "fat": 0.9
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Arroz, hervido",
-      "states": {
-        "Natural": {
+          "fat": 0.9,
+          "fiber": 0.2
+        },
+        "Hervido": {
           "calories": 392,
           "protein": 7.54,
           "carbs": 85.28,
-          "fat": 1.66
+          "fat": 1.66,
+          "fiber": 1.4
         }
       },
       "units": [
@@ -14013,7 +14464,8 @@
           "calories": 395,
           "protein": 9.0,
           "carbs": 73.0,
-          "fat": 7.0
+          "fat": 7.0,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -14031,7 +14483,8 @@
           "calories": 394,
           "protein": 8.0,
           "carbs": 78.0,
-          "fat": 5.0
+          "fat": 5.0,
+          "fiber": 1.5
         }
       },
       "units": [
@@ -14049,7 +14502,8 @@
           "calories": 381,
           "protein": 6.5,
           "carbs": 39.6,
-          "fat": 21.9
+          "fat": 21.9,
+          "fiber": 0.8
         }
       },
       "units": [
@@ -14067,7 +14521,8 @@
           "calories": 446,
           "protein": 7.0,
           "carbs": 52.8,
-          "fat": 23.0
+          "fat": 23.0,
+          "fiber": 2.3
         }
       },
       "units": [
@@ -14085,7 +14540,8 @@
           "calories": 384,
           "protein": 8.0,
           "carbs": 81.0,
-          "fat": 2.5
+          "fat": 2.5,
+          "fiber": 4.5
         }
       },
       "units": [
@@ -14103,7 +14559,8 @@
           "calories": 391,
           "protein": 5.7,
           "carbs": 89.7,
-          "fat": 0.42
+          "fat": 0.42,
+          "fiber": 2.3
         }
       },
       "units": [
@@ -14121,7 +14578,8 @@
           "calories": 358,
           "protein": 4.6,
           "carbs": 40.0,
-          "fat": 20.0
+          "fat": 20.0,
+          "fiber": 1.2
         }
       },
       "units": [
@@ -14139,7 +14597,8 @@
           "calories": 406,
           "protein": 7.5,
           "carbs": 55.0,
-          "fat": 17.2
+          "fat": 17.2,
+          "fiber": 2.2
         }
       },
       "units": [
@@ -14157,7 +14616,8 @@
           "calories": 394,
           "protein": 6.1,
           "carbs": 42.0,
-          "fat": 22.4
+          "fat": 22.4,
+          "fiber": 3.0
         }
       },
       "units": [
@@ -14175,7 +14635,8 @@
           "calories": 456,
           "protein": 5.7,
           "carbs": 38.4,
-          "fat": 31.3
+          "fat": 31.3,
+          "fiber": 1.7
         }
       },
       "units": [
@@ -14193,7 +14654,8 @@
           "calories": 408,
           "protein": 9.4,
           "carbs": 69.2,
-          "fat": 10.0
+          "fat": 10.0,
+          "fiber": 3.2
         }
       },
       "units": [
@@ -14211,7 +14673,8 @@
           "calories": 481,
           "protein": 6.76,
           "carbs": 64.31,
-          "fat": 21.77
+          "fat": 21.77,
+          "fiber": 3.21
         }
       },
       "units": [
@@ -14229,7 +14692,8 @@
           "calories": 402,
           "protein": 10.0,
           "carbs": 42.9,
-          "fat": 21.2
+          "fat": 21.2,
+          "fiber": 12.5
         }
       },
       "units": [
@@ -14247,7 +14711,8 @@
           "calories": 477,
           "protein": 7.076,
           "carbs": 69.0,
-          "fat": 19.0
+          "fat": 19.0,
+          "fiber": 3.1
         }
       },
       "units": [
@@ -14265,7 +14730,8 @@
           "calories": 397,
           "protein": 10.8,
           "carbs": 81.57,
-          "fat": 2.48
+          "fat": 2.48,
+          "fiber": 1.87
         }
       },
       "units": [
@@ -14283,7 +14749,8 @@
           "calories": 385,
           "protein": 6.1,
           "carbs": 39.9,
-          "fat": 22.4
+          "fat": 22.4,
+          "fiber": 1.0
         }
       },
       "units": [
@@ -14301,7 +14768,9 @@
           "calories": 243,
           "protein": 15.22,
           "carbs": 0.0,
-          "fat": 20.5
+          "fat": 20.5,
+          "fiber": 0.0,
+          "sugars": 0.0
         }
       },
       "units": [
@@ -14313,13 +14782,20 @@
       ]
     },
     {
-      "name": "Cabrito lechal, costillar, crudo",
+      "name": "Cabrito lechal, costillar",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 224,
           "protein": 17.11,
           "carbs": 0.0,
           "fat": 17.49
+        },
+        "Asado": {
+          "calories": 264,
+          "protein": 22.46,
+          "carbs": 0.0,
+          "fat": 19.5,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -14367,13 +14843,20 @@
       ]
     },
     {
-      "name": "Cordero lechal, costillar, crudo",
+      "name": "Cordero lechal, costillar",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 191,
           "protein": 18.46,
           "carbs": 0.0,
           "fat": 13.14
+        },
+        "Asado": {
+          "calories": 234,
+          "protein": 21.63,
+          "carbs": 0.0,
+          "fat": 16.49,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -14421,13 +14904,20 @@
       ]
     },
     {
-      "name": "Cordero ligero, costillar, crudo",
+      "name": "Cordero ligero, costillar",
       "states": {
-        "Natural": {
+        "Crudo": {
           "calories": 233,
           "protein": 17.26,
           "carbs": 0.0,
           "fat": 18.46
+        },
+        "Asado": {
+          "calories": 273,
+          "protein": 21.59,
+          "carbs": 0.0,
+          "fat": 20.93,
+          "fiber": 0.0
         }
       },
       "units": [
@@ -14464,60 +14954,6 @@
           "protein": 18.98,
           "carbs": 0.0,
           "fat": 12.05
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Cabrito lechal, costillar, asado",
-      "states": {
-        "Natural": {
-          "calories": 264,
-          "protein": 22.46,
-          "carbs": 0.0,
-          "fat": 19.5
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Cordero lechal, costillar, asado",
-      "states": {
-        "Natural": {
-          "calories": 234,
-          "protein": 21.63,
-          "carbs": 0.0,
-          "fat": 16.49
-        }
-      },
-      "units": [
-        {
-          "label": "g",
-          "gramsPerUnit": 1,
-          "defaultAmount": 100
-        }
-      ]
-    },
-    {
-      "name": "Cordero ligero, costillar, asado",
-      "states": {
-        "Natural": {
-          "calories": 273,
-          "protein": 21.59,
-          "carbs": 0.0,
-          "fat": 20.93
         }
       },
       "units": [

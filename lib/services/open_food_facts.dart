@@ -20,7 +20,7 @@ class OffException implements Exception {
 class OpenFoodFacts {
   static const String _host = 'world.openfoodfacts.org';
   static const String _fields =
-      'code,product_name,product_name_es,brands,nutriments';
+      'code,product_name,product_name_es,product_name_uk,brands,nutriments';
 
   // La API pide identificar la app: NombreApp/Versión (correo de contacto).
   // Pon aquí tu correo. En el navegador no se puede cambiar esta cabecera,
@@ -163,9 +163,13 @@ class OpenFoodFacts {
     final nutriments = p['nutriments'];
     if (nutriments is! Map<String, dynamic>) return null;
 
-    final spanish = (p['product_name_es'] as String?)?.trim() ?? '';
-    final generic = (p['product_name'] as String?)?.trim() ?? '';
-    final name = spanish.isNotEmpty ? spanish : generic;
+    // El nombre: en español si lo hay; si no, el general; si no, en ucraniano.
+    String nameIn(String field) => (p[field] as String?)?.trim() ?? '';
+    final name = [
+      nameIn('product_name_es'),
+      nameIn('product_name'),
+      nameIn('product_name_uk'),
+    ].firstWhere((n) => n.isNotEmpty, orElse: () => '');
     if (name.isEmpty) return null;
 
     // Calorías: si faltan en kcal, las sacamos de los kJ (1 kcal = 4,184 kJ).
@@ -179,8 +183,12 @@ class OpenFoodFacts {
     final protein = _number(nutriments['proteins_100g']) ?? 0.0;
     final carbs = _number(nutriments['carbohydrates_100g']) ?? 0.0;
     final fat = _number(nutriments['fat_100g']) ?? 0.0;
+    final fiber = _number(nutriments['fiber_100g']) ?? 0.0;
+    // Los azúcares, solo si vienen y tienen sentido (si no, "sin datos").
+    var sugars = _number(nutriments['sugars_100g']);
+    if (sugars != null && (sugars < 0 || sugars > carbs + 0.5)) sugars = null;
     // 100 g no pueden llevar más de ~100 g de macros: dato erróneo.
-    if (protein + carbs + fat > 110) return null;
+    if (fiber < 0 || protein + carbs + fat + fiber > 110) return null;
 
     final brand = (p['brands'] as String?)?.split(',').first.trim();
 
@@ -189,7 +197,14 @@ class OpenFoodFacts {
       brand: (brand == null || brand.isEmpty) ? null : brand,
       barcode: p['code']?.toString(),
       states: {
-        'Natural': Nutrition(kcal.round(), protein, carbs, fat),
+        'Natural': Nutrition(
+          kcal.round(),
+          protein,
+          carbs,
+          fat,
+          fiber,
+          sugars?.clamp(0, carbs).toDouble(),
+        ),
       },
     );
   }

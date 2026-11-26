@@ -24,6 +24,8 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
   late final TextEditingController protein;
   late final TextEditingController carbs;
   late final TextEditingController fat;
+  late final TextEditingController fiber;
+  late final TextEditingController sugars;
   late final TextEditingController homeAmount;
 
   late String baseUnit; // 'g' o 'ml'
@@ -45,6 +47,9 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
     protein = TextEditingController(text: n == null ? '' : formatAmount(n.protein));
     carbs = TextEditingController(text: n == null ? '' : formatAmount(n.carbs));
     fat = TextEditingController(text: n == null ? '' : formatAmount(n.fat));
+    fiber = TextEditingController(text: n == null ? '' : formatAmount(n.fiber));
+    final s = n?.sugars;
+    sugars = TextEditingController(text: s == null ? '' : formatAmount(s));
 
     baseUnit = f?.units.first.label == 'ml' ? 'ml' : 'g';
     homeUnit = extra?.label ?? '';
@@ -67,6 +72,8 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
     protein.dispose();
     carbs.dispose();
     fat.dispose();
+    fiber.dispose();
+    sugars.dispose();
     homeAmount.dispose();
     super.dispose();
   }
@@ -79,18 +86,31 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
   double? _macro(TextEditingController c) =>
       c.text.trim().isEmpty ? 0.0 : _decimal(c);
 
+  // Los azúcares, a diferencia de los macros, vacíos = "no lo sé" (null).
+  bool get _sugarsEmpty => sugars.text.trim().isEmpty;
+  double? get _sugars => _sugarsEmpty ? null : _decimal(sugars);
+  bool get _sugarsInvalid => !_sugarsEmpty && _sugars == null;
+
   // Problemas con los valores (no con campos vacíos).
   String? get _error {
+    final s = _sugars;
+    final carbsValue = _macro(carbs);
+    if (s != null && carbsValue != null && s > carbsValue) {
+      return 'Los azúcares forman parte de los hidratos: no pueden ser más '
+          'que ellos.';
+    }
     final kcal = _decimal(calories);
     final p = _macro(protein);
     final c = _macro(carbs);
     final f = _macro(fat);
+    final fib = _macro(fiber);
 
     if (kcal != null && kcal > 900) {
       return 'Ningún alimento tiene más de 900 kcal por cada 100 $baseUnit.';
     }
-    if (p != null && c != null && f != null && p + c + f > 100) {
-      return 'Proteínas, hidratos y grasas no pueden sumar más de 100 g '
+    if (p != null && c != null && f != null && fib != null &&
+        p + c + f + fib > 100) {
+      return 'Proteínas, hidratos, grasas y fibra no pueden sumar más de 100 g '
           'por cada 100 $baseUnit.';
     }
     return null;
@@ -102,6 +122,8 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
       _macro(protein) != null &&
       _macro(carbs) != null &&
       _macro(fat) != null &&
+      _macro(fiber) != null &&
+      !_sugarsInvalid &&
       _error == null &&
       (homeUnit.isEmpty || (_decimal(homeAmount) ?? 0) > 0);
 
@@ -124,6 +146,8 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
           _macro(protein)!,
           _macro(carbs)!,
           _macro(fat)!,
+          _macro(fiber)!,
+          _sugars,
         ),
       },
       units: [
@@ -178,9 +202,11 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
     String label,
     TextEditingController controller, {
     String? suffix,
+    String? helperText,
+    EdgeInsets padding = const EdgeInsets.only(bottom: 16),
   }) {
     return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
+      padding: padding,
       child: TextField(
         controller: controller,
         keyboardType: const TextInputType.numberWithOptions(decimal: true),
@@ -188,6 +214,8 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
         decoration: InputDecoration(
           labelText: label,
           suffixText: suffix,
+          helperText: helperText,
+          helperMaxLines: 2,
           border: const OutlineInputBorder(),
         ),
         onChanged: (_) => setState(() {}),
@@ -234,7 +262,16 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
           _numberField('Calorías', calories, suffix: 'kcal'),
           _numberField('Proteínas', protein, suffix: 'g'),
           _numberField('Hidratos', carbs, suffix: 'g'),
+          _numberField(
+            'de los cuales azúcares (opcional)',
+            sugars,
+            suffix: 'g',
+            helperText: 'Déjalo vacío si la etiqueta no lo dice: '
+                'vacío no es lo mismo que 0.',
+            padding: const EdgeInsets.only(left: 24, bottom: 16),
+          ),
           _numberField('Grasas', fat, suffix: 'g'),
+          _numberField('Fibra (opcional)', fiber, suffix: 'g'),
           if (error != null)
             Padding(
               padding: const EdgeInsets.only(bottom: 16),
