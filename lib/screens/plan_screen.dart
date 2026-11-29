@@ -11,7 +11,11 @@ import '../stores/plan_store.dart';
 import '../utils.dart';
 import '../widgets/quantity_sheet.dart';
 import '../widgets/week_selector.dart';
+import '../stores/ideas_store.dart';
+import '../widgets/icon_tile.dart';
+import '../widgets/ideas_sheet.dart';
 import 'food_picker_screen.dart';
+import 'ideas_screen.dart';
 
 // La pestaña "Plan": qué quieres comer cada día de la semana.
 class PlanScreen extends StatefulWidget {
@@ -34,7 +38,63 @@ class _PlanScreenState extends State<PlanScreen> {
       ..showSnackBar(SnackBar(content: Text(text), action: action));
   }
 
+  void _openIdeas() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (context) => const IdeasScreen()),
+    );
+  }
+
+  // Añadir a una comida: si tienes ideas para ella, primero te las recomienda.
   Future<void> _add(DateTime day, Meal meal) async {
+    if (ideasStore.ideasFor(meal.id).isEmpty) return _addFromPicker(day, meal);
+
+    final planned =
+        planStore.entriesFor(day, meal.id).fold(0, (sum, e) => sum + e.calories);
+    final result = await showModalBottomSheet<IdeaPick>(
+      context: context,
+      isScrollControlled: true,
+      showDragHandle: true,
+      builder: (context) => IdeasSheet(
+        meal: meal,
+        remaining: meal.goalCalories - planned,
+        timesThisWeek: _timesThisWeek(),
+      ),
+    );
+    if (result == null || !mounted) return;
+
+    switch (result) {
+      case IdeaChosen(:final idea):
+        planStore.add(
+          DiaryEntry(
+            food: idea.food,
+            state: idea.state,
+            unit: idea.unit,
+            amount: idea.amount,
+            mealId: meal.id,
+            date: day,
+          ),
+        );
+      case SearchOther():
+        await _addFromPicker(day, meal);
+      case ManageIdeas():
+        _openIdeas();
+    }
+  }
+
+  // Cuántas veces está cada alimento en el plan de esta semana (por su clave),
+  // para recomendar antes lo que todavía no has puesto.
+  Map<String, int> _timesThisWeek() {
+    final times = <String, int>{};
+    for (var i = 0; i < 7; i++) {
+      for (final e in planStore.entriesOn(addDays(monday, i))) {
+        times[e.food.key] = (times[e.food.key] ?? 0) + 1;
+      }
+    }
+    return times;
+  }
+
+  Future<void> _addFromPicker(DateTime day, Meal meal) async {
     final food = await Navigator.push<Food>(
       context,
       MaterialPageRoute(
@@ -187,8 +247,8 @@ class _PlanScreenState extends State<PlanScreen> {
           padding: const EdgeInsets.fromLTRB(16, 8, 4, 0),
           child: Row(
             children: [
-              Icon(meal.icon, size: 20),
-              const SizedBox(width: 8),
+              IconTile(icon: meal.icon, color: meal.color, size: 30),
+              const SizedBox(width: 10),
               Expanded(
                 child: Text(
                   entries.isEmpty
@@ -297,9 +357,20 @@ class _PlanScreenState extends State<PlanScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(leading: menuButton(context), title: const Text('Plan semanal')),
+      appBar: AppBar(
+        leading: menuButton(context),
+        title: const Text('Plan semanal'),
+        actions: [
+          IconButton(
+            tooltip: 'Mis ideas de comidas',
+            icon: const Icon(Icons.lightbulb_outline),
+            onPressed: _openIdeas,
+          ),
+        ],
+      ),
       body: ListenableBuilder(
-        listenable: Listenable.merge([planStore, mealsStore, goalsStore]),
+        listenable:
+            Listenable.merge([planStore, mealsStore, goalsStore, ideasStore]),
         builder: (context, _) {
           final meals = mealsStore.meals;
           final goal = goalsStore.goals.calories;
@@ -313,6 +384,21 @@ class _PlanScreenState extends State<PlanScreen> {
                 onChanged: (value) => setState(() => monday = value),
               ),
               const SizedBox(height: 8),
+              // Mientras no tengas ideas, un aviso para que sepas que existen.
+              if (ideasStore.ideas.isEmpty)
+                Card(
+                  child: ListTile(
+                    leading: const Icon(Icons.lightbulb_outline),
+                    title: const Text('¿No sabes qué comer?'),
+                    subtitle: const Text(
+                      'Crea tu lista de ideas y te recomendaré qué poner en '
+                      'cada comida.',
+                    ),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: _openIdeas,
+                  ),
+                ),
+              if (ideasStore.ideas.isEmpty) const SizedBox(height: 8),
               for (var i = 0; i < 7; i++) ...[
                 _dayCard(i, meals, goal, today),
                 const SizedBox(height: 8),

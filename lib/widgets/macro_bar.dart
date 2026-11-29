@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 
 import '../models/food.dart';
+import '../theme.dart';
 
-// Colores de cada macro, compartidos por toda la app.
-const Color proteinColor = Color(0xFFE5574F);
-const Color carbsColor = Color(0xFFF2A93B);
-const Color fatColor = Color(0xFF4F8FE5);
-const Color fiberColor = Color(0xFF5AAE61);
+// Colores de cada macro, compartidos por toda la app (definidos en theme.dart).
+const Color proteinColor = AppColors.protein;
+const Color carbsColor = AppColors.carbs;
+const Color fatColor = AppColors.fat;
+const Color fiberColor = AppColors.fiber;
 
 // La línea que va debajo de la barra de hidratos:
 // "De los cuales azúcares 32 g · complejos 80 g (sin datos en 2 alimentos)".

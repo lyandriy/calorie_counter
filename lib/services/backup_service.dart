@@ -8,6 +8,7 @@ import '../models/diary_entry.dart';
 import '../models/food.dart';
 import '../models/goals.dart';
 import '../models/meal.dart';
+import '../models/meal_idea.dart';
 import '../models/pantry_item.dart';
 import '../models/recipe.dart';
 import '../models/supplement.dart';
@@ -16,7 +17,9 @@ import '../models/water_entry.dart';
 import '../stores/body_store.dart';
 import '../stores/diary.dart';
 import '../stores/foods_store.dart';
+import '../stores/favorites_store.dart';
 import '../stores/goals_store.dart';
+import '../stores/ideas_store.dart';
 import '../stores/meals_store.dart';
 import '../stores/pantry_store.dart';
 import '../stores/plan_store.dart';
@@ -67,6 +70,8 @@ class BackupService {
     'pantry': '[]',
     'meal_plan': '[]',
     'supplements': '{"list": [], "taken": {}}',
+    'meal_ideas': '[]',
+    'favorite_foods': '[]',
   };
 
   // Crea la copia: el nombre del archivo y su contenido.
@@ -165,6 +170,12 @@ class BackupService {
       final plan = _list(data['meal_plan'])
           .map((e) => DiaryEntry.fromJson(e as Map<String, dynamic>))
           .toList();
+      final favorites = _list(data['favorite_foods'])
+          .map((f) => Food.fromJson(f as Map<String, dynamic>))
+          .toList();
+      final ideas = _list(data['meal_ideas'])
+          .map((i) => MealIdea.fromJson(i as Map<String, dynamic>))
+          .toList();
       final supplementsData = data['supplements'] as Map<String, dynamic>;
       final supplements = _list(supplementsData['list'])
           .map((s) => Supplement.fromJson(s as Map<String, dynamic>))
@@ -183,6 +194,8 @@ class BackupService {
         'Recetas': recipes.length,
         'Productos en la despensa': pantry.length,
         'Alimentos en el plan semanal': plan.length,
+        'Ideas de comidas': ideas.length,
+        'Favoritos': favorites.length,
         'Suplementos': supplements.length,
         'Días con suplementos marcados': supplementDays.length,
         'Registros del cuerpo': body.length,
@@ -219,5 +232,7 @@ class BackupService {
     await pantryStore.load();
     await planStore.load();
     await supplementsStore.load();
+    await ideasStore.load();
+    await favoritesStore.load();
   }
 }

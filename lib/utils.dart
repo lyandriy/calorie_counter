@@ -5,6 +5,17 @@ DateTime dateOnly(DateTime d) => DateTime(d.year, d.month, d.day);
 DateTime addDays(DateTime d, int days) =>
     DateTime(d.year, d.month, d.day + days);
 
+// 1450 -> "1.450", -2300 -> "-2.300": con punto de miles, como en España.
+String formatThousands(int value) {
+  final digits = value.abs().toString();
+  final buffer = StringBuffer(value < 0 ? '-' : '');
+  for (var i = 0; i < digits.length; i++) {
+    if (i > 0 && (digits.length - i) % 3 == 0) buffer.write('.');
+    buffer.write(digits[i]);
+  }
+  return buffer.toString();
+}
+
 // Muestra 150 en vez de 150.0, pero deja 1.5 como 1.5.
 String formatAmount(double value) => value == value.roundToDouble()
     ? value.round().toString()
@@ -34,6 +45,28 @@ bool isValidBarcode(String code) {
     sum += digits[i] * (fromRight.isEven ? 3 : 1);
   }
   return (10 - sum % 10) % 10 == check;
+}
+
+// Un UPC-E (8 cifras, la versión corta de los códigos americanos) convertido
+// a su UPC-A de 12 cifras. null si no es un UPC-E con el formato correcto.
+String? upcEToUpcA(String code) {
+  if (!RegExp(r'^[01]\d{7}$').hasMatch(code)) return null;
+  final ns = code[0];
+  final d = code.substring(1, 7); // las 6 cifras centrales
+  final check = code[7];
+  final last = int.parse(d[5]);
+
+  final String body;
+  if (last <= 2) {
+    body = '${d[0]}${d[1]}${d[5]}0000${d[2]}${d[3]}${d[4]}';
+  } else if (last == 3) {
+    body = '${d[0]}${d[1]}${d[2]}00000${d[3]}${d[4]}';
+  } else if (last == 4) {
+    body = '${d[0]}${d[1]}${d[2]}${d[3]}00000${d[4]}';
+  } else {
+    body = '${d[0]}${d[1]}${d[2]}${d[3]}${d[4]}0000${d[5]}';
+  }
+  return '$ns$body$check';
 }
 
 const Map<String, String> _accents = {

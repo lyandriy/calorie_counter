@@ -11,8 +11,12 @@ import '../utils.dart';
 import '../widgets/barcode_dialog.dart';
 import '../widgets/quantity_sheet.dart';
 import '../models/recipe.dart';
+import '../stores/favorites_store.dart';
 import '../stores/recipes_store.dart';
+import '../widgets/favorite_button.dart';
+import 'favorites_screen.dart';
 import 'food_edit_screen.dart';
+import 'scanner_screen.dart';
 import 'recipe_edit_screen.dart';
 
 class AddFoodScreen extends StatefulWidget {
@@ -62,10 +66,17 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
 
   // Buscar por código de barras: primero en tu lista, luego en internet.
   Future<void> _searchByBarcode() async {
-    final code = await showDialog<String>(
-      context: context,
-      builder: (context) => const BarcodeDialog(),
-    );
+    // Con cámara, el escáner (que también deja escribir el número);
+    // sin ella (Windows, Linux), directamente el número.
+    final code = canScanBarcodes
+        ? await Navigator.push<String>(
+            context,
+            MaterialPageRoute(builder: (context) => const ScannerScreen()),
+          )
+        : await showDialog<String>(
+            context: context,
+            builder: (context) => const BarcodeDialog(),
+          );
     if (code == null || !mounted) return;
 
     // 1) ¿Ya lo tienes guardado? Entonces no gastamos ninguna petición.
@@ -107,6 +118,15 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
     if (created != null && mounted) await _pick(created);
   }
 
+  // Elegir uno de tus favoritos y pasar a la cantidad.
+  Future<void> _openFavorites() async {
+    final food = await Navigator.push<Food>(
+      context,
+      MaterialPageRoute(builder: (context) => const FavoritesScreen()),
+    );
+    if (food != null && mounted) await _pick(food);
+  }
+
   // Crear una receta y, al guardarla, añadirla directamente a esta comida.
   Future<void> _createRecipe() async {
     final created = await Navigator.push<Recipe>(
@@ -122,12 +142,15 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
   Future<void> _pick(Food picked) async {
     // Si ya tienes una versión guardada (por ejemplo, corregida por ti), manda esa.
     final food = foodsStore.byKey(picked.key) ?? picked;
+    // Si buscaste un estado ("lenteja cocida"), sale ya elegido.
+    final searchedState = food.stateFor(normalizeText(query.trim()));
 
     final selection = await showModalBottomSheet<Selection>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
-      builder: (context) => QuantitySheet(food: food),
+      builder: (context) =>
+          QuantitySheet(food: food, preferredState: searchedState),
     );
 
     if (selection != null && mounted) {
@@ -180,9 +203,16 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
     final isSaved = foodsStore.foods.any((f) => f.key == food.key);
 
     return ListTile(
+      // En los resultados de internet, el marcador indica que ya lo tienes guardado.
+      leading: showSaved && isSaved
+          ? const Tooltip(
+              message: 'Guardado en Mis alimentos',
+              child: Icon(Icons.bookmark),
+            )
+          : null,
       title: Text(food.name),
       subtitle: Text(food.summary),
-      trailing: Icon(showSaved && isSaved ? Icons.bookmark : Icons.chevron_right),
+      trailing: FavoriteButton(food: food),
       onTap: () => _pick(food),
     );
   }
@@ -222,9 +252,7 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
 
     // Lo escrito, sin mayúsculas ni acentos, para comparar.
     final q = normalizeText(query.trim());
-    bool matches(Food f) =>
-        normalizeText(f.name).contains(q) ||
-        normalizeText(f.brand ?? '').contains(q);
+    bool matches(Food f) => f.matchesSearch(q);
 
     return Scaffold(
       appBar: AppBar(title: Text('Añadir a ${widget.meal.name}')),
@@ -241,7 +269,8 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
           ),
           Expanded(
             child: ListenableBuilder(
-              listenable: Listenable.merge([foodsStore, recipesStore]),
+              listenable:
+                  Listenable.merge([foodsStore, recipesStore, favoritesStore]),
               builder: (context, _) {
                 final mine = foodsStore.foods.where(matches).toList();
                 // La lista básica solo se muestra al escribir, y recortada.
@@ -252,13 +281,37 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
                 final basicMatches =
                     q.isEmpty ? <Food>[] : basicFoods.foods.where(matches).toList();
                 final basic = basicMatches.take(_maxBasic).toList();
+                final favoritesCount = availableFavoritesCount(showRecipes: true);
 
                 return ListView(
                   children: [
                     ListTile(
-                      leading: const Icon(Icons.pin_outlined),
-                      title: const Text('Buscar por código de barras'),
-                      subtitle: const Text('Escribe los números del envase'),
+                      leading: const Icon(Icons.star_outline),
+                      title: const Text('Mis favoritos'),
+                      subtitle: Text(
+                        favoritesCount == 0
+                            ? 'Marca alimentos con ☆ para tenerlos a mano'
+                            : '$favoritesCount '
+                                '${favoritesCount == 1 ? 'alimento' : 'alimentos'}',
+                      ),
+                      onTap: _openFavorites,
+                    ),
+                    ListTile(
+                      leading: Icon(
+                        canScanBarcodes
+                            ? Icons.qr_code_scanner
+                            : Icons.pin_outlined,
+                      ),
+                      title: Text(
+                        canScanBarcodes
+                            ? 'Escanear código de barras'
+                            : 'Buscar por código de barras',
+                      ),
+                      subtitle: Text(
+                        canScanBarcodes
+                            ? 'Con la cámara, o escribiendo los números'
+                            : 'Escribe los números del envase',
+                      ),
                       enabled: !searching,
                       onTap: _searchByBarcode,
                     ),

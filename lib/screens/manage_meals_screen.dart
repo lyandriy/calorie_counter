@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../stores/goals_store.dart';
 import '../stores/meals_store.dart';
+import '../widgets/icon_tile.dart';
 import 'meal_edit_screen.dart';
 
 // Lista de comidas con botón para crear una nueva.
@@ -10,8 +11,6 @@ class ManageMealsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).colorScheme;
-
     return Scaffold(
       appBar: AppBar(title: const Text('Mis comidas')),
       floatingActionButton: FloatingActionButton.extended(
@@ -43,10 +42,7 @@ class ManageMealsScreen extends StatelessWidget {
               const SizedBox(height: 8),
               for (final meal in meals)
                 ListTile(
-                  leading: CircleAvatar(
-                    backgroundColor: colors.primaryContainer,
-                    child: Icon(meal.icon, color: colors.onPrimaryContainer),
-                  ),
+                  leading: IconTile(icon: meal.icon, color: meal.color, size: 40),
                   title: Text(meal.name),
                   subtitle: Text(
                     '${meal.goalCalories} kcal · P ${meal.goalProtein} g · '

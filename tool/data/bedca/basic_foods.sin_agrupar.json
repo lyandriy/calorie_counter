@@ -1,6 +1,6 @@
 {
   "source": "AESAN/BEDCA",
-  "attribution": "AESAN/BEDCA Base de Datos Española de Composición de Alimentos v1.0 (2010). Valores por 100 g de porción comestible, tal como los publica la fuente; cuando vienen en kJ, la app los convierte a kcal (1 kcal = 4,184 kJ) y redondea las calorías al entero más cercano. Uso personal y no comercial, según las condiciones de uso de AESAN/BEDCA. Ni la AESAN ni BEDCA se responsabilizan de los datos ni de su uso posterior.",
+  "attribution": "AESAN/BEDCA Base de Datos Española de Composición de Alimentos v1.0 (2010). Valores por 100 g de porción comestible, tal como los publica la fuente; cuando vienen en kJ, la app los convierte a kcal (1 kcal = 4,184 kJ) y redondea las calorías al entero más cercano. Algunos alimentos cocidos con errores evidentes en la fuente se han corregido con datos de USDA FoodData Central (dominio público). Uso personal y no comercial, según las condiciones de uso de AESAN/BEDCA. Ni la AESAN ni BEDCA se responsabilizan de los datos ni de su uso posterior.",
   "foods": [
     {
       "name": "Bacón, ahumado, a la parrilla",
@@ -7556,7 +7556,7 @@
       "name": "Garbanzo, hervido",
       "states": {
         "Natural": {
-          "calories": 359,
+          "calories": 134,
           "protein": 8.9,
           "carbs": 18.7,
           "fat": 2.5,
@@ -7689,11 +7689,11 @@
       "name": "Judías blancas, cocidas",
       "states": {
         "Natural": {
-          "calories": 323,
-          "protein": 21.4,
-          "carbs": 54.8,
-          "fat": 1.5,
-          "fiber": 21.3
+          "calories": 119,
+          "protein": 9.73,
+          "carbs": 18.8,
+          "fat": 0.35,
+          "fiber": 6.3
         }
       },
       "units": [
@@ -7708,11 +7708,11 @@
       "name": "Lenteja, hervida",
       "states": {
         "Natural": {
-          "calories": 331,
-          "protein": 23.0,
-          "carbs": 54.8,
-          "fat": 1.7,
-          "fiber": 11.2
+          "calories": 90,
+          "protein": 9.02,
+          "carbs": 12.2,
+          "fat": 0.38,
+          "fiber": 7.9
         }
       },
       "units": [
@@ -14898,11 +14898,11 @@
       "name": "Arroz, hervido",
       "states": {
         "Natural": {
-          "calories": 392,
-          "protein": 7.54,
-          "carbs": 85.28,
-          "fat": 1.66,
-          "fiber": 1.4
+          "calories": 126,
+          "protein": 2.69,
+          "carbs": 27.8,
+          "fat": 0.28,
+          "fiber": 0.4
         }
       },
       "units": [

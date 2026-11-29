@@ -1,18 +1,32 @@
 import 'package:flutter/material.dart';
 
+import '../theme.dart';
 import 'goals.dart';
 
 // Iconos disponibles para las comidas. Guardamos la CLAVE (texto), no el icono.
 const Map<String, IconData> mealIcons = {
-  'restaurant': Icons.restaurant_outlined,
-  'breakfast': Icons.free_breakfast_outlined,
-  'lunch': Icons.lunch_dining_outlined,
-  'dinner': Icons.dinner_dining_outlined,
-  'snack': Icons.cookie_outlined,
-  'coffee': Icons.local_cafe_outlined,
-  'bakery': Icons.bakery_dining_outlined,
-  'ramen': Icons.ramen_dining_outlined,
-  'fitness': Icons.fitness_center_outlined,
+  'restaurant': Icons.restaurant_rounded,
+  'breakfast': Icons.free_breakfast_rounded,
+  'lunch': Icons.lunch_dining_rounded,
+  'dinner': Icons.dinner_dining_rounded,
+  'snack': Icons.cookie_rounded,
+  'coffee': Icons.local_cafe_rounded,
+  'bakery': Icons.bakery_dining_rounded,
+  'ramen': Icons.ramen_dining_rounded,
+  'fitness': Icons.fitness_center_rounded,
+};
+
+// El color de cada icono (el de su baldosa y su parte de la barra de calorías).
+const Map<String, Color> mealColors = {
+  'restaurant': AppColors.accent,
+  'breakfast': AppColors.carbs,
+  'lunch': AppColors.fiber,
+  'dinner': AppColors.violet,
+  'snack': AppColors.protein,
+  'coffee': AppColors.carbs,
+  'bakery': AppColors.carbs,
+  'ramen': AppColors.fiber,
+  'fitness': AppColors.water,
 };
 
 class Meal {
@@ -36,7 +50,8 @@ class Meal {
   final int goalFat;
   final int goalFiber;
 
-  IconData get icon => mealIcons[iconKey] ?? Icons.restaurant_outlined;
+  IconData get icon => mealIcons[iconKey] ?? Icons.restaurant_rounded;
+  Color get color => mealColors[iconKey] ?? AppColors.accent;
 
   Map<String, dynamic> toJson() => {
         'id': id,

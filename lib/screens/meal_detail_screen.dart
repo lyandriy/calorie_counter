@@ -51,14 +51,14 @@ class MealDetailScreen extends StatelessWidget {
                         label: 'Proteínas',
                         consumed: protein.round(),
                         goal: meal.goalProtein,
-                        color: const Color(0xFFE5574F),
+                        color: proteinColor,
                       ),
                       const SizedBox(height: 12),
                       MacroBar(
                         label: 'Hidratos',
                         consumed: carbs.round(),
                         goal: meal.goalCarbs,
-                        color: const Color(0xFFF2A93B),
+                        color: carbsColor,
                       ),
                       Align(
                         alignment: Alignment.centerLeft,
@@ -71,7 +71,7 @@ class MealDetailScreen extends StatelessWidget {
                         label: 'Grasas',
                         consumed: fat.round(),
                         goal: meal.goalFat,
-                        color: const Color(0xFF4F8FE5),
+                        color: fatColor,
                       ),
                       const SizedBox(height: 12),
                       MacroBar(

@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../screens/manage_supplements_screen.dart';
 import '../stores/diary.dart';
 import '../stores/supplements_store.dart';
+import '../theme.dart';
+import 'icon_tile.dart';
 
 // La tarjeta del diario: marcar los suplementos tomados el día seleccionado.
 class SupplementsCard extends StatelessWidget {
@@ -17,9 +19,6 @@ class SupplementsCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).colorScheme;
-    final textTheme = Theme.of(context).textTheme;
-
     return ListenableBuilder(
       listenable: Listenable.merge([diary, supplementsStore]),
       builder: (context, _) {
@@ -30,50 +29,63 @@ class SupplementsCard extends StatelessWidget {
 
         return Card(
           child: Padding(
-            padding: const EdgeInsets.fromLTRB(24, 16, 12, 12),
+            padding: const EdgeInsets.fromLTRB(18, 10, 6, 6),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Row(
-                  children: [
-                    Icon(Icons.medication_outlined, color: colors.primary),
-                    const SizedBox(width: 8),
-                    Text('Suplementos', style: textTheme.titleMedium),
-                    const Spacer(),
-                    if (list.isNotEmpty)
-                      Text(
-                        '$taken / ${list.length}',
-                        style: textTheme.titleSmall?.copyWith(
-                          color: allTaken ? colors.primary : null,
+                SectionHeader(
+                  icon: Icons.medication_rounded,
+                  color: AppColors.accent,
+                  title: 'Suplementos',
+                  trailing: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      if (list.isNotEmpty)
+                        Text(
+                          '$taken/${list.length}',
+                          style: monoStyle(
+                            color: allTaken ? AppColors.accent : AppColors.text,
+                          ),
                         ),
+                      IconButton(
+                        tooltip: 'Editar mis suplementos',
+                        icon: const Icon(Icons.edit_rounded, size: 20),
+                        onPressed: () => _manage(context),
                       ),
-                    IconButton(
-                      tooltip: 'Editar mis suplementos',
-                      icon: const Icon(Icons.edit_outlined),
-                      onPressed: () => _manage(context),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
                 if (list.isEmpty)
                   Padding(
-                    padding: const EdgeInsets.only(right: 12, bottom: 4),
+                    padding: const EdgeInsets.only(top: 4, bottom: 4),
                     child: TextButton.icon(
                       onPressed: () => _manage(context),
-                      icon: const Icon(Icons.add),
+                      icon: const Icon(Icons.add_rounded),
                       label: const Text('Añadir mis suplementos'),
                     ),
                   )
                 else
                   for (final s in list)
-                    CheckboxListTile(
-                      contentPadding: EdgeInsets.zero,
-                      dense: true,
-                      controlAffinity: ListTileControlAffinity.leading,
-                      value: supplementsStore.isTaken(date, s.id),
-                      onChanged: (value) =>
-                          supplementsStore.setTaken(date, s.id, value ?? false),
-                      title: Text(s.name),
-                      subtitle: s.dose == null ? null : Text(s.dose!),
+                    Container(
+                      decoration: const BoxDecoration(
+                        border: Border(top: BorderSide(color: AppColors.border)),
+                      ),
+                      padding: const EdgeInsets.only(right: 12),
+                      child: CheckboxListTile(
+                        contentPadding: EdgeInsets.zero,
+                        dense: true,
+                        controlAffinity: ListTileControlAffinity.leading,
+                        value: supplementsStore.isTaken(date, s.id),
+                        onChanged: (value) =>
+                            supplementsStore.setTaken(date, s.id, value ?? false),
+                        title: Text(s.name, style: const TextStyle(fontSize: 14)),
+                        secondary: s.dose == null
+                            ? null
+                            : Text(
+                                s.dose!,
+                                style: monoStyle(size: 12, color: AppColors.textMuted),
+                              ),
+                      ),
                     ),
               ],
             ),

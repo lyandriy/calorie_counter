@@ -1,0 +1,24 @@
+CORREGIDOS (4)
+  Garbanzo, hervido: 359 kcal en BEDCA -> 134 kcal (recalculadas con sus propios macros)
+  Judías blancas, cocidas: 323 kcal en BEDCA (valores en seco, agua 1 %) -> 119 kcal. Fuente: USDA FDC 175203 (Beans, white, mature seeds, cooked, boiled, without salt)
+  Lenteja, hervida: 331 kcal en BEDCA (valores en seco, agua 9.3 %) -> 90 kcal. Fuente: USDA FDC 172421 (Lentils, mature seeds, cooked, boiled, without salt)
+  Arroz, hervido: 392 kcal en BEDCA (valores en seco, agua 4.12 %) -> 126 kcal. Fuente: USDA FDC 168878 (Rice, white, long-grain, regular, enriched, cooked)
+
+EXCLUIDOS: cocidos con valores en seco y sin corrección (0)
+
+PARA REVISAR: la energía no cuadra con los macros (13).
+Se dejan como los publica BEDCA; si alguno es claramente erróneo,
+añádelo a "corrections" o a "recomputeEnergy" en este script.
+  Bonito, enlatado en aceite, escurrido: 204 kcal, pero sus macros dan 148 kcal
+  Dorada, cruda: 78 kcal, pero sus macros dan 133 kcal
+  Jurel, crudo: 112 kcal, pero sus macros dan 83 kcal
+  Tenca, cruda: 92 kcal, pero sus macros dan 123 kcal
+  Trucha, ahumada: 198 kcal, pero sus macros dan 148 kcal
+  Crema de vainilla y mousse de chocolate: 131 kcal, pero sus macros dan 165 kcal
+  Puré de patata y queso, en copos: 460 kcal, pero sus macros dan 340 kcal
+  Crema de chocolate, baja en calorías: 75 kcal, pero sus macros dan 101 kcal
+  Queso para untar, natural, bajo en calorías: 141 kcal, pero sus macros dan 190 kcal
+  Paté de pimienta: 289 kcal, pero sus macros dan 342 kcal
+  Kebab: 304 kcal, pero sus macros dan 173 kcal
+  Garbanzo, en conserva: 133 kcal, pero sus macros dan 112 kcal
+  Aguacate: 136 kcal, pero sus macros dan 114 kcal

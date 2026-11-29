@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'screens/root_screen.dart';
+import 'theme.dart';
 import 'stores/diary.dart';
 import 'stores/goals_store.dart';
 import 'stores/meals_store.dart';
@@ -14,6 +15,8 @@ import 'stores/recipes_store.dart';
 import 'stores/pantry_store.dart';
 import 'stores/plan_store.dart';
 import 'stores/supplements_store.dart';
+import 'stores/ideas_store.dart';
+import 'stores/favorites_store.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -29,6 +32,8 @@ Future<void> main() async {
   await pantryStore.load();
   await planStore.load();
   await supplementsStore.load();
+  await ideasStore.load();
+  await favoritesStore.load();
   runApp(const CalorieApp());
 }
 
@@ -44,11 +49,8 @@ class CalorieApp extends StatelessWidget {
       locale: const Locale('es'),
       supportedLocales: const [Locale('es')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
-      theme: ThemeData(
-        // A partir de UN color, Flutter genera toda la paleta.
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF2E9E6B)),
-        useMaterial3: true,
-      ),
+      // Todo el aspecto (colores, letra, tarjetas) está en theme.dart.
+      theme: buildAppTheme(),
       home: const RootScreen(),
     );
   }

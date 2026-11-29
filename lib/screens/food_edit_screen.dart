@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../models/food.dart';
+import '../stores/favorites_store.dart';
 import '../stores/foods_store.dart';
 import '../utils.dart';
 import '../widgets/labeled_dropdown.dart';
@@ -173,6 +174,7 @@ class _FoodEditScreenState extends State<FoodEditScreen> {
       foodsStore.saveIfNew(food);
     } else {
       foodsStore.replace(original, food);
+      favoritesStore.replace(original, food); // si era favorito, lo sigue siendo
     }
     Navigator.pop(context, food); // devolvemos el alimento a quien nos abrió
   }

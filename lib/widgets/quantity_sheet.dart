@@ -7,10 +7,16 @@ import '../utils.dart';
 import 'labeled_dropdown.dart';
 
 class QuantitySheet extends StatefulWidget {
-  const QuantitySheet({super.key, required this.food, this.initial});
+  const QuantitySheet({
+    super.key,
+    required this.food,
+    this.initial,
+    this.preferredState,
+  });
 
   final Food food;
   final Selection? initial; // si viene, estamos EDITANDO esa selección
+  final String? preferredState; // el estado que se propone (si no se edita)
 
   @override
   State<QuantitySheet> createState() => _QuantitySheetState();
@@ -26,7 +32,11 @@ class _QuantitySheetState extends State<QuantitySheet> {
   void initState() {
     super.initState();
     final initial = widget.initial;
-    state = initial?.state ?? widget.food.defaultState;
+    final preferred = widget.preferredState;
+    state = initial?.state ??
+        (preferred != null && widget.food.states.containsKey(preferred)
+            ? preferred
+            : widget.food.defaultState);
     unit = initial?.unit ?? widget.food.units.first;
     amount = initial?.amount ?? unit.defaultAmount;
     controller = TextEditingController(text: formatAmount(amount));

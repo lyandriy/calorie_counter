@@ -1,3 +1,5 @@
+import '../utils.dart';
+
 // Valores nutricionales por cada 100 g: calorías, proteínas, hidratos, grasas,
 // fibra y azúcares.
 class Nutrition {
@@ -133,6 +135,50 @@ class Food {
 
   // Identifica un alimento: su código de barras o, si no tiene, nombre y marca.
   String get key => barcode ?? '${name.toLowerCase()}|${brand ?? ''}';
+
+  // ¿Coincide con lo buscado? `query` ya normalizado (normalizeText).
+  // Vale si el texto está en el nombre o la marca, como siempre, o si cada
+  // palabra está en el nombre, la marca o algún estado: así "lenteja cocida"
+  // encuentra la lenteja (que tiene el estado "Hervida").
+  bool matchesSearch(String query) {
+    if (query.isEmpty) return true;
+    final nameText = normalizeText(name);
+    final brandText = normalizeText(brand ?? '');
+    if (nameText.contains(query) || brandText.contains(query)) return true;
+
+    final all = [nameText, brandText, ...states.keys.map(normalizeText)].join(' ');
+    return _searchWords(query).every((alternatives) => alternatives.any(all.contains));
+  }
+
+  // El estado que se ha buscado ("lenteja cocida" -> "Hervida"), o null.
+  String? stateFor(String query) {
+    if (states.length < 2 || query.isEmpty) return null;
+    final words = _searchWords(query);
+    for (final state in states.keys) {
+      final text = normalizeText(state);
+      if (words.any((alternatives) => alternatives.any(text.contains))) {
+        return state;
+      }
+    }
+    return null;
+  }
+
+  // Cada palabra buscada, como lista de formas que valen: sin la terminación
+  // (crudo/cruda/crudos -> "crud") y con sus sinónimos (cocido = hervido).
+  static List<List<String>> _searchWords(String query) {
+    return [
+      for (final word in query.split(' ').where((w) => w.isNotEmpty))
+        () {
+          final stem = word.length > 4 ? word.replaceFirst(RegExp(r'[aos]+$'), '') : word;
+          return [stem, ...?_synonyms[stem]];
+        }(),
+    ];
+  }
+
+  static const Map<String, List<String>> _synonyms = {
+    'cocid': ['hervid'],
+    'hervid': ['cocid'],
+  };
 
   // "Danone · 52 kcal · 100 g", para mostrar en las listas.
   // Si tiene varios estados, indica a cuál corresponden las calorías.

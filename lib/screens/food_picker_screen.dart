@@ -3,7 +3,10 @@ import 'package:flutter/material.dart';
 import '../models/food.dart';
 import '../stores/basic_foods.dart';
 import '../stores/foods_store.dart';
+import '../stores/favorites_store.dart';
 import '../stores/recipes_store.dart';
+import '../widgets/favorite_button.dart';
+import 'favorites_screen.dart';
 import '../utils.dart';
 
 // Elegir un alimento (de tu lista o de los básicos) y devolverlo.
@@ -18,6 +21,21 @@ class FoodPickerScreen extends StatefulWidget {
 }
 
 class _FoodPickerScreenState extends State<FoodPickerScreen> {
+  // Al marcar o quitar un favorito, el alimento cambia de sección.
+  void _refresh() => setState(() {});
+
+  @override
+  void initState() {
+    super.initState();
+    favoritesStore.addListener(_refresh);
+  }
+
+  @override
+  void dispose() {
+    favoritesStore.removeListener(_refresh);
+    super.dispose();
+  }
+
   static const int _maxBasic = 50;
 
   String query = '';
@@ -41,10 +59,22 @@ class _FoodPickerScreenState extends State<FoodPickerScreen> {
     );
   }
 
+  // Elegir uno de tus favoritos: se devuelve igual que si lo tocaras aquí.
+  Future<void> _openFavorites() async {
+    final food = await Navigator.push<Food>(
+      context,
+      MaterialPageRoute(
+        builder: (context) => FavoritesScreen(showRecipes: widget.showRecipes),
+      ),
+    );
+    if (food != null && mounted) Navigator.pop(context, food);
+  }
+
   Widget _tile(Food food) {
     return ListTile(
       title: Text(food.name),
       subtitle: Text(food.summary),
+      trailing: FavoriteButton(food: food),
       onTap: () => Navigator.pop(context, food), // devolvemos el alimento
     );
   }
@@ -52,9 +82,7 @@ class _FoodPickerScreenState extends State<FoodPickerScreen> {
   @override
   Widget build(BuildContext context) {
     final q = normalizeText(query.trim());
-    bool matches(Food f) =>
-        normalizeText(f.name).contains(q) ||
-        normalizeText(f.brand ?? '').contains(q);
+    bool matches(Food f) => f.matchesSearch(q);
 
     final mine = foodsStore.foods.where(matches).toList();
     final recipes = widget.showRecipes
@@ -65,6 +93,8 @@ class _FoodPickerScreenState extends State<FoodPickerScreen> {
     final basicMatches =
         q.isEmpty ? <Food>[] : basicFoods.foods.where(matches).toList();
     final basic = basicMatches.take(_maxBasic).toList();
+    final favoritesCount =
+        availableFavoritesCount(showRecipes: widget.showRecipes);
 
     return Scaffold(
       appBar: AppBar(
@@ -83,6 +113,17 @@ class _FoodPickerScreenState extends State<FoodPickerScreen> {
           Expanded(
             child: ListView(
               children: [
+                ListTile(
+                  leading: const Icon(Icons.star_outline),
+                  title: const Text('Mis favoritos'),
+                  subtitle: Text(
+                    favoritesCount == 0
+                        ? 'Marca alimentos con ☆ para tenerlos a mano'
+                        : '$favoritesCount '
+                            '${favoritesCount == 1 ? 'alimento' : 'alimentos'}',
+                  ),
+                  onTap: _openFavorites,
+                ),
                 if (recipes.isNotEmpty) ...[
                   _sectionTitle('Mis recetas'),
                   for (final food in recipes) _tile(food),
@@ -105,7 +146,10 @@ class _FoodPickerScreenState extends State<FoodPickerScreen> {
                       'Escribe más para afinar.',
                     ),
                 ],
-                if (q.isNotEmpty && mine.isEmpty && basic.isEmpty && recipes.isEmpty)
+                if (q.isNotEmpty &&
+                    mine.isEmpty &&
+                    basic.isEmpty &&
+                    recipes.isEmpty)
                   _note('Ningún alimento coincide.'),
               ],
             ),

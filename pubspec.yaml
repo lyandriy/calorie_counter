@@ -39,6 +39,7 @@ dependencies:
     sdk: flutter
   http: ^1.6.0
   file_picker: ^13.4.0
+  mobile_scanner: ^7.5.0
 
 dev_dependencies:
   flutter_test:
@@ -64,6 +65,25 @@ flutter:
 
   assets:
     - assets/data/basic_foods.json
+
+  # IBM Plex (licencia SIL Open Font License 1.1, ver assets/fonts/OFL.txt).
+  # Van dentro de la app para que funcionen también sin internet.
+  fonts:
+    - family: IBMPlexSans
+      fonts:
+        - asset: assets/fonts/IBMPlexSans-Regular.ttf
+        - asset: assets/fonts/IBMPlexSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/IBMPlexSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/IBMPlexSans-Bold.ttf
+          weight: 700
+    - family: IBMPlexMono
+      fonts:
+        - asset: assets/fonts/IBMPlexMono-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/IBMPlexMono-SemiBold.ttf
+          weight: 600
 
   # To add assets to your application, add an assets section, like this:
   # assets:

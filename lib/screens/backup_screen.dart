@@ -165,7 +165,7 @@ class _BackupScreenState extends State<BackupScreen> {
           ),
           const SizedBox(height: 24),
           Text(
-            'Incluye: diario, objetivos, comidas, tus alimentos, recetas, despensa, plan semanal, suplementos, '
+            'Incluye: diario, objetivos, comidas, tus alimentos, recetas, despensa, plan semanal, ideas de comidas, favoritos, suplementos, '
             'registros del cuerpo, agua y los datos de la calculadora. No '
             'incluye la lista de alimentos básicos (viene con la app) ni lo '
             'que se descarga de Open Food Facts.',
