@@ -1,0 +1,27 @@
+# Compilación de iOS en Codemagic SIN firmar.
+# El .ipa resultante se instala en el iPhone con Sideloadly y un Apple ID
+# gratuito (la app caduca a los 7 días y hay que volver a instalarla).
+workflows:
+  ios-sin-firmar:
+    name: iOS sin firmar (para Sideloadly)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      flutter: 3.47.9 # la misma versión que en el PC
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Descargar dependencias
+        script: flutter pub get
+      - name: Compilar para iPhone (sin firma)
+        script: |
+          flutter build ios --release --no-codesign \
+            --build-number=$BUILD_NUMBER
+      - name: Empaquetar el .ipa
+        script: |
+          cd build/ios/iphoneos
+          mkdir -p Payload
+          cp -R Runner.app Payload/
+          zip -qr "$CM_BUILD_DIR/calorie_counter.ipa" Payload
+    artifacts:
+      - calorie_counter.ipa

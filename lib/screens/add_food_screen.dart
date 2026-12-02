@@ -35,10 +35,11 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
   String query = '';
 
   // Estado de la búsqueda en Open Food Facts.
-  List<Food>? online; // null = todavía no se ha buscado nada
+  List<OffResult>? online; // null = todavía no se ha buscado nada
   String onlineQuery = '';
   bool searching = false;
   String? searchError;
+  String? loadingCode; // el resultado de internet que se está abriendo
 
   Future<void> _searchOnline() async {
     final text = query.trim();
@@ -50,10 +51,10 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
     });
 
     try {
-      final foods = await OpenFoodFacts.search(text);
+      final results = await OpenFoodFacts.search(text);
       if (!mounted) return;
       setState(() {
-        online = foods;
+        online = results;
         onlineQuery = text;
       });
     } on OffException catch (e) {
@@ -62,6 +63,46 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
     } finally {
       if (mounted) setState(() => searching = false);
     }
+  }
+
+  // Tu versión guardada de un producto con ese código, si la tienes.
+  Food? _savedByBarcode(String code) {
+    final key = barcodeKey(code);
+    for (final f in foodsStore.foods) {
+      if (f.barcode != null && barcodeKey(f.barcode!) == key) return f;
+    }
+    return null;
+  }
+
+  // Elegir un resultado de internet: se piden sus nutrientes y a la cantidad.
+  Future<void> _pickOnline(OffResult result) async {
+    if (loadingCode != null) return;
+
+    // ¿Ya lo tienes guardado? Entonces no gastamos ninguna petición.
+    final saved = _savedByBarcode(result.code);
+    if (saved != null) {
+      await _pick(saved);
+      return;
+    }
+
+    setState(() {
+      loadingCode = result.code;
+      searchError = null;
+    });
+
+    Food? food;
+    try {
+      food = await OpenFoodFacts.product(result.code);
+    } on OffException catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(e.message)));
+      }
+    } finally {
+      if (mounted) setState(() => loadingCode = null);
+    }
+
+    if (food != null && mounted) await _pick(food);
   }
 
   // Buscar por código de barras: primero en tu lista, luego en internet.
@@ -80,12 +121,9 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
     if (code == null || !mounted) return;
 
     // 1) ¿Ya lo tienes guardado? Entonces no gastamos ninguna petición.
-    final key = barcodeKey(code);
-    final saved = foodsStore.foods.where(
-      (f) => f.barcode != null && barcodeKey(f.barcode!) == key,
-    );
-    if (saved.isNotEmpty) {
-      await _pick(saved.first);
+    final saved = _savedByBarcode(code);
+    if (saved != null) {
+      await _pick(saved);
       return;
     }
 
@@ -199,17 +237,8 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
     );
   }
 
-  Widget _foodTile(Food food, {bool showSaved = false}) {
-    final isSaved = foodsStore.foods.any((f) => f.key == food.key);
-
+  Widget _foodTile(Food food) {
     return ListTile(
-      // En los resultados de internet, el marcador indica que ya lo tienes guardado.
-      leading: showSaved && isSaved
-          ? const Tooltip(
-              message: 'Guardado en Mis alimentos',
-              child: Icon(Icons.bookmark),
-            )
-          : null,
       title: Text(food.name),
       subtitle: Text(food.summary),
       trailing: FavoriteButton(food: food),
@@ -217,7 +246,35 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
     );
   }
 
-  List<Widget> _onlineSection(List<Food> results) {
+  Widget _onlineTile(OffResult result) {
+    final saved = _savedByBarcode(result.code);
+    final loading = loadingCode == result.code;
+
+    return ListTile(
+      // El marcador indica que ya lo tienes guardado.
+      leading: saved != null
+          ? const Tooltip(
+              message: 'Guardado en Mis alimentos',
+              child: Icon(Icons.bookmark),
+            )
+          : null,
+      title: Text(saved?.name ?? result.name),
+      subtitle: Text(saved?.summary ?? result.summary),
+      trailing: loading
+          ? const SizedBox(
+              width: 24,
+              height: 24,
+              child: CircularProgressIndicator(strokeWidth: 2),
+            )
+          : saved != null
+              ? FavoriteButton(food: saved)
+              : null,
+      enabled: loadingCode == null || loading,
+      onTap: () => _pickOnline(result),
+    );
+  }
+
+  List<Widget> _onlineSection(List<OffResult> results) {
     final textTheme = Theme.of(context).textTheme;
 
     return [
@@ -235,7 +292,7 @@ class _AddFoodScreenState extends State<AddFoodScreen> {
           child: Text('No se han encontrado productos con calorías.'),
         )
       else
-        for (final food in results) _foodTile(food, showSaved: true),
+        for (final result in results) _onlineTile(result),
       _note(
         'Datos de Open Food Facts (licencia ODbL), aportados por '
         'voluntarios: pueden contener errores.',
